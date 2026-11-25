@@ -1,0 +1,182 @@
+[
+  {
+    "field_ccr_key": "render_recipe.company-overview-deck",
+    "title": "Company overview deck, 12 slides",
+    "field_assembly_bundle": "a_company_overview",
+    "field_ref_channel_spec": "channel_spec.radiant-deck-16-9",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_sections": [
+      "title | company name and positioning theme | field_ref_org, field_ref_theme",
+      "headline | headline and supporting statement | field_ref_messages",
+      "product_lines | product lines up front | field_ref_product_lines",
+      "services | services | field_ref_services",
+      "markets | markets served | field_ref_markets_featured",
+      "proof | three or more approved claims with qualifiers | field_ref_claims",
+      "case_studies | case studies | field_ref_case_studies",
+      "clients | client logos with permission | field_ref_client_refs",
+      "credentials | credentials and contract vehicles | field_ref_credentials, field_ref_contract_vehicles",
+      "brand_family | brand family | field_ref_orgs_featured",
+      "locations | locations | field_ref_locations",
+      "cta | call to action | field_ref_messages"
+    ],
+    "field_instructions": "Render each section in order from the context bundle only. Use the brand voice for wording and the channel spec for structure, length and accessibility. Omit a section whose records are missing and say so to the user; never fill it from memory. For product line pages, use the product line's own approved brand voice when the context bundle carries one.",
+    "field_review_required": true,
+    "field_recipe_version": "0.1.0",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "render_recipe.radiantdigital-ai-home",
+    "title": "radiantdigital.ai home",
+    "field_assembly_bundle": "a_company_overview",
+    "field_ref_channel_spec": "channel_spec.radiantdigital-ai-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_sections": [
+      "hero | positioning theme and headline | field_ref_theme, field_ref_messages",
+      "services | AI service lines | field_ref_services",
+      "platform | platform and marketing-flagged components | field_ref_product_lines",
+      "proof | claims | field_ref_claims",
+      "case_studies | case studies | field_ref_case_studies",
+      "cta | call to action | field_ref_messages"
+    ],
+    "field_instructions": "Render each section in order from the context bundle only. Use the brand voice for wording and the channel spec for structure, length and accessibility. Omit a section whose records are missing and say so to the user; never fill it from memory. For product line pages, use the product line's own approved brand voice when the context bundle carries one.",
+    "field_review_required": true,
+    "field_recipe_version": "0.1.0",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "render_recipe.service-line-page",
+    "title": "radiantdigital.ai service line page",
+    "field_assembly_bundle": "a_service_overview",
+    "field_ref_channel_spec": "channel_spec.radiantdigital-ai-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_sections": [
+      "hero | service and its messages | field_ref_service, field_ref_messages",
+      "value | value propositions | field_ref_value_props",
+      "use_cases | use cases | field_ref_use_cases",
+      "proof | claims and case study | field_ref_claims, field_ref_case_studies"
+    ],
+    "field_instructions": "Render each section in order from the context bundle only. Use the brand voice for wording and the channel spec for structure, length and accessibility. Omit a section whose records are missing and say so to the user; never fill it from memory. For product line pages, use the product line's own approved brand voice when the context bundle carries one.",
+    "field_review_required": true,
+    "field_recipe_version": "0.1.0",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "render_recipe.product-line-page",
+    "title": "Product line page (Tracklynk.ai, Cockpit.ai)",
+    "field_assembly_bundle": "a_product_line_overview",
+    "field_ref_channel_spec": "channel_spec.product-line-web-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_sections": [
+      "hero | product line and messages | field_ref_product_line, field_ref_messages",
+      "products | products and features | field_ref_products",
+      "value | value propositions | field_ref_value_props",
+      "use_cases | use cases | field_ref_use_cases",
+      "proof | claims and testimonials | field_ref_claims, field_ref_testimonials",
+      "packages | packages, only where pricing is public | field_ref_packages",
+      "faq | FAQs | field_ref_faqs"
+    ],
+    "field_instructions": "Render each section in order from the context bundle only. Use the brand voice for wording and the channel spec for structure, length and accessibility. Omit a section whose records are missing and say so to the user; never fill it from memory. For product line pages, use the product line's own approved brand voice when the context bundle carries one.",
+    "field_review_required": true,
+    "field_recipe_version": "0.1.0",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "render_recipe.product-page",
+    "title": "Product page",
+    "field_assembly_bundle": "a_product_overview",
+    "field_ref_channel_spec": "channel_spec.product-line-web-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_sections": [
+      "hero | product | field_ref_product",
+      "features | featured features | field_ref_features",
+      "value | value propositions | field_ref_value_props",
+      "integrations | integrations | field_ref_integrations",
+      "proof | claims and case studies | field_ref_claims, field_ref_case_studies",
+      "faq | FAQs | field_ref_faqs"
+    ],
+    "field_instructions": "Render each section in order from the context bundle only. Use the brand voice for wording and the channel spec for structure, length and accessibility. Omit a section whose records are missing and say so to the user; never fill it from memory. For product line pages, use the product line's own approved brand voice when the context bundle carries one.",
+    "field_review_required": true,
+    "field_recipe_version": "0.1.0",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

@@ -1,0 +1,49 @@
+uuid: 2066a040-f6d8-4c33-858c-32b9df3ec662
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.t_use_case_group
+_core:
+  default_config_hash: 5cUpM0-oSxPwZ6Ip8UoGzh4TJclJUHgkVMtXccUBCwY
+id: taxonomy_term--t_use_case_group
+disabled: false
+path: ccr/taxonomy/use_case_group
+resourceType: ccr/taxonomy/use_case_group
+resourceFields:
+  field_alt_labels:
+    disabled: false
+    fieldName: field_alt_labels
+    publicName: alt_labels
+    enhancer:
+      id: ''
+  field_definition:
+    disabled: false
+    fieldName: field_definition
+    publicName: definition
+    enhancer:
+      id: ''
+  field_exact_match:
+    disabled: false
+    fieldName: field_exact_match
+    publicName: exact_match
+    enhancer:
+      id: ''
+  field_ref_linked_entity:
+    disabled: false
+    fieldName: field_ref_linked_entity
+    publicName: ref_linked_entity
+    enhancer:
+      id: ''
+  field_deprecated:
+    disabled: false
+    fieldName: field_deprecated
+    publicName: deprecated
+    enhancer:
+      id: ''
+  field_ccr_key:
+    disabled: false
+    fieldName: field_ccr_key
+    publicName: ccr_key
+    enhancer:
+      id: ''

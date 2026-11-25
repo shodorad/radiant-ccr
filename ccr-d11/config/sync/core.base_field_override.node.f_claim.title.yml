@@ -1,0 +1,20 @@
+uuid: 38c33be0-67eb-479f-88dc-dd0082a7b64d
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_claim
+_core:
+  default_config_hash: tA-KKJ4tvPdZS4l71ji1h3ZCsfBTk7kGBgn7BNt2Vxc
+id: node.f_claim.title
+field_name: title
+entity_type: node
+bundle: f_claim
+label: 'Claim label'
+description: 'Internal label.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

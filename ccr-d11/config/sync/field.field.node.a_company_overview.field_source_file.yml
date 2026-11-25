@@ -1,0 +1,33 @@
+uuid: 8f94978c-2ed9-4d6e-9876-a6e048d7a1a1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_file
+    - media.type.document
+    - node.type.a_company_overview
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'ccr:sourceFile'
+_core:
+  default_config_hash: TI7B24cuJe0wKM2kbsr1pJLMrpE_hbFbTmlaui9xpJY
+id: node.a_company_overview.field_source_file
+field_name: field_source_file
+entity_type: node
+bundle: a_company_overview
+label: 'Source file'
+description: 'Uploaded source evidence.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      document: document
+    auto_create: false
+field_type: entity_reference

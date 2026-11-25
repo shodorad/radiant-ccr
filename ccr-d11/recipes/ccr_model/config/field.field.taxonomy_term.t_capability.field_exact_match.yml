@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_exact_match
+    - taxonomy.vocabulary.t_capability
+  module:
+    - link
+id: taxonomy_term.t_capability.field_exact_match
+field_name: field_exact_match
+entity_type: taxonomy_term
+bundle: t_capability
+label: 'External match'
+description: 'SKOS exactMatch, for example a schema.org or NAICS URI.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

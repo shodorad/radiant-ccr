@@ -1,0 +1,27 @@
+uuid: cabba759-2f41-46f2-a560-7a61bb5f89cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.f_message
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: Vx9-iTWwL5_I9vnuR7bJ5bpAMc1JfV2gEWp6t5-DLcc
+id: node.f_message.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: f_message
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

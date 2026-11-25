@@ -1,0 +1,27 @@
+uuid: bb29f101-13e1-4d46-a337-5a98e18ca679
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_naming
+    - node.type.g_guardrail
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: isHen9MbscWJnPphg3HC7t7GKnX0Qt1sVEt28hLhnZ4
+id: node.g_guardrail.field_client_naming
+field_name: field_client_naming
+entity_type: node
+bundle: g_guardrail
+label: 'Client naming'
+description: 'Required where a client is referenced. Anonymized replaces the client name with its anonymized label and strips logos; prohibited withholds the client entirely.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

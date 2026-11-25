@@ -1,0 +1,41 @@
+uuid: 1f226472-50cb-418d-8bb0-1f8b4d288c09
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: Zh-ZmOLbg29MDb-pLalh99E9-LQVc7gf7Txii_lNtFQ
+id: node.field_component_type
+field_name: field_component_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: engine
+      label: engine
+    -
+      value: agent
+      label: agent
+    -
+      value: data_layer
+      label: 'data layer'
+    -
+      value: interface_generator
+      label: 'interface generator'
+    -
+      value: pipeline
+      label: pipeline
+    -
+      value: governance
+      label: governance
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

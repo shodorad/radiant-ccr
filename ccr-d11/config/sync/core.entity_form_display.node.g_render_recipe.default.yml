@@ -1,0 +1,349 @@
+uuid: a80b49fb-6f39-4804-b357-461251582825
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.g_render_recipe.field_ai_use
+    - field.field.node.g_render_recipe.field_allowed_channels
+    - field.field.node.g_render_recipe.field_assembly_bundle
+    - field.field.node.g_render_recipe.field_ccr_key
+    - field.field.node.g_render_recipe.field_client_naming
+    - field.field.node.g_render_recipe.field_confidence
+    - field.field.node.g_render_recipe.field_effective_from
+    - field.field.node.g_render_recipe.field_effective_until
+    - field.field.node.g_render_recipe.field_governance_notes
+    - field.field.node.g_render_recipe.field_instructions
+    - field.field.node.g_render_recipe.field_owner
+    - field.field.node.g_render_recipe.field_owning_org
+    - field.field.node.g_render_recipe.field_recipe_version
+    - field.field.node.g_render_recipe.field_ref_brand_voice
+    - field.field.node.g_render_recipe.field_ref_channel_spec
+    - field.field.node.g_render_recipe.field_ref_guardrails
+    - field.field.node.g_render_recipe.field_review_by
+    - field.field.node.g_render_recipe.field_review_required
+    - field.field.node.g_render_recipe.field_sections
+    - field.field.node.g_render_recipe.field_sensitivity
+    - field.field.node.g_render_recipe.field_source
+    - field.field.node.g_render_recipe.field_source_file
+    - field.field.node.g_render_recipe.field_source_type
+    - field.field.node.g_render_recipe.field_usage_rights
+    - field.field.node.g_render_recipe.field_verified_by
+    - field.field.node.g_render_recipe.field_verified_on
+    - node.type.g_render_recipe
+    - workflows.workflow.ccr_editorial
+  module:
+    - content_moderation
+    - datetime
+    - field_group
+    - link
+    - media_library
+third_party_settings:
+  field_group:
+    group_tabs:
+      children:
+        - group_core
+        - group_references
+        - group_governance
+      label: Tabs
+      region: content
+      parent_name: ''
+      weight: -10
+      format_type: tabs
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        direction: horizontal
+        width_breakpoint: 640
+    group_core:
+      children:
+        - title
+        - field_assembly_bundle
+        - field_sections
+        - field_instructions
+        - field_review_required
+        - field_recipe_version
+      label: Core
+      region: content
+      parent_name: group_tabs
+      weight: 1
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: open
+        description: ''
+        required_fields: true
+    group_references:
+      children:
+        - field_ref_channel_spec
+        - field_ref_brand_voice
+        - field_ref_guardrails
+      label: References
+      region: content
+      parent_name: group_tabs
+      weight: 2
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+    group_governance:
+      children:
+        - field_ccr_key
+        - field_owning_org
+        - field_owner
+        - field_source_type
+        - field_source
+        - field_source_file
+        - field_verified_by
+        - field_verified_on
+        - field_confidence
+        - field_review_by
+        - field_effective_from
+        - field_effective_until
+        - field_usage_rights
+        - field_allowed_channels
+        - field_client_naming
+        - field_sensitivity
+        - field_ai_use
+        - field_governance_notes
+      label: Governance
+      region: content
+      parent_name: group_tabs
+      weight: 3
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+_core:
+  default_config_hash: 2r3ig9vrSK_NW1Q1e30P2XNYZPOg21VJW_jJfZZJ68Q
+id: node.g_render_recipe.default
+targetEntityType: node
+bundle: g_render_recipe
+mode: default
+content:
+  field_ai_use:
+    type: options_select
+    weight: 25
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_allowed_channels:
+    type: options_buttons
+    weight: 22
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_assembly_bundle:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ccr_key:
+    type: string_textfield
+    weight: 9
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_client_naming:
+    type: options_select
+    weight: 23
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_confidence:
+    type: options_select
+    weight: 17
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_effective_from:
+    type: datetime_default
+    weight: 19
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_effective_until:
+    type: datetime_default
+    weight: 20
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_governance_notes:
+    type: string_textarea
+    weight: 26
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_instructions:
+    type: string_textarea
+    weight: 6
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_owner:
+    type: entity_reference_autocomplete
+    weight: 11
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_owning_org:
+    type: entity_reference_autocomplete
+    weight: 10
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_recipe_version:
+    type: string_textfield
+    weight: 8
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ref_brand_voice:
+    type: entity_reference_autocomplete
+    weight: 3
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ref_channel_spec:
+    type: entity_reference_autocomplete
+    weight: 2
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ref_guardrails:
+    type: entity_reference_autocomplete
+    weight: 4
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_review_by:
+    type: datetime_default
+    weight: 18
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_review_required:
+    type: boolean_checkbox
+    weight: 7
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_sections:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_sensitivity:
+    type: options_select
+    weight: 24
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_source:
+    type: link_default
+    weight: 13
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_source_file:
+    type: media_library_widget
+    weight: 14
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_source_type:
+    type: options_select
+    weight: 12
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_usage_rights:
+    type: options_buttons
+    weight: 21
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_verified_by:
+    type: entity_reference_autocomplete
+    weight: 15
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_verified_on:
+    type: datetime_default
+    weight: 16
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  moderation_state:
+    type: moderation_state_default
+    weight: 100
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  langcode: true
+  path: true
+  promote: true
+  status: true
+  sticky: true
+  uid: true

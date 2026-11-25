@@ -1,0 +1,38 @@
+uuid: d6583f8f-0d13-46b3-8197-9230d62c9639
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: ULfAn7HJVLg0hUHlR5b1Nf-D9mNMCOZwfur3zWI6f30
+id: node.field_engagement_models
+field_name: field_engagement_models
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: fixed_price
+      label: 'fixed price'
+    -
+      value: time_and_materials
+      label: 'time and materials'
+    -
+      value: managed_service
+      label: 'managed service'
+    -
+      value: staff_augmentation
+      label: 'staff augmentation'
+    -
+      value: subscription
+      label: subscription
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

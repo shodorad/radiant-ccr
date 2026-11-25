@@ -1,0 +1,23 @@
+uuid: 458e597d-b742-4807-a94c-e3f22146aca4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pricing_model
+    - node.type.d_product
+  module:
+    - options
+_core:
+  default_config_hash: FSImQvnEPKzNR6DUICGKcM1aS3KurEtufMTfLArSbL4
+id: node.d_product.field_pricing_model
+field_name: field_pricing_model
+entity_type: node
+bundle: d_product
+label: 'Pricing model'
+description: 'Pricing model.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

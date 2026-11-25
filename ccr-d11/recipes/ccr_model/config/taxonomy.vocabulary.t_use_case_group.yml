@@ -1,0 +1,14 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: d_use_case
+name: 'Use case group'
+vid: t_use_case_group
+description: 'Used by: d_use_case. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

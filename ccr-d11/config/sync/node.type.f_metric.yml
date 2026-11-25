@@ -1,0 +1,21 @@
+uuid: e8740b7e-257d-4dea-93ad-96618ee50ab2
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: fragment
+    group: ''
+    schema_org: QuantitativeValue
+    rules: {  }
+_core:
+  default_config_hash: tMVCmKwCTenRcL1SEC3e5GTVlnIh1GdmB3FH0Fmajk4
+name: Metric
+type: f_metric
+description: 'One measured result. schema.org QuantitativeValue.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

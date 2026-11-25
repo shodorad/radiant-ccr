@@ -1,0 +1,27 @@
+uuid: b84f7ae3-5042-4c40-b11f-b8d1ab8f5738
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_effective_from
+    - node.type.g_render_recipe
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: 78ybmf2CLS0NmZjEgCZao6fBmU0IagwLZbiYRjdKCc8
+id: node.g_render_recipe.field_effective_from
+field_name: field_effective_from
+entity_type: node
+bundle: g_render_recipe
+label: 'Effective from'
+description: 'Start of validity. Required on messaging records.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

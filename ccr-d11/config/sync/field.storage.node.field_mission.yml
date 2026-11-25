@@ -1,0 +1,21 @@
+uuid: 0ac395a2-85a4-414d-8aef-ddfa61017ba0
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: _prSo50QUh_-PyaOBAxsjNBnBL3GDEnRq9F7v39IiDc
+id: node.field_mission
+field_name: field_mission
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

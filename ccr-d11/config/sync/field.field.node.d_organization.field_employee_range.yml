@@ -1,0 +1,27 @@
+uuid: c2dafcc9-6e73-4491-b85c-7fc8c4b50238
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_employee_range
+    - node.type.d_organization
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    schema_org: numberOfEmployees
+_core:
+  default_config_hash: z8AMMIftqCEVSPISarTFU_NTdCxox7XzDJwaWaEzkt8
+id: node.d_organization.field_employee_range
+field_name: field_employee_range
+entity_type: node
+bundle: d_organization
+label: 'Employee range'
+description: 'schema.org numberOfEmployees.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

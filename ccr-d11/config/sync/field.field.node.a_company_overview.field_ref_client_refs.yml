@@ -1,0 +1,39 @@
+uuid: 0f52e202-c078-4743-86f0-d3829378377f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_client_refs
+    - node.type.a_company_overview
+    - node.type.f_client_reference
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:clientRefs'
+    ref_filter:
+      field: field_reference_permission
+      values:
+        - logo_display
+_core:
+  default_config_hash: J2Simz-IFz35awJBGD1KMK0Fs3ioWMiiMDqW0m9x57g
+id: node.a_company_overview.field_ref_client_refs
+field_name: field_ref_client_refs
+entity_type: node
+bundle: a_company_overview
+label: 'Client references'
+description: 'Client references with logo display permission.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_client_reference: f_client_reference
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,35 @@
+uuid: abb85f0d-c0ea-4795-9897-a3828586ac9f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_claims
+    - node.type.f_claim
+    - node.type.f_value_prop
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:claims'
+_core:
+  default_config_hash: Ume6HyI3Ouvgr8TJuHj7LBChw5biopyeVzM33t6E8M4
+id: node.f_value_prop.field_ref_claims
+field_name: field_ref_claims
+entity_type: node
+bundle: f_value_prop
+label: 'Proof claims'
+description: 'Proof claims.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_claim: f_claim
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

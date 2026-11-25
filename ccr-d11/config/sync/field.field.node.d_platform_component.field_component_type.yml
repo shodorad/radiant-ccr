@@ -1,0 +1,23 @@
+uuid: 6d291bff-54be-43d8-a0ae-2cc151a9c385
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_component_type
+    - node.type.d_platform_component
+  module:
+    - options
+_core:
+  default_config_hash: VWYCsS49gfQ3dYTKVg5b9YNMUt67KXVM5cluRNCFOuI
+id: node.d_platform_component.field_component_type
+field_name: field_component_type
+entity_type: node
+bundle: d_platform_component
+label: 'Component type'
+description: 'Component type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,151 @@
+# Spec section 7. Every d_, f_, a_ and g_ bundle carries this field set, in a
+# "Governance" tab. `edit` names the roles that may edit the field (Field
+# Permissions); fields without `edit` follow ordinary node edit access.
+# `req_layers` limits a requirement to some layers; `req_bundles` to bundles.
+
+layers:
+  domain:     { prefix: d_, rank: 1, review_months: 12 }
+  fragment:   { prefix: f_, rank: 2, review_months: 12 }
+  assembly:   { prefix: a_, rank: 3, review_months: 12 }
+  generation: { prefix: g_, rank: 4, review_months: 12 }
+
+# Default review window per bundle where it differs from the layer (spec 7:
+# "approval date plus 6 months (claims, metrics)").
+review_months:
+  f_claim: 6
+  f_metric: 6
+
+# Stable identifier URI pattern (spec 22).
+uri_pattern: 'https://ccr.radiant.digital/id/{bundle}/{key}'
+
+fields:
+  field_ccr_key:
+    label: Stable key
+    type: string
+    max: 128
+    req: true
+    help: 'Lowercase stable key, set once: <bundle without prefix>.<slug>, for example product.tracklynk-lite. Generated from the title when left empty. Locked after first approval.'
+    create: [ccr_admin, content_architect, content_editor, generation_editor]
+    edit: [ccr_admin]
+  field_owning_org:
+    label: Owning organization
+    type: ref
+    target: [d_organization]
+    req: true
+    help: 'The organization this record belongs to. Tracklynk content never renders in a Radiant federal deliverable.'
+  field_owner:
+    label: Owner
+    type: user
+    req: true
+    help: 'The person accountable for keeping this record accurate. Receives review reminders.'
+  field_source_type:
+    label: Source type
+    type: list
+    values: [contract document, CPARS, client-approved, internal analysis, SME statement, public record, product telemetry]
+    req_layers: [fragment]
+    help: 'Where the content of this record comes from.'
+  field_source:
+    label: Source
+    type: link
+    card: unlimited
+    req_bundles: [f_claim, f_metric]
+    help: 'URL to the source document or record.'
+  field_source_file:
+    label: Source file
+    type: media
+    media: document
+    card: unlimited
+    help: 'Uploaded source evidence.'
+  field_verified_by:
+    label: Verified by
+    type: user
+    req_layers_approval: [fragment]
+    edit: [ccr_admin, sme_verifier]
+    help: 'The SME verifier who checked this record against its source. Required before approval on fragments.'
+  field_verified_on:
+    label: Verified on
+    type: date
+    req_layers_approval: [fragment]
+    edit: [ccr_admin, sme_verifier]
+    help: 'Date of verification. Required before approval on fragments.'
+  field_confidence:
+    label: Confidence
+    type: list
+    values: [verified, client-approved, self-reported, estimate]
+    req_layers_approval: [fragment]
+    edit: [ccr_admin, sme_verifier]
+    help: 'How certain the content is. Required before approval on fragments.'
+  field_review_by:
+    label: Review by
+    type: date
+    req: approval
+    edit: [ccr_admin, approver]
+    help: 'After this date the record moves to Needs refresh and stops being retrievable. Defaults on approval to the approval date plus 6 months (claims, metrics) or 12 months (everything else).'
+  field_effective_from:
+    label: Effective from
+    type: date
+    req_bundles_approval: [f_message]
+    edit: [ccr_admin, approver]
+    help: 'Start of validity. Required on messaging records.'
+  field_effective_until:
+    label: Effective until
+    type: date
+    edit: [ccr_admin, approver]
+    help: 'End of validity.'
+  field_usage_rights:
+    label: Usage rights
+    type: list
+    card: unlimited
+    values: [public, proposals, sales, partner, internal]
+    req: approval
+    default: [internal]
+    edit: [ccr_admin, approver]
+    help: 'The uses this record may be put to. A request for a use not listed here never receives the record.'
+  field_allowed_channels:
+    label: Allowed channels
+    type: term
+    target: [t_channel]
+    card: unlimited
+    req: approval
+    edit: [ccr_admin, approver]
+    help: 'The channels this record may render in.'
+  field_client_naming:
+    label: Client naming
+    type: list
+    values: [named, anonymized, prohibited]
+    edit: [ccr_admin, approver]
+    help: 'Required where a client is referenced. Anonymized replaces the client name with its anonymized label and strips logos; prohibited withholds the client entirely.'
+  field_sensitivity:
+    label: Sensitivity
+    type: list
+    values:
+      public: public
+      internal: internal
+      restricted: 'restricted (federal or contractual limits)'
+    req: approval
+    default: [internal]
+    edit: [ccr_admin, approver]
+    help: 'Restricted records are reachable only with the ccr:restricted scope.'
+  field_ai_use:
+    label: AI use
+    type: list
+    values: [allowed, allowed with human review, prohibited]
+    req: approval
+    edit: [ccr_admin, approver]
+    help: 'Whether the rendering service may use this record at all.'
+  field_governance_notes:
+    label: Governance notes
+    type: long
+    edit: [ccr_admin, approver]
+    help: 'Conditions, restrictions and approval context. Never indexed and never sent to the rendering service.'
+
+# Bundles where field_client_naming is required (spec 7: "Yes where a client
+# is referenced"). Required when any listed field holds a value; on d_client
+# it is always required.
+client_naming:
+  always: [d_client]
+  when_filled:
+    d_person: [field_ref_client]
+    f_engagement: [field_ref_client]
+    f_recognition: [field_ref_client]
+    f_client_reference: [field_ref_client]

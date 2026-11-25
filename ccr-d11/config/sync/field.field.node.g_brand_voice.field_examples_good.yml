@@ -1,0 +1,21 @@
+uuid: e26864d4-a1af-46dd-8e22-68dfd0efbc15
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_examples_good
+    - node.type.g_brand_voice
+_core:
+  default_config_hash: AZIycbUflK4iKA7-uzsrm1otLVxDI3N-lsHcHxvPYU4
+id: node.g_brand_voice.field_examples_good
+field_name: field_examples_good
+entity_type: node
+bundle: g_brand_voice
+label: 'Good examples'
+description: 'Good examples.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

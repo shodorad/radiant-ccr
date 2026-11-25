@@ -1,0 +1,23 @@
+uuid: 9aef6636-7a6d-48a6-90e8-28c42637d261
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_direction
+    - node.type.f_metric
+  module:
+    - options
+_core:
+  default_config_hash: 6YTpvotO7tN-B-AENfJMnTsAsVIV4g7aWE4FNGrcgLM
+id: node.f_metric.field_direction
+field_name: field_direction
+entity_type: node
+bundle: f_metric
+label: Direction
+description: Direction.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

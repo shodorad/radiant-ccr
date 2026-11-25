@@ -1,0 +1,14 @@
+name: 'CCR governance'
+type: module
+description: 'Governance filter, retrievability rules, stable keys, approval gate and review automation for the Radiant CCR (spec sections 6, 7, 13 and 14).'
+package: 'Radiant CCR'
+core_version_requirement: ^11.3
+dependencies:
+  - drupal:node
+  - drupal:taxonomy
+  - drupal:content_moderation
+  - drupal:options
+  - drupal:datetime
+  - drupal:link
+  - drupal:media
+  - search_api:search_api

@@ -1,0 +1,27 @@
+uuid: 9470c99d-055c-41a7-92a1-425d1781df67
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_effective_until
+    - node.type.d_service
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: OYUsfibkjKKo2feTrBlciK3k186ADEipTsVjnFktcPU
+id: node.d_service.field_effective_until
+field_name: field_effective_until
+entity_type: node
+bundle: d_service
+label: 'Effective until'
+description: 'End of validity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

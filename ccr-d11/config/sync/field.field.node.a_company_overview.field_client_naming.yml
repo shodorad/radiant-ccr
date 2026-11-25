@@ -1,0 +1,27 @@
+uuid: 8a865f11-bf20-4e2a-8887-9f06dd8882e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_naming
+    - node.type.a_company_overview
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: QMZjtgsr4RpF0uelmqL2NtEQnOpOl7c6ET3MnNBV4yU
+id: node.a_company_overview.field_client_naming
+field_name: field_client_naming
+entity_type: node
+bundle: a_company_overview
+label: 'Client naming'
+description: 'Required where a client is referenced. Anonymized replaces the client name with its anonymized label and strips logos; prohibited withholds the client entirely.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

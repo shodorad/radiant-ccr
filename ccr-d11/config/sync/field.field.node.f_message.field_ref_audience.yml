@@ -1,0 +1,35 @@
+uuid: 65903ca7-d005-45ed-8742-1879498cf348
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_audience
+    - node.type.f_message
+    - taxonomy.vocabulary.t_audience
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:audience'
+_core:
+  default_config_hash: Y1KLX2V28n8ZEtDWnAnldI5j1FHA-_jEqCGxGjqu2y0
+id: node.f_message.field_ref_audience
+field_name: field_ref_audience
+entity_type: node
+bundle: f_message
+label: Audience
+description: Audience.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_audience: t_audience
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

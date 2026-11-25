@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_persona
+    - node.type.d_persona
+    - node.type.f_value_prop
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:persona'
+id: node.f_value_prop.field_ref_persona
+field_name: field_ref_persona
+entity_type: node
+bundle: f_value_prop
+label: Persona
+description: Persona.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_persona: d_persona
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

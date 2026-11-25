@@ -1,0 +1,35 @@
+uuid: dd6dfc1a-099b-49cb-8926-7a9bf22780e2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_personas
+    - node.type.a_solution_brief
+    - node.type.d_persona
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:personas'
+_core:
+  default_config_hash: N2nJLgnbpppnZsmiP8Qy0wZrIlcONXH_os84olgjcY4
+id: node.a_solution_brief.field_ref_personas
+field_name: field_ref_personas
+entity_type: node
+bundle: a_solution_brief
+label: 'Primary audience'
+description: 'Primary audience.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_persona: d_persona
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

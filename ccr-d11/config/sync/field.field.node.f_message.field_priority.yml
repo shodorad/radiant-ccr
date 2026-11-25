@@ -1,0 +1,25 @@
+uuid: 76ffcd86-435c-437e-a13a-65b6257e8859
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_priority
+    - node.type.f_message
+_core:
+  default_config_hash: GQvawBgvlEfYiZwN7DcP7yUbqRfXjukk59W_rAU9-00
+id: node.f_message.field_priority
+field_name: field_priority
+entity_type: node
+bundle: f_message
+label: Priority
+description: 'Order within a scope.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

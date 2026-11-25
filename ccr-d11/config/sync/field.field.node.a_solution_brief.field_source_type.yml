@@ -1,0 +1,27 @@
+uuid: 93e852e2-f04c-4ec5-ad68-0b9c88171a4f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.a_solution_brief
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: LRUyPr0d3UyHfyl481JxGaVPFkKF9_Vw8ed-FqatU9Y
+id: node.a_solution_brief.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: a_solution_brief
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

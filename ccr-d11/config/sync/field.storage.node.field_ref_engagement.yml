@@ -1,0 +1,21 @@
+uuid: 0c1086a7-43a7-49cf-8867-4e502b2bafc8
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: Prtk871PqjzsNp5-F4UzJJ-0-ehWYEo_hgmS42xGcrA
+id: node.field_ref_engagement
+field_name: field_ref_engagement
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

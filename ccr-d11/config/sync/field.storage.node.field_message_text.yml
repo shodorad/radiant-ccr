@@ -1,0 +1,21 @@
+uuid: 6af038fa-791e-4e21-b3c0-5cac0fa42c64
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: v5634ixQecPQvOBQ9Ek5GXVTNSHQlXUg-tS3D76WiPE
+id: node.field_message_text
+field_name: field_message_text
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

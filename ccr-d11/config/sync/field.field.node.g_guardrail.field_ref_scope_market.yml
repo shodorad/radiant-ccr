@@ -1,0 +1,35 @@
+uuid: e7231298-b174-4ca0-a66d-e42782685cd3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_scope_market
+    - node.type.d_market
+    - node.type.g_guardrail
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:scopeMarket'
+_core:
+  default_config_hash: 9HueJJBbnW4GF9sCYr-ZiVxUtemWtVMUmXlnVgenGkc
+id: node.g_guardrail.field_ref_scope_market
+field_name: field_ref_scope_market
+entity_type: node
+bundle: g_guardrail
+label: 'Scope markets'
+description: 'Scope markets.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_market: d_market
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

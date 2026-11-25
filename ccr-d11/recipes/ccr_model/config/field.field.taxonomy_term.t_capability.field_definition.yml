@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_definition
+    - taxonomy.vocabulary.t_capability
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 300
+id: taxonomy_term.t_capability.field_definition
+field_name: field_definition
+entity_type: taxonomy_term
+bundle: t_capability
+label: Definition
+description: 'SKOS definition.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,35 @@
+uuid: 0a3d954e-4ceb-45af-baec-046a829379ea
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: itGC2sBBFaA3N7qIp8_hwbNYyn8WHYxYzt_Bp9zm9Gs
+id: node.field_demo_status
+field_name: field_demo_status
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: none
+      label: none
+    -
+      value: recorded
+      label: recorded
+    -
+      value: live_demo
+      label: 'live demo'
+    -
+      value: self_serve_trial
+      label: 'self-serve trial'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,35 @@
+uuid: 760b721e-c9f5-4624-af3b-2ed9ee7386ac
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_features
+    - node.type.d_feature
+    - node.type.d_product
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:hasFeature'
+_core:
+  default_config_hash: VdUmVXV_yUohca0vDbzQl93XSk-ozddlPCakrhMYNy4
+id: node.d_product.field_ref_features
+field_name: field_ref_features
+entity_type: node
+bundle: d_product
+label: Features
+description: Features.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_feature: d_feature
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

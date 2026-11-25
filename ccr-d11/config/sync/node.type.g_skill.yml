@@ -1,0 +1,29 @@
+uuid: d0febba9-8fdf-4ad1-a53e-229f1a0e648d
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: generation
+    group: ''
+    schema_org: ''
+    rules:
+      -
+        type: kebab_title
+        fields:
+          - title
+      -
+        type: skill_body_rules
+        fields:
+          - field_skill_body
+_core:
+  default_config_hash: YATCbupHNnDVSrGlNXVGayALLmHImCc1VcF63kpbzoc
+name: Skill
+type: g_skill
+description: 'A Claude-style skill stored in Drupal and served to Claude Desktop through the MCP server. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

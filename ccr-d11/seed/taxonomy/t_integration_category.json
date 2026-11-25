@@ -1,0 +1,38 @@
+[
+  {
+    "field_ccr_key": "integration_category.contact-center-and-cx",
+    "name": "Contact center and CX"
+  },
+  {
+    "field_ccr_key": "integration_category.crm-and-sales",
+    "name": "CRM and sales"
+  },
+  {
+    "field_ccr_key": "integration_category.digital-banking",
+    "name": "Digital banking"
+  },
+  {
+    "field_ccr_key": "integration_category.data-and-analytics",
+    "name": "Data and analytics"
+  },
+  {
+    "field_ccr_key": "integration_category.network-and-infrastructure",
+    "name": "Network and infrastructure"
+  },
+  {
+    "field_ccr_key": "integration_category.integration-and-middleware",
+    "name": "Integration and middleware"
+  },
+  {
+    "field_ccr_key": "integration_category.automation",
+    "name": "Automation"
+  },
+  {
+    "field_ccr_key": "integration_category.hr-and-enterprise",
+    "name": "HR and enterprise"
+  },
+  {
+    "field_ccr_key": "integration_category.vehicle-and-device",
+    "name": "Vehicle and device"
+  }
+]

@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_person_type
+    - node.type.d_person
+  module:
+    - options
+id: node.d_person.field_person_type
+field_name: field_person_type
+entity_type: node
+bundle: d_person
+label: 'Person type'
+description: 'Person type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

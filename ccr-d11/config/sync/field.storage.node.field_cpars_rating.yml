@@ -1,0 +1,38 @@
+uuid: df798061-427b-441a-976f-1eb5449f4efe
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: sdzo9jFnkkb3i_6Cl1c7GRxd9St1RynNUkYs65m_GFo
+id: node.field_cpars_rating
+field_name: field_cpars_rating
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: exceptional
+      label: exceptional
+    -
+      value: very_good
+      label: 'very good'
+    -
+      value: satisfactory
+      label: satisfactory
+    -
+      value: marginal
+      label: marginal
+    -
+      value: unsatisfactory
+      label: unsatisfactory
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

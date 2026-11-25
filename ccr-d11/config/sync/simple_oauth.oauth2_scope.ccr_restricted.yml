@@ -1,0 +1,24 @@
+uuid: 9bde84c6-0b7d-462a-9bae-0c53ea987a43
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: yuKPzFzAS8bZlhbsTwpbCu0EimazU3AT9DnhWXUX6GM
+id: ccr_restricted
+name: 'ccr:restricted'
+description: 'Read records with restricted sensitivity. Federal deliverables only.'
+grant_types:
+  authorization_code:
+    status: true
+    description: ''
+  client_credentials:
+    status: true
+    description: ''
+  refresh_token:
+    status: true
+    description: ''
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration:
+  permission: 'access ccr restricted content'

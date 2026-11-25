@@ -1,0 +1,21 @@
+uuid: dc3d973f-59ad-4dcb-82e4-d5fb0af98378
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: market
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: R4GP6jFMCDABIli9yhlBn7JzmZ7qz-0pPzhUyJ_r72U
+name: 'Use case'
+type: d_use_case
+description: 'A client problem solved by combining products, solutions and services. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

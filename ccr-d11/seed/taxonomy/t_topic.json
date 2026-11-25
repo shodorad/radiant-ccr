@@ -1,0 +1,38 @@
+[
+  {
+    "field_ccr_key": "topic.applied-ai",
+    "name": "Applied AI"
+  },
+  {
+    "field_ccr_key": "topic.agentic-ai",
+    "name": "Agentic AI"
+  },
+  {
+    "field_ccr_key": "topic.autonomous-operations",
+    "name": "Autonomous operations"
+  },
+  {
+    "field_ccr_key": "topic.data-platforms",
+    "name": "Data platforms"
+  },
+  {
+    "field_ccr_key": "topic.cx",
+    "name": "CX"
+  },
+  {
+    "field_ccr_key": "topic.modernization",
+    "name": "Modernization"
+  },
+  {
+    "field_ccr_key": "topic.design-systems",
+    "name": "Design systems"
+  },
+  {
+    "field_ccr_key": "topic.change-management",
+    "name": "Change management"
+  },
+  {
+    "field_ccr_key": "topic.telematics",
+    "name": "Telematics"
+  }
+]

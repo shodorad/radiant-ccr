@@ -1,0 +1,14 @@
+uuid: bb00f4c2-f4a5-4b9b-8b3a-d2025bd7eaeb
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_rendering_service
+  module:
+    - user
+id: user_remove_role_action.ccr_rendering_service
+label: 'Remove the Rendering service role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: ccr_rendering_service

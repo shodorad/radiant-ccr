@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_team_roles
+    - node.type.f_engagement
+    - node.type.f_team_role
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:teamRoles'
+id: node.f_engagement.field_ref_team_roles
+field_name: field_ref_team_roles
+entity_type: node
+bundle: f_engagement
+label: 'Team roles'
+description: 'Team roles.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_team_role: f_team_role
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,26 @@
+uuid: 937b143f-6778-42f8-978b-c7eafd08bb4a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_skill_description
+    - node.type.g_skill
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 1024
+_core:
+  default_config_hash: FYcU8RHoWeu4XXPZh5NK8oYHaxYLnMU16WZZXhfAuHw
+id: node.g_skill.field_skill_description
+field_name: field_skill_description
+entity_type: node
+bundle: g_skill
+label: Description
+description: 'When to use the skill. Claude reads this to decide whether it applies.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

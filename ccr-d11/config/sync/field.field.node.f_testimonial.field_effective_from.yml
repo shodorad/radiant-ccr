@@ -1,0 +1,27 @@
+uuid: 9f115698-0b28-485b-8ded-b650f9b1b546
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_effective_from
+    - node.type.f_testimonial
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: tUG_KKeyUx7LIkQE1ZbCrUaFoaxyqGMWNz-tguzFg3c
+id: node.f_testimonial.field_effective_from
+field_name: field_effective_from
+entity_type: node
+bundle: f_testimonial
+label: 'Effective from'
+description: 'Start of validity. Required on messaging records.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

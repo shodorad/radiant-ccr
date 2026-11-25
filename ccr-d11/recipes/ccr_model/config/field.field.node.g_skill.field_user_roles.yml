@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_user_roles
+    - node.type.g_skill
+  module:
+    - options
+id: node.g_skill.field_user_roles
+field_name: field_user_roles
+entity_type: node
+bundle: g_skill
+label: 'Audience of users'
+description: 'Drupal roles allowed to load the skill.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

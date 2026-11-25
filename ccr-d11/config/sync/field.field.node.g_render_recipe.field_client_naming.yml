@@ -1,0 +1,27 @@
+uuid: 50027e9f-fac6-4aee-8fe0-761960ab5e1a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_naming
+    - node.type.g_render_recipe
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: 0XY5AflGvLoAMtvegAmJKgQwWhN5otwIILHLhAu3ttk
+id: node.g_render_recipe.field_client_naming
+field_name: field_client_naming
+entity_type: node
+bundle: g_render_recipe
+label: 'Client naming'
+description: 'Required where a client is referenced. Anonymized replaces the client name with its anonymized label and strips logos; prohibited withholds the client entirely.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

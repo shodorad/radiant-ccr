@@ -1,0 +1,9 @@
+create ccr_rendition:
+  title: 'Create rendition records'
+  description: 'Rendering service and generators (scope ccr:rendition:write).'
+view ccr_rendition:
+  title: 'View rendition records'
+review ccr_rendition:
+  title: 'Review renditions (change status and reviewer only)'
+view ccr readiness:
+  title: 'View generation target readiness'

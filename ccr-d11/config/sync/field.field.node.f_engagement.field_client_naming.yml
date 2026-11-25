@@ -1,0 +1,27 @@
+uuid: 3c459c66-1f87-4290-91f3-528d86ac0ae5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_naming
+    - node.type.f_engagement
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: yPgWUD-BizbSwZF60A6gCPHfRRp4kyqc6Qqk4uXSCtc
+id: node.f_engagement.field_client_naming
+field_name: field_client_naming
+entity_type: node
+bundle: f_engagement
+label: 'Client naming'
+description: 'Required where a client is referenced. Anonymized replaces the client name with its anonymized label and strips logos; prohibited withholds the client entirely.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

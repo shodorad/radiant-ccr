@@ -1,0 +1,27 @@
+uuid: 3e21bd4c-4f7c-45ad-b204-fd37f2d5304f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_effective_from
+    - node.type.d_solution
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: 9MugyUHee6NtRwaOTrRcqW_awKo5xRFzgmyCeUdRW2Y
+id: node.d_solution.field_effective_from
+field_name: field_effective_from
+entity_type: node
+bundle: d_solution
+label: 'Effective from'
+description: 'Start of validity. Required on messaging records.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

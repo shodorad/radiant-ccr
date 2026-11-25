@@ -1,0 +1,23 @@
+uuid: 0013dfae-2f55-4674-8bb8-048f8f381f1b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_logo_rights
+    - node.type.d_client
+  module:
+    - options
+_core:
+  default_config_hash: K2jV8hEgNHwomnA_QPYwMKo0i9WEiwhCTW-skzNefmM
+id: node.d_client.field_logo_rights
+field_name: field_logo_rights
+entity_type: node
+bundle: d_client
+label: 'Logo rights'
+description: 'Logo rights.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

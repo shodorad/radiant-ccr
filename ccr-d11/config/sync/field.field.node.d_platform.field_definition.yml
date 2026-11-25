@@ -1,0 +1,27 @@
+uuid: dbbf4cf0-8924-441c-8dcd-8b4644795cfc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_definition
+    - node.type.d_platform
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 300
+    schema_org: description
+_core:
+  default_config_hash: 1ciGYuQ7An-Kg6YrrcBkjufeh1CmDBrLKOpaJOqXXI4
+id: node.d_platform.field_definition
+field_name: field_definition
+entity_type: node
+bundle: d_platform
+label: 'Factual definition'
+description: 'schema.org description.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

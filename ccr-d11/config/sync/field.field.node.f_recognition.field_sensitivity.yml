@@ -1,0 +1,30 @@
+uuid: 941b6fc9-fd26-45ce-95d6-0f3eec8fdd0f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sensitivity
+    - node.type.f_recognition
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: RvAivPjWiqPuClPZZ8mH7o8rNWGK4-E9lAcnciuGdZ8
+id: node.f_recognition.field_sensitivity
+field_name: field_sensitivity
+entity_type: node
+bundle: f_recognition
+label: Sensitivity
+description: 'Restricted records are reachable only with the ccr:restricted scope.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

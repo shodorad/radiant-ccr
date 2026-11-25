@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_valid_until
+    - node.type.f_client_reference
+  module:
+    - datetime
+id: node.f_client_reference.field_valid_until
+field_name: field_valid_until
+entity_type: node
+bundle: f_client_reference
+label: Expires
+description: Expires.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

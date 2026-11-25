@@ -1,0 +1,14 @@
+uuid: 4723bd7a-e395-4607-b1e9-cc9b4a6f1123
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_admin
+  module:
+    - user
+id: user_remove_role_action.ccr_admin
+label: 'Remove the CCR admin role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: ccr_admin

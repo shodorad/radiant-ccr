@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_quote
+    - node.type.f_testimonial
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 600
+id: node.f_testimonial.field_quote
+field_name: field_quote
+entity_type: node
+bundle: f_testimonial
+label: Quote
+description: 'Verbatim, client-approved.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

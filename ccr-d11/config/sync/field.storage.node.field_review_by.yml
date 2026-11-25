@@ -1,0 +1,26 @@
+uuid: 83c12525-05ce-4a3a-874a-ffdcb29f37d9
+langcode: en
+status: true
+dependencies:
+  module:
+    - datetime
+    - field_permissions
+    - node
+third_party_settings:
+  field_permissions:
+    permission_type: custom
+_core:
+  default_config_hash: QCteVFJN6tr0QWGk2Csx-snWvr13Xi-3slWgbUpcgGc
+id: node.field_review_by
+field_name: field_review_by
+entity_type: node
+type: datetime
+settings:
+  datetime_type: date
+module: datetime
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

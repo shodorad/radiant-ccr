@@ -1,0 +1,35 @@
+uuid: d3d35a2f-5342-4cf4-a055-da8fed8c9e73
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_industry
+    - node.type.d_use_case
+    - taxonomy.vocabulary.t_industry
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:industry'
+_core:
+  default_config_hash: 80o4j-Ml7R1OsmqzUkozaLlNVM_FrrJOMi3UBSBbOHw
+id: node.d_use_case.field_ref_industry
+field_name: field_ref_industry
+entity_type: node
+bundle: d_use_case
+label: Industry
+description: Industry.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_industry: t_industry
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

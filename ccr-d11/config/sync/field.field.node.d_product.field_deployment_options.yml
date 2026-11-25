@@ -1,0 +1,23 @@
+uuid: 4c041ee5-e69f-4129-b25b-4ed5972b98b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_deployment_options
+    - node.type.d_product
+  module:
+    - options
+_core:
+  default_config_hash: HuhmdJ6dmUZm2MJ89nm2It5Wvxa0Gx-o6RHV_oONHCc
+id: node.d_product.field_deployment_options
+field_name: field_deployment_options
+entity_type: node
+bundle: d_product
+label: 'Deployment options'
+description: 'Deployment options.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,21 @@
+uuid: 0f701abf-f2d7-46c8-adad-11c36021f9da
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_alt_labels
+    - taxonomy.vocabulary.t_topic
+_core:
+  default_config_hash: 3cp9iQ2wbcRF0rFbMhni_UQKMxi0S4f-trHD8kwDW6s
+id: taxonomy_term.t_topic.field_alt_labels
+field_name: field_alt_labels
+entity_type: taxonomy_term
+bundle: t_topic
+label: 'Alternate labels'
+description: 'SKOS altLabel: synonyms and legacy names.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

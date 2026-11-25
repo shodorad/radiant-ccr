@@ -1,0 +1,35 @@
+uuid: aabc3feb-3b67-4715-80d1-353cd824b3a7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_solutions
+    - node.type.d_service
+    - node.type.d_solution
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:solutions'
+_core:
+  default_config_hash: dVWlTkdjOXVmkQ2HxyglXcI_Ydtpx6qJbIbMPhLqXXs
+id: node.d_service.field_ref_solutions
+field_name: field_ref_solutions
+entity_type: node
+bundle: d_service
+label: Solutions
+description: Solutions.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_solution: d_solution
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

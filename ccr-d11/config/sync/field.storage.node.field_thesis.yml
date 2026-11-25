@@ -1,0 +1,21 @@
+uuid: d8497df2-4c1d-4628-99fa-fd54e7419e13
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: PRjt6aLVzdTDqz-Y6J6t6UUcF5bP_olA798OShhR6y0
+id: node.field_thesis
+field_name: field_thesis
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

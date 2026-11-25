@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_style_rules
+    - node.type.g_brand_voice
+id: node.g_brand_voice.field_style_rules
+field_name: field_style_rules
+entity_type: node
+bundle: g_brand_voice
+label: 'Punctuation and style rules'
+description: 'For example "no em dashes", "no contrast statements".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

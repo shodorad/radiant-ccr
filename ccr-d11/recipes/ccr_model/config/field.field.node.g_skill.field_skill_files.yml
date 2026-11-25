@@ -1,0 +1,29 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_skill_files
+    - media.type.document
+    - node.type.g_skill
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:skillFiles'
+id: node.g_skill.field_skill_files
+field_name: field_skill_files
+entity_type: node
+bundle: g_skill
+label: 'Reference files'
+description: 'Templates or examples the skill points to, for example the Radiant PowerPoint template.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      document: document
+    auto_create: false
+field_type: entity_reference

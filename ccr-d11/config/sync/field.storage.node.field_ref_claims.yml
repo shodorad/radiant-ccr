@@ -1,0 +1,21 @@
+uuid: cb6026f2-c11c-4588-825a-a9d22299df44
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: NZv0riBTjbatLgzudjprYCymqilltmiA4VvR-i3lD9g
+id: node.field_ref_claims
+field_name: field_ref_claims
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

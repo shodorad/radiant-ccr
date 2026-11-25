@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_review_required
+    - node.type.g_render_recipe
+id: node.g_render_recipe.field_review_required
+field_name: field_review_required
+entity_type: node
+bundle: g_render_recipe
+label: 'Human review required'
+description: 'Human review required.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

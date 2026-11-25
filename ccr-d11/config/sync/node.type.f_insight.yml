@@ -1,0 +1,21 @@
+uuid: d2f4edc7-6d4a-46df-a300-e3d6d8eeec90
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: fragment
+    group: ''
+    schema_org: CreativeWork
+    rules: {  }
+_core:
+  default_config_hash: 2-dWh1prltwzawp4DevP62lwdJzxnz3syxl4pSo_srQ
+name: Insight
+type: f_insight
+description: 'A point of view by a named author. schema.org CreativeWork.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

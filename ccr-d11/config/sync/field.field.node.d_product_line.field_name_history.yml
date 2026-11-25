@@ -1,0 +1,26 @@
+uuid: 85811c5e-4cf4-4658-bf80-6f8020801806
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_name_history
+    - node.type.d_product_line
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: alternateName
+_core:
+  default_config_hash: tuzE315o4Yj3_2OGSKcxDk09npsFtco1gC_Txn_9PVQ
+id: node.d_product_line.field_name_history
+field_name: field_name_history
+entity_type: node
+bundle: d_product_line
+label: 'Previous names'
+description: 'For example "Insights Factory", "Radiant.ai". schema.org alternateName.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

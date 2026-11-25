@@ -1,0 +1,38 @@
+uuid: 60c13a6f-4a70-4508-8cf7-91c1f21218d2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verified_by
+    - node.type.f_value_prop
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+    predicate: 'prov:wasAttributedTo'
+_core:
+  default_config_hash: bv0xoOlYgISbXx7U5PUkZ_6DvMTjHigEEGhxkYn7FlI
+id: node.f_value_prop.field_verified_by
+field_name: field_verified_by
+entity_type: node
+bundle: f_value_prop
+label: 'Verified by'
+description: 'The SME verifier who checked this record against its source. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:user'
+  handler_settings:
+    target_bundles: null
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+    filter:
+      type: _none
+    include_anonymous: false
+field_type: entity_reference

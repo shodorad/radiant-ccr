@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_end_date
+    - node.type.f_engagement
+  module:
+    - datetime
+id: node.f_engagement.field_end_date
+field_name: field_end_date
+entity_type: node
+bundle: f_engagement
+label: 'End date'
+description: 'Empty means ongoing.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

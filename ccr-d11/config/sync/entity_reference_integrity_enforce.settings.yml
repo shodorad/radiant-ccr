@@ -1,0 +1,6 @@
+_core:
+  default_config_hash: 8gwG5hTvIhM_TZyyG2_Vdl7g63M1Rp8-t4jtTcE2vdk
+enabled_entity_type_ids:
+  node: node
+  taxonomy_term: taxonomy_term
+  media: media

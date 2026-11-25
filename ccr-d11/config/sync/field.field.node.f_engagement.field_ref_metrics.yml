@@ -1,0 +1,35 @@
+uuid: 6b0dc220-4b5e-448b-92f3-681a180303c4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_metrics
+    - node.type.f_engagement
+    - node.type.f_metric
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:metrics'
+_core:
+  default_config_hash: IJCWSOD3hI5RETzdaWmDwoQVX6IYzgPAkggOZDoWIvM
+id: node.f_engagement.field_ref_metrics
+field_name: field_ref_metrics
+entity_type: node
+bundle: f_engagement
+label: Outcomes
+description: Outcomes.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_metric: f_metric
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

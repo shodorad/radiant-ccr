@@ -1,0 +1,26 @@
+uuid: 11c2abe5-aa8b-4831-ba35-821cd4baf807
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_education
+    - node.type.d_person
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: alumniOf
+_core:
+  default_config_hash: YczaNmeyjNXnQisUnao8htCcQ0z6Z8yPd_ppZo7CE6w
+id: node.d_person.field_education
+field_name: field_education
+entity_type: node
+bundle: d_person
+label: Education
+description: 'Degree, institution. schema.org alumniOf.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

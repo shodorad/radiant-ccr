@@ -1,0 +1,33 @@
+[
+  {
+    "field_ccr_key": "service_family.enabler",
+    "name": "Enabler"
+  },
+  {
+    "field_ccr_key": "service_family.ai-service-line",
+    "name": "AI service line"
+  },
+  {
+    "field_ccr_key": "service_family.accelerator",
+    "name": "Accelerator"
+  },
+  {
+    "field_ccr_key": "service_family.product-service",
+    "name": "Product service"
+  },
+  {
+    "field_ccr_key": "service_family.implementation",
+    "name": "Implementation",
+    "parent": "service_family.product-service"
+  },
+  {
+    "field_ccr_key": "service_family.onboarding",
+    "name": "Onboarding",
+    "parent": "service_family.product-service"
+  },
+  {
+    "field_ccr_key": "service_family.managed",
+    "name": "Managed",
+    "parent": "service_family.product-service"
+  }
+]

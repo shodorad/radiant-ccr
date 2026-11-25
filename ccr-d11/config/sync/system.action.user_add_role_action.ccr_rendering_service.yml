@@ -1,0 +1,14 @@
+uuid: 20579b6d-4680-4a3d-b2a3-2241b13402d3
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_rendering_service
+  module:
+    - user
+id: user_add_role_action.ccr_rendering_service
+label: 'Add the Rendering service role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: ccr_rendering_service

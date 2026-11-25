@@ -1,0 +1,44 @@
+uuid: cee6e3cb-9ada-42e2-af6f-0b539a6ffc13
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: n4v4InVTUIJEwqckRMYJZWh0XlJkwwbc0zOjqjCgkl8
+id: node.field_rule_type
+field_name: field_rule_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: prohibited_claim
+      label: 'prohibited claim'
+    -
+      value: required_disclaimer
+      label: 'required disclaimer'
+    -
+      value: competitor_rule
+      label: 'competitor rule'
+    -
+      value: client_naming_rule
+      label: 'client naming rule'
+    -
+      value: sensitivity_rule
+      label: 'sensitivity rule'
+    -
+      value: legal_rule
+      label: 'legal rule'
+    -
+      value: pricing_rule
+      label: 'pricing rule'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,41 @@
+uuid: 22d40c4e-46d6-497c-b6c9-4ba472206f16
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: jRHN8pwleiFxarlLcW6dcMNzkqgwbNs_ymo9jTnE7H4
+id: node.field_proof_preference
+field_name: field_proof_preference
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: past_performance
+      label: 'past performance'
+    -
+      value: cpars
+      label: CPARS
+    -
+      value: roi_metrics
+      label: 'ROI metrics'
+    -
+      value: case_studies
+      label: 'case studies'
+    -
+      value: certifications
+      label: certifications
+    -
+      value: references
+      label: references
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

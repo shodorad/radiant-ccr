@@ -1,0 +1,27 @@
+uuid: b4df692c-bf3a-48c5-926c-555dfe5afc81
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_definition
+    - node.type.d_product
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 300
+    schema_org: description
+_core:
+  default_config_hash: iB28y2ewzwT58cPGzh8ZmGZ-EFFQjMjnRbC1x1s3wqQ
+id: node.d_product.field_definition
+field_name: field_definition
+entity_type: node
+bundle: d_product
+label: 'Factual definition'
+description: 'schema.org description.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

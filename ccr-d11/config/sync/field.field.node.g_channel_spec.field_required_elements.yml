@@ -1,0 +1,21 @@
+uuid: b6c4181d-918c-4342-a130-d00586a2fca0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_required_elements
+    - node.type.g_channel_spec
+_core:
+  default_config_hash: VJq3KFy0-qWb_G1-oKh6XEtxl5yeDsjymEOspRxMrz8
+id: node.g_channel_spec.field_required_elements
+field_name: field_required_elements
+entity_type: node
+bundle: g_channel_spec
+label: 'Required elements'
+description: 'For example "call to action on final slide".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

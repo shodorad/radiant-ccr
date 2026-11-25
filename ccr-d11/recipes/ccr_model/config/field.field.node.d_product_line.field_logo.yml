@@ -1,0 +1,30 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_logo
+    - media.type.image
+    - node.type.d_product_line
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: logo
+    predicate: 'schema:logo'
+id: node.d_product_line.field_logo
+field_name: field_logo
+entity_type: node
+bundle: d_product_line
+label: Logo
+description: 'schema.org logo.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    auto_create: false
+field_type: entity_reference

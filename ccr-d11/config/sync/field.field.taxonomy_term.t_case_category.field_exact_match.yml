@@ -1,0 +1,25 @@
+uuid: 6d6c8f7e-bcee-4e32-aaeb-0296be6b7b4e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_exact_match
+    - taxonomy.vocabulary.t_case_category
+  module:
+    - link
+_core:
+  default_config_hash: JHOr8MkzAkLmBKQ4rLu3IHbFS--b-vQw60-NCtk9Lrc
+id: taxonomy_term.t_case_category.field_exact_match
+field_name: field_exact_match
+entity_type: taxonomy_term
+bundle: t_case_category
+label: 'External match'
+description: 'SKOS exactMatch, for example a schema.org or NAICS URI.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

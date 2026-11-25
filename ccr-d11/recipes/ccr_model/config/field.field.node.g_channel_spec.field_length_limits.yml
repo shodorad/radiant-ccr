@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_length_limits
+    - node.type.g_channel_spec
+id: node.g_channel_spec.field_length_limits
+field_name: field_length_limits
+entity_type: node
+bundle: g_channel_spec
+label: 'Length limits'
+description: 'For example "slide title 12 words max", "meta description 155 characters".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

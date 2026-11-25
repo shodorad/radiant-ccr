@@ -1,0 +1,151 @@
+uuid: d63057c2-ef93-4d90-af68-ebde65f3067f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.t_compliance.field_alt_labels
+    - field.field.taxonomy_term.t_compliance.field_ccr_key
+    - field.field.taxonomy_term.t_compliance.field_definition
+    - field.field.taxonomy_term.t_compliance.field_deprecated
+    - field.field.taxonomy_term.t_compliance.field_exact_match
+    - field.field.taxonomy_term.t_compliance.field_ref_linked_entity
+    - taxonomy.vocabulary.t_compliance
+  module:
+    - field_group
+    - link
+third_party_settings:
+  field_group:
+    group_tabs:
+      children:
+        - group_core
+        - group_references
+        - group_governance
+      label: Tabs
+      region: content
+      parent_name: ''
+      weight: -10
+      format_type: tabs
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        direction: horizontal
+        width_breakpoint: 640
+    group_core:
+      children:
+        - name
+        - field_alt_labels
+        - field_definition
+        - field_exact_match
+        - field_deprecated
+      label: Core
+      region: content
+      parent_name: group_tabs
+      weight: 1
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: open
+        description: ''
+        required_fields: true
+    group_references:
+      children:
+        - field_ref_linked_entity
+      label: References
+      region: content
+      parent_name: group_tabs
+      weight: 2
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+    group_governance:
+      children:
+        - field_ccr_key
+      label: Governance
+      region: content
+      parent_name: group_tabs
+      weight: 3
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+_core:
+  default_config_hash: PK7sIf8vTjABS7LXd08g6R4ciOca77v4jfxFYAJZytk
+id: taxonomy_term.t_compliance.default
+targetEntityType: taxonomy_term
+bundle: t_compliance
+mode: default
+content:
+  field_alt_labels:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ccr_key:
+    type: string_textfield
+    weight: 6
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_definition:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 3
+      placeholder: ''
+    third_party_settings: {  }
+  field_deprecated:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_exact_match:
+    type: link_default
+    weight: 3
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_ref_linked_entity:
+    type: entity_reference_autocomplete
+    weight: 4
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  description: true
+  langcode: true
+  path: true
+  status: true

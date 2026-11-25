@@ -1,0 +1,35 @@
+uuid: e0c32478-d93a-4b47-926d-c9e7060d9834
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_engagement
+    - node.type.f_engagement
+    - node.type.f_metric
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:engagement'
+_core:
+  default_config_hash: T2e6JoCfj_73SnySECFcs4YXJy6V67REEW0zHRjamO0
+id: node.f_metric.field_ref_engagement
+field_name: field_ref_engagement
+entity_type: node
+bundle: f_metric
+label: Engagement
+description: Engagement.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_engagement: f_engagement
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

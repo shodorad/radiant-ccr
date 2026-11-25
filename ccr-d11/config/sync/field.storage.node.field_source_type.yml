@@ -1,0 +1,44 @@
+uuid: 6878c2f8-8b2d-403a-b577-ffc2c5c6f786
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: PpHli6rE4S6q6Dpmz-HQbE2du6OT0ZvkyobUjjyN3s8
+id: node.field_source_type
+field_name: field_source_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: contract_document
+      label: 'contract document'
+    -
+      value: cpars
+      label: CPARS
+    -
+      value: client_approved
+      label: client-approved
+    -
+      value: internal_analysis
+      label: 'internal analysis'
+    -
+      value: sme_statement
+      label: 'SME statement'
+    -
+      value: public_record
+      label: 'public record'
+    -
+      value: product_telemetry
+      label: 'product telemetry'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

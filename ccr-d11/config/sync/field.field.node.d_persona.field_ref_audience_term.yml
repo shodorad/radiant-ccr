@@ -1,0 +1,35 @@
+uuid: bbe8a4a0-ad13-46a7-a905-34bcd3c7c2f6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_audience_term
+    - node.type.d_persona
+    - taxonomy.vocabulary.t_audience
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:audienceTerm'
+_core:
+  default_config_hash: XqdJRQnU6lrx5HQV00qw0fuQu0RWFbIc4ChhrmHLWZM
+id: node.d_persona.field_ref_audience_term
+field_name: field_ref_audience_term
+entity_type: node
+bundle: d_persona
+label: 'Audience term'
+description: 'Audience term.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_audience: t_audience
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

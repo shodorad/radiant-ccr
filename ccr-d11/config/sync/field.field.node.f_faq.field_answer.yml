@@ -1,0 +1,27 @@
+uuid: 4b01902f-31c0-49fa-ad2b-1c847dcb40f5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_answer
+    - node.type.f_faq
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 800
+    schema_org: acceptedAnswer
+_core:
+  default_config_hash: sZ3cRYFssgQ7ScGK_I6CeUIfzDHDUYcZ_-qXlSSgWYs
+id: node.f_faq.field_answer
+field_name: field_answer
+entity_type: node
+bundle: f_faq
+label: Answer
+description: 'schema.org acceptedAnswer.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

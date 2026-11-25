@@ -1,0 +1,17 @@
+uuid: 6b761478-7dfb-4488-b349-6aff54377e04
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: 'Case studies, services'
+_core:
+  default_config_hash: cGLcrBlVBBWbWYg8MDZ6m_TQmvtr_wmyab7X1BwWrFk
+name: 'Impact area (case category)'
+vid: t_case_category
+description: 'Used by: Case studies, services. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

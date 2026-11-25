@@ -1,0 +1,170 @@
+[
+  {
+    "field_ccr_key": "message.autonomous-enterprise",
+    "title": "Autonomous Enterprise",
+    "field_message_type": "positioning_theme",
+    "field_message_text": "Autonomous Enterprise",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_effective_from": "2027-01-01",
+    "field_source_type": "internal_analysis",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Positioning from 2027 onward (spec 16). Headline, supporting statement and pillars are not supplied yet; generation targets stay blocked on messaging until they are approved."
+  },
+  {
+    "field_ccr_key": "message.legacy-positioning-statement",
+    "title": "Current positioning statement (radiant.digital)",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Radiant helps organizations accelerate digital transformation through Applied AI to deliver practical, real-world solutions that create measurable business value.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_source_type": "public_record",
+    "field_source": [
+      "https://radiant.digital"
+    ],
+    "moderation_state": "retired",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Pre-2027 positioning, imported retired for history only (spec 16)."
+  },
+  {
+    "field_ccr_key": "message.legacy-ai-fabric",
+    "title": "Radiant's AI Fabric (framework statement)",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "We infuse intelligence into every enabler to deliver results faster, better, and more efficiently.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_source_type": "public_record",
+    "field_source": [
+      "https://radiant.digital"
+    ],
+    "moderation_state": "retired",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Pre-2027 positioning, imported retired for history only (spec 16)."
+  },
+  {
+    "field_ccr_key": "message.legacy-pillar-digital-strategy-and-experience",
+    "title": "Legacy pillar: Digital Strategy and Experience",
+    "field_message_type": "pillar",
+    "field_message_text": "Design and optimize experiences faster with AI-driven insight and automation.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_source_type": "public_record",
+    "field_source": [
+      "https://radiant.digital"
+    ],
+    "moderation_state": "retired",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Pre-2027 pillar copy, imported retired for history only (spec 16)."
+  },
+  {
+    "field_ccr_key": "message.legacy-pillar-product-development-and-integration",
+    "title": "Legacy pillar: Product Development and Integration",
+    "field_message_type": "pillar",
+    "field_message_text": "Accelerate delivery and reduce cost through AI-enabled development.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_source_type": "public_record",
+    "field_source": [
+      "https://radiant.digital"
+    ],
+    "moderation_state": "retired",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Pre-2027 pillar copy, imported retired for history only (spec 16)."
+  },
+  {
+    "field_ccr_key": "message.legacy-pillar-cloud-transformation",
+    "title": "Legacy pillar: Cloud Transformation",
+    "field_message_type": "pillar",
+    "field_message_text": "Enhance scalability and performance with AI-optimized infrastructure.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_source_type": "public_record",
+    "field_source": [
+      "https://radiant.digital"
+    ],
+    "moderation_state": "retired",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Pre-2027 pillar copy, imported retired for history only (spec 16)."
+  },
+  {
+    "field_ccr_key": "message.legacy-pillar-analytics-data-science",
+    "title": "Legacy pillar: Analytics, Data Science",
+    "field_message_type": "pillar",
+    "field_message_text": "Turn data into real-time intelligence for faster decisions.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_source_type": "public_record",
+    "field_source": [
+      "https://radiant.digital"
+    ],
+    "moderation_state": "retired",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Pre-2027 pillar copy, imported retired for history only (spec 16)."
+  },
+  {
+    "field_ccr_key": "message.legacy-pillar-organizational-transformation",
+    "title": "Legacy pillar: Organizational Transformation",
+    "field_message_type": "pillar",
+    "field_message_text": "Empower people and processes with AI enablement.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_source_type": "public_record",
+    "field_source": [
+      "https://radiant.digital"
+    ],
+    "moderation_state": "retired",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Pre-2027 pillar copy, imported retired for history only (spec 16)."
+  },
+  {
+    "field_ccr_key": "message.legacy-pillar-skilled-workforce-solutions",
+    "title": "Legacy pillar: Skilled Workforce Solutions",
+    "field_message_type": "pillar",
+    "field_message_text": "Build and scale teams fast with AI-matched talent.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_source_type": "public_record",
+    "field_source": [
+      "https://radiant.digital"
+    ],
+    "moderation_state": "retired",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Pre-2027 pillar copy, imported retired for history only (spec 16)."
+  }
+]

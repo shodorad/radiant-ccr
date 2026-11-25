@@ -1,0 +1,14 @@
+uuid: 3f8a71e1-b5cd-48ec-ae96-d2ecf777bbd0
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_admin
+  module:
+    - user
+id: user_add_role_action.ccr_admin
+label: 'Add the CCR admin role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: ccr_admin

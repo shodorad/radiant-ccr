@@ -1,0 +1,23 @@
+uuid: 863d2b72-ec56-4b40-9177-40281fb89e6a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_deprecated
+    - taxonomy.vocabulary.t_channel
+_core:
+  default_config_hash: 4tjjG4JYcwjrzZXU6ps4IsgVi2LscGprOoOSoiHMViA
+id: taxonomy_term.t_channel.field_deprecated
+field_name: field_deprecated
+entity_type: taxonomy_term
+bundle: t_channel
+label: Deprecated
+description: 'Hides the term from pickers while keeping history.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

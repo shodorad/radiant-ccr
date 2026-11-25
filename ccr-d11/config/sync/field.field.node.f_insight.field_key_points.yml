@@ -1,0 +1,21 @@
+uuid: bbd7de7a-9975-442c-9bfb-0c85f61e9e8e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_key_points
+    - node.type.f_insight
+_core:
+  default_config_hash: wRpVrJS8e7xxkwx6W5doXyOtZ7zijcdTh7yGTJSUuCM
+id: node.f_insight.field_key_points
+field_name: field_key_points
+entity_type: node
+bundle: f_insight
+label: 'Key points'
+description: 'Key points.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -15,3 +15,13 @@ New in this repo:
 - **Auth is per-tester shared keys** (`MCP_KEYS`), by Bearer header or `/mcp/<key>`. Never log request URLs.
 
 Checks: `cd mcp && npm test` (17), `cd renderer && npm test` (50).
+
+## ccr-d11: the v1.0 CCR (Drupal 11)
+
+`ccr-d11/` is the new headless Drupal 11 CCR built to `Radiant-CCR-Drupal-Configuration-Spec-v1.0.docx`. It is separate from the POC above; don't mix them. Start with `ccr-d11/README.md` and `ccr-d11/docs/build-notes.md` (departures from the spec, open items, acceptance status).
+
+- **The model is data.** Edit `ccr-d11/model/*.yml`, then run `scripts/build-model.php`, `scripts/export-recipe.php` and `drush config:export`. Never hand-edit `recipes/ccr_model/config` or `config/sync`.
+- **Every governed read needs a channel and a use.** The filter is `ccr_governance` (query and entity access). Don't add a read path that skips `GovernanceContext::open()`.
+- **Seed only what a source states.** Unsupplied records are `PLACEHOLDER` with AI use prohibited; nothing seeds as approved.
+
+Checks: `cd ccr-d11 && ddev exec ./vendor/bin/phpunit -c phpunit.ccr.xml` (40). Fresh build: `./scripts/rebuild.sh`.

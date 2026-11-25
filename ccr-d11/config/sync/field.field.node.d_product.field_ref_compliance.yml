@@ -1,0 +1,35 @@
+uuid: d1c3648b-9a68-4b91-98d7-7f9885c1dd17
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_compliance
+    - node.type.d_product
+    - taxonomy.vocabulary.t_compliance
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:compliance'
+_core:
+  default_config_hash: p1j5W1-cslmTvGWRuPXEuLlBgMIaJ-kdmhrdHeifEkk
+id: node.d_product.field_ref_compliance
+field_name: field_ref_compliance
+entity_type: node
+bundle: d_product
+label: Compliance
+description: Compliance.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_compliance: t_compliance
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

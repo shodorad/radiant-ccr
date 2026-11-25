@@ -1,0 +1,35 @@
+uuid: cc93a194-f802-4f95-8939-1117822786be
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_subject_service
+    - node.type.d_service
+    - node.type.f_claim
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'schema:about'
+_core:
+  default_config_hash: 9uLRZFo0ZgYCV9t3G3MN89GtwvgITnBbqXnroWYE4-0
+id: node.f_claim.field_ref_subject_service
+field_name: field_ref_subject_service
+entity_type: node
+bundle: f_claim
+label: 'Subject service'
+description: 'Subject service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_service: d_service
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

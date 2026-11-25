@@ -1,0 +1,8 @@
+name: 'CCR MCP'
+type: module
+description: 'The ccr_* MCP tools, skill prompts and resources Claude Desktop uses to generate from the Radiant CCR (spec 14 and 14.1).'
+package: 'Radiant CCR'
+core_version_requirement: ^11.3
+dependencies:
+  - ccr_api:ccr_api
+  - mcp:mcp

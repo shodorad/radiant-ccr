@@ -1,0 +1,36 @@
+uuid: fdfed1bd-974b-4e5d-a824-759cd43169b6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_service_family
+    - node.type.d_service
+    - taxonomy.vocabulary.t_service_family
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: serviceType
+    predicate: 'schema:serviceType'
+_core:
+  default_config_hash: 2bPVkyI8YIYdpOfrp4sGnszn_Iy-N0bjw0fxMlDaCPo
+id: node.d_service.field_ref_service_family
+field_name: field_ref_service_family
+entity_type: node
+bundle: d_service
+label: 'Service family'
+description: 'schema.org serviceType.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_service_family: t_service_family
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

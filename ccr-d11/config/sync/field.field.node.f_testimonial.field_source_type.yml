@@ -1,0 +1,27 @@
+uuid: e8c4d195-6338-4e33-8d10-a8be6d19a8ad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.f_testimonial
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: 8EUD3GrNh5CznfOBEuUuyWoyoIS1WUne-M0GJl2A9-4
+id: node.f_testimonial.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: f_testimonial
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

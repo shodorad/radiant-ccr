@@ -1,0 +1,32 @@
+uuid: 43773e50-3b82-4103-ab4d-0cf2f5e2c48c
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: 6iwaAdbGvzgo2r0sfeQ2tZ4jiCZwMbtMJvOHxM0GV-4
+id: node.field_location_type
+field_name: field_location_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: headquarters
+      label: headquarters
+    -
+      value: office
+      label: office
+    -
+      value: delivery_center
+      label: 'delivery center'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

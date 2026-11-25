@@ -1,0 +1,20 @@
+uuid: 0917a483-d398-4345-b921-28d1b8d64d36
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.g_channel_spec
+_core:
+  default_config_hash: oFxBWFguoCS3fRWrvhNurOWixYIJjbkA50hgSQ5Xygk
+id: node.g_channel_spec.title
+field_name: title
+entity_type: node
+bundle: g_channel_spec
+label: 'Channel name'
+description: 'For example "Radiant deck, 16:9".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

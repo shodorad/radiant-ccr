@@ -1,0 +1,26 @@
+uuid: c919faab-ac7e-4a9b-8165-24add32415ee
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ccr_key
+    - node.type.d_use_case
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: rNrjDgXhWxWR_zNMth2xdO6HTNeJuMQ7VjxA8GCJ_Y0
+id: node.d_use_case.field_ccr_key
+field_name: field_ccr_key
+entity_type: node
+bundle: d_use_case
+label: 'Stable key'
+description: 'Lowercase stable key, set once: <bundle without prefix>.<slug>, for example product.tracklynk-lite. Generated from the title when left empty. Locked after first approval.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

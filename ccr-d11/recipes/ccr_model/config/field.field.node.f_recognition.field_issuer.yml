@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_issuer
+    - node.type.f_recognition
+id: node.f_recognition.field_issuer
+field_name: field_issuer
+entity_type: node
+bundle: f_recognition
+label: Issuer
+description: Issuer.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,29 @@
+uuid: f429bc41-12be-49ae-8e61-e8f0ad346768
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: fragment
+    group: ''
+    schema_org: ''
+    rules:
+      -
+        type: required_if
+        fields:
+          - field_client_naming
+        when_field: field_ref_client
+        operator: filled
+        values: {  }
+        stage: approval
+_core:
+  default_config_hash: VQGGpA_LaAgMW3uBXolJLHjsOJMb_qk9tGEaQTqG4MU
+name: Engagement
+type: f_engagement
+description: 'One piece of delivered work. The anchor for case studies, past performance and expert profiles. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

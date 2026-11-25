@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- CCR test suite. Run: ddev exec ./vendor/bin/phpunit -c phpunit.ccr.xml -->
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         bootstrap="web/core/tests/bootstrap.php"
+         colors="true"
+         cacheDirectory=".phpunit.cache"
+         displayDetailsOnTestsThatTriggerDeprecations="false">
+  <php>
+    <ini name="error_reporting" value="32767"/>
+    <ini name="memory_limit" value="-1"/>
+    <env name="SIMPLETEST_BASE_URL" value="http://localhost"/>
+    <env name="SIMPLETEST_DB" value="pgsql://db:db@db/db"/>
+    <env name="SYMFONY_DEPRECATIONS_HELPER" value="disabled"/>
+  </php>
+  <testsuites>
+    <testsuite name="ccr">
+      <directory>web/modules/custom/ccr_governance/tests</directory>
+      <directory>web/modules/custom/ccr_api/tests</directory>
+      <directory>web/modules/custom/ccr_mcp/tests</directory>
+    </testsuite>
+  </testsuites>
+</phpunit>

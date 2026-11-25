@@ -1,0 +1,21 @@
+uuid: d65c2890-d6cd-4a80-a0cd-0420b3a6b922
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_role
+    - node.type.f_team_role
+_core:
+  default_config_hash: ltz3nKmJkS0v8CngMqPvwaXPneJyB5pnKDKl2FxRPpI
+id: node.f_team_role.field_role
+field_name: field_role
+entity_type: node
+bundle: f_team_role
+label: Role
+description: Role.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

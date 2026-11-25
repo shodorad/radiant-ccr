@@ -1,0 +1,17 @@
+uuid: 2402b98a-2438-4fcf-9fc1-d54e1dc07155
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: 'Insights, expertise'
+_core:
+  default_config_hash: cay6gjVIhwE-jYY5hiIdNvvRW1UGXk8_RRs2gWju_u8
+name: Topic
+vid: t_topic
+description: 'Used by: Insights, expertise. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

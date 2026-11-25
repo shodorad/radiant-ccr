@@ -1,0 +1,165 @@
+# Spec section 9. Every fragment requires field_source_type,
+# field_verified_by, field_verified_on and field_confidence before approval
+# (declared in governance.yml).
+
+f_claim:
+  label: Claim
+  schema_org: ''
+  description: 'Any statement AI is allowed to make about Radiant, a product or a service.'
+  title: { label: Claim label, help: 'Internal label.' }
+  fields:
+    field_claim_statement: { label: Statement, type: text, max: 280, req: true, help: 'Exact approved wording, for example "40% faster time to value".' }
+    field_claim_type: { label: Claim type, type: list, values: [performance, scale, capability, recognition, positioning, comparative], req: true }
+    field_ref_subject_org: { label: Subject organization, type: ref, target: [d_organization], predicate: 'schema:about' }
+    field_ref_subject_product: { label: Subject product, type: ref, target: [d_product], predicate: 'schema:about' }
+    field_ref_subject_service: { label: Subject service, type: ref, target: [d_service], predicate: 'schema:about' }
+    field_ref_metrics: { label: Supporting metrics, type: ref, target: [f_metric], card: unlimited, predicate: 'ccr:supportedBy' }
+    field_ref_engagements: { label: Supporting engagements, type: ref, target: [f_engagement], card: unlimited, predicate: 'ccr:supportedBy' }
+    field_claim_qualifier: { label: Qualifier, type: string, help: 'Conditions that must appear with the claim, for example "across 10 deployments, 2025".' }
+    field_ref_superseded_by: { label: Superseded by, type: ref, target: [f_claim], predicate: 'ccr:supersededBy', help: 'Set on the old claim. When the claim named here is approved, this claim is retired automatically.' }
+  rules:
+    - { type: one_of, fields: [field_ref_subject_org, field_ref_subject_product, field_ref_subject_service] }
+    - { type: required_if, fields: [field_ref_metrics], when_field: field_claim_type, operator: in, values: [performance, scale] }
+
+f_metric:
+  label: Metric
+  schema_org: QuantitativeValue
+  description: 'One measured result.'
+  title: { label: Metric label }
+  fields:
+    field_measure: { label: Measure, type: string, req: true, help: 'What was measured, for example "time to value".' }
+    field_value: { label: Value, type: decimal, req: true, schema: value }
+    field_unit: { label: Unit, type: list, values: { percent: percent, multiplier: multiplier, count: count, USD: USD, days: days, hours: hours }, req: true, schema: unitText }
+    field_direction: { label: Direction, type: list, values: [increase, decrease, absolute], req: true }
+    field_baseline: { label: Baseline, type: string }
+    field_period: { label: Measurement period, type: string }
+    field_ref_engagement: { label: Engagement, type: ref, target: [f_engagement] }
+    field_ref_product: { label: Product, type: ref, target: [d_product] }
+    field_method: { label: Method, type: text, max: 500, req: true, help: 'How the number was produced.' }
+
+f_engagement:
+  label: Engagement
+  schema_org: ''
+  description: 'One piece of delivered work. The anchor for case studies, past performance and expert profiles.'
+  title: { label: Engagement name, help: 'Internal name.' }
+  fields:
+    field_ref_client: { label: Client, type: ref, target: [d_client], req: true }
+    field_ref_contract_vehicle: { label: Contract vehicle, type: ref, target: [d_contract_vehicle] }
+    field_ref_products: { label: Products, type: ref, target: [d_product], card: unlimited }
+    field_ref_solutions: { label: Solutions, type: ref, target: [d_solution], card: unlimited }
+    field_ref_services: { label: Services, type: ref, target: [d_service], card: unlimited, req: true }
+    field_start_date: { label: Start date, type: date, req: true }
+    field_end_date: { label: End date, type: date, help: 'Empty means ongoing.' }
+    field_value_range: { label: Contract value range, type: list, values: { under_1m: under 1M, 1m_5m: 1M to 5M, 5m_25m: 5M to 25M, over_25m: over 25M } }
+    field_ref_team_roles: { label: Team roles, type: ref, target: [f_team_role], card: unlimited }
+    field_challenge: { label: Challenge, type: text, max: 500, req: true, help: 'Factual.' }
+    field_work_performed: { label: Work performed, type: text, max: 1000, req: true, help: 'Factual.' }
+    field_ref_metrics: { label: Outcomes, type: ref, target: [f_metric], card: unlimited }
+    field_cpars_rating: { label: CPARS rating, type: list, values: [exceptional, very good, satisfactory, marginal, unsatisfactory] }
+
+f_team_role:
+  label: Team role
+  schema_org: ''
+  description: "A person's role on an engagement."
+  title: { label: Label, help: 'Generated from person, role and engagement when left empty.' }
+  fields:
+    field_ref_person: { label: Person, type: ref, target: [d_person], req: true }
+    field_role: { label: Role, type: string, req: true }
+    field_start_date: { label: Start, type: date }
+    field_end_date: { label: End, type: date }
+
+f_testimonial:
+  label: Testimonial
+  schema_org: Review
+  title: { label: Label }
+  fields:
+    field_quote: { label: Quote, type: text, max: 600, req: true, help: 'Verbatim, client-approved.' }
+    field_ref_person: { label: Speaker, type: ref, target: [d_person], req: true, ref_filter: { field: field_consent_to_attribute, values: ['1'] }, help: 'A person with consent to attribute.' }
+    field_ref_engagement: { label: Engagement, type: ref, target: [f_engagement] }
+    field_ref_product: { label: Product, type: ref, target: [d_product] }
+  overrides:
+    field_source_file: { label: Client approval record, card: 1, req: true, help: 'Written client approval of the quote.' }
+
+f_message:
+  label: Message
+  schema_org: ''
+  description: 'Positioning statements: headlines, supporting statements, pillars, taglines, values and calls to action. Time-bound through effective dates.'
+  title: { label: Label }
+  fields:
+    field_message_type: { label: Message type, type: list, values: [positioning theme, headline, supporting statement, pillar, tagline, value statement, mission, call to action], req: true }
+    field_message_text: { label: Text, type: text, max: 500, req: true, help: 'Exact approved wording.' }
+    field_ref_theme: { label: Positioning theme, type: ref, target: [f_message], ref_filter: { field: field_message_type, values: [positioning_theme] }, help: 'An f_message of type positioning theme, for example "Autonomous Enterprise".' }
+    field_ref_scope_org: { label: Scope organization, type: ref, target: [d_organization] }
+    field_ref_scope_product_line: { label: Scope product line, type: ref, target: [d_product_line] }
+    field_ref_scope_product: { label: Scope product, type: ref, target: [d_product] }
+    field_ref_audience: { label: Audience, type: term, target: [t_audience], card: unlimited }
+    field_ref_claims: { label: Proof claims, type: ref, target: [f_claim], card: unlimited }
+    field_priority: { label: Priority, type: integer, help: 'Order within a scope.' }
+  rules:
+    - { type: one_of, fields: [field_ref_scope_org, field_ref_scope_product_line, field_ref_scope_product] }
+
+f_value_prop:
+  label: Value proposition
+  schema_org: ''
+  description: 'A benefit tied to a feature, product or service for a specific persona.'
+  title: { label: Label }
+  fields:
+    field_benefit: { label: Benefit, type: text, max: 280, req: true }
+    field_ref_feature: { label: Feature, type: ref, target: [d_feature] }
+    field_ref_product: { label: Product, type: ref, target: [d_product] }
+    field_ref_service: { label: Service, type: ref, target: [d_service] }
+    field_ref_persona: { label: Persona, type: ref, target: [d_persona], card: unlimited }
+    field_ref_claims: { label: Proof claims, type: ref, target: [f_claim], card: unlimited }
+
+f_insight:
+  label: Insight
+  schema_org: CreativeWork
+  description: 'A point of view by a named author.'
+  title: { label: Insight title }
+  fields:
+    field_thesis: { label: Thesis, type: text, max: 500, req: true }
+    field_key_points: { label: Key points, type: string, card: unlimited, req: true }
+    field_ref_authors: { label: Authors, type: ref, target: [d_person], card: unlimited, req: true, schema: author }
+    field_ref_topics: { label: Topics, type: term, target: [t_topic], card: unlimited, req: true, schema: about }
+    field_published_date: { label: Published, type: date, schema: datePublished }
+  overrides:
+    field_source_file: { label: Original asset, card: 1, help: 'White paper or article file.' }
+
+f_recognition:
+  label: Recognition
+  schema_org: ''
+  description: 'Awards, rankings and analyst mentions.'
+  title: { label: Recognition name }
+  fields:
+    field_issuer: { label: Issuer, type: string, req: true }
+    field_received_date: { label: Date received, type: date, req: true }
+    field_ref_recipient_org: { label: Recipient organization, type: ref, target: [d_organization] }
+    field_ref_client: { label: Recipient client, type: ref, target: [d_client], help: 'A client recognized for Radiant work.' }
+    field_ref_engagement: { label: Engagement, type: ref, target: [f_engagement] }
+  rules:
+    - { type: one_of, fields: [field_ref_recipient_org, field_ref_client] }
+
+f_client_reference:
+  label: Client reference
+  schema_org: ''
+  description: 'Permission to show a client logo or offer a client as a reference.'
+  title: { label: Label }
+  fields:
+    field_ref_client: { label: Client, type: ref, target: [d_client], req: true }
+    field_reference_permission: { label: Permission, type: list, card: unlimited, values: [logo display, named mention, reference call, case study], req: true }
+    field_ref_person: { label: Approved by (client side), type: ref, target: [d_person] }
+    field_valid_until: { label: Expires, type: date }
+
+f_faq:
+  label: FAQ
+  schema_org: Question
+  description: 'Approved question and answer pairs for web pages and answer engines.'
+  title: { label: Question, schema: name }
+  fields:
+    field_answer: { label: Answer, type: text, max: 800, req: true, schema: acceptedAnswer }
+    field_ref_subject_product: { label: Subject product, type: ref, target: [d_product], predicate: 'schema:about' }
+    field_ref_subject_service: { label: Subject service, type: ref, target: [d_service], predicate: 'schema:about' }
+    field_ref_subject_org: { label: Subject organization, type: ref, target: [d_organization], predicate: 'schema:about' }
+    field_ref_claims: { label: Supporting claims, type: ref, target: [f_claim], card: unlimited }
+  rules:
+    - { type: one_of, fields: [field_ref_subject_product, field_ref_subject_service, field_ref_subject_org] }

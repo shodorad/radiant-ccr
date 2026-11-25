@@ -1,0 +1,26 @@
+uuid: ffed7a69-4f90-4e58-8d5a-871e1c0470ee
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_legal_name
+    - node.type.d_organization
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: legalName
+_core:
+  default_config_hash: A-zgdylQmQMCA4KpIm5BylZ9YKPgaWsXLDcwWsE4fP4
+id: node.d_organization.field_legal_name
+field_name: field_legal_name
+entity_type: node
+bundle: d_organization
+label: 'Legal name'
+description: 'schema.org legalName.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

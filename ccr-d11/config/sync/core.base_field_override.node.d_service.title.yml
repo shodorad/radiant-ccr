@@ -1,0 +1,20 @@
+uuid: d406a5aa-056b-497d-8d2e-1b40beba4a8b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_service
+_core:
+  default_config_hash: aFCdRJ1YcfYK3ao2wZ-ObIv5DlJCW-_lV71d6Cr8zZU
+id: node.d_service.title
+field_name: title
+entity_type: node
+bundle: d_service
+label: 'Service name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

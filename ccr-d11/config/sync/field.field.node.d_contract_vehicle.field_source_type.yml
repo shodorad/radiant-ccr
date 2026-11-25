@@ -1,0 +1,27 @@
+uuid: bc6612fe-0383-4fed-bf70-411ef038a91a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.d_contract_vehicle
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: 6Lyp0aDUwqh-HOzVLcQDWM-lV6kwTTkWSrPX-nNDZaI
+id: node.d_contract_vehicle.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: d_contract_vehicle
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

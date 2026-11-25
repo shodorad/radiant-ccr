@@ -1,0 +1,27 @@
+uuid: 840e1981-f08a-47c6-b6ad-e6f4c72afc0d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_valid_from
+    - node.type.d_contract_vehicle
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    schema_org: validFrom
+_core:
+  default_config_hash: oW9tLaTOYOGzH-WLS2WlM8eOBuWMumphfzMZEFu1Z4c
+id: node.d_contract_vehicle.field_valid_from
+field_name: field_valid_from
+entity_type: node
+bundle: d_contract_vehicle
+label: 'Period start'
+description: 'schema.org validFrom.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

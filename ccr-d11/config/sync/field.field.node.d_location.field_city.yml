@@ -1,0 +1,26 @@
+uuid: a68936d2-8056-45ba-8cfc-26cec471cae8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_city
+    - node.type.d_location
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: addressLocality
+_core:
+  default_config_hash: YqmG13rhtbf1gzJO2CpcDJnQ6mAYPcTJurUuyN3kPJI
+id: node.d_location.field_city
+field_name: field_city
+entity_type: node
+bundle: d_location
+label: City
+description: 'schema.org addressLocality.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

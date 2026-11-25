@@ -1,0 +1,10 @@
+name: 'CCR API'
+type: module
+description: 'Context bundle endpoint, record normaliser, rendition log entity, readiness report and seed loader for the Radiant CCR (spec sections 14, 16, 17, 22).'
+package: 'Radiant CCR'
+core_version_requirement: ^11.3
+configure: ccr_api.readiness
+dependencies:
+  - ccr_governance:ccr_governance
+  - drupal:migrate
+  - migrate_plus:migrate_plus

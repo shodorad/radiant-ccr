@@ -1,0 +1,33 @@
+uuid: 58af76c1-1463-426a-86d5-e4b748684aa6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_logo
+    - media.type.image
+    - node.type.d_organization
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: logo
+    predicate: 'schema:logo'
+_core:
+  default_config_hash: peIOOKN8gJc5tsc3wigVjABqORMiGgwIDVj97jpwEK4
+id: node.d_organization.field_logo
+field_name: field_logo
+entity_type: node
+bundle: d_organization
+label: Logos
+description: 'Name each variant in the media title: primary, reversed, mark. schema.org logo.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    auto_create: false
+field_type: entity_reference

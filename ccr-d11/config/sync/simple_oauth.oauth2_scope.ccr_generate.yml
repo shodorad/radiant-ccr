@@ -1,0 +1,24 @@
+uuid: 4b683da6-631a-43c2-b3c1-e60b97991932
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: EDuyCUrfiE5aIt3ssxhRubf-IWa_yz-2v0ZqC33U1fw
+id: ccr_generate
+name: 'ccr:generate'
+description: 'Generate deliverables in Claude Desktop: read approved content and skills, write renditions.'
+grant_types:
+  authorization_code:
+    status: true
+    description: ''
+  client_credentials:
+    status: true
+    description: ''
+  refresh_token:
+    status: true
+    description: ''
+umbrella: false
+parent: null
+granularity_id: role
+granularity_configuration:
+  role: ccr_generator

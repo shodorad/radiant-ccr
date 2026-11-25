@@ -1,0 +1,37 @@
+uuid: d246ae32-d301-4b2c-aba2-d53afa26319d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verified_by
+    - node.type.d_integration
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:wasAttributedTo'
+_core:
+  default_config_hash: 0Xchx3zw6TPo5lbYhy2SBtAq-4qZqKTwvkQpeJ39C1c
+id: node.d_integration.field_verified_by
+field_name: field_verified_by
+entity_type: node
+bundle: d_integration
+label: 'Verified by'
+description: 'The SME verifier who checked this record against its source. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:user'
+  handler_settings:
+    target_bundles: null
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+    filter:
+      type: _none
+    include_anonymous: false
+field_type: entity_reference

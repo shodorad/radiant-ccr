@@ -1,0 +1,21 @@
+uuid: 4cbd68ce-73a8-4968-8b3d-3b4a613393b2
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: offer
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: td8Qf2YGcPPcbdqQ1uV7-K4tAAuFIEiSd7oGVn8DsqE
+name: 'Platform component'
+type: d_platform_component
+description: 'Reusable building blocks, for example the Precision Context Engine and its sub-components. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

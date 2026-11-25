@@ -1,0 +1,36 @@
+uuid: 2d05800b-b408-4df3-a6ae-22976a807bd6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_expertise
+    - node.type.d_person
+    - taxonomy.vocabulary.t_topic
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: knowsAbout
+    predicate: 'schema:knowsAbout'
+_core:
+  default_config_hash: _oPHWs12KnzGL93cN3Z0STuKbDKou_tXHxYrBbuECWk
+id: node.d_person.field_ref_expertise
+field_name: field_ref_expertise
+entity_type: node
+bundle: d_person
+label: Expertise
+description: 'schema.org knowsAbout.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_topic: t_topic
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,23 @@
+uuid: f5c78238-5586-4d99-b407-efcd420c739d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_valid_until
+    - node.type.f_client_reference
+  module:
+    - datetime
+_core:
+  default_config_hash: yaKJCXOFoCIL9CtTE2HhI3A4wfUbYsG-9GrKquA_84I
+id: node.f_client_reference.field_valid_until
+field_name: field_valid_until
+entity_type: node
+bundle: f_client_reference
+label: Expires
+description: Expires.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

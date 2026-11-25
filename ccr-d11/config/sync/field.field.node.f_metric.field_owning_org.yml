@@ -1,0 +1,36 @@
+uuid: f94a0d5b-3394-485b-802f-8bdb7889a895
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_owning_org
+    - node.type.d_organization
+    - node.type.f_metric
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'ccr:owningOrg'
+_core:
+  default_config_hash: QwQ2Teeh0mSqK6bTmS-_3KumxxEeCvVCBErbB5zbN4k
+id: node.f_metric.field_owning_org
+field_name: field_owning_org
+entity_type: node
+bundle: f_metric
+label: 'Owning organization'
+description: 'The organization this record belongs to. Tracklynk content never renders in a Radiant federal deliverable.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_organization: d_organization
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

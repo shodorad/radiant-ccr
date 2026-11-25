@@ -1,0 +1,13 @@
+[
+  {
+    "field_ccr_key": "platform_component.precision-context-engine",
+    "title": "Precision Context Engine",
+    "field_component_type": "engine",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

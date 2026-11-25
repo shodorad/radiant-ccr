@@ -1,0 +1,12 @@
+[
+  {
+    "field_ccr_key": "platform.radiant-ultra",
+    "title": "Radiant Ultra",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

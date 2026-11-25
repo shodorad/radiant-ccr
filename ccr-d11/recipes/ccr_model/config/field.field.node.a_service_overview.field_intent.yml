@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_intent
+    - node.type.a_service_overview
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 300
+id: node.a_service_overview.field_intent
+field_name: field_intent
+entity_type: node
+bundle: a_service_overview
+label: Intent
+description: 'What the reader should understand or do after this content.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

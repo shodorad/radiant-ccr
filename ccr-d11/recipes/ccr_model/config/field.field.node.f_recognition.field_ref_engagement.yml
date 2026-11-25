@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_engagement
+    - node.type.f_engagement
+    - node.type.f_recognition
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:engagement'
+id: node.f_recognition.field_ref_engagement
+field_name: field_ref_engagement
+entity_type: node
+bundle: f_recognition
+label: Engagement
+description: Engagement.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_engagement: f_engagement
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

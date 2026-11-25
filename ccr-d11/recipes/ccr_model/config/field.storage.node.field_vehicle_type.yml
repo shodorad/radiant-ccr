@@ -1,0 +1,38 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_vehicle_type
+field_name: field_vehicle_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: gwac
+      label: GWAC
+    -
+      value: idiq
+      label: IDIQ
+    -
+      value: gsa_schedule
+      label: 'GSA schedule'
+    -
+      value: bpa
+      label: BPA
+    -
+      value: state_contract
+      label: 'state contract'
+    -
+      value: cooperative_contract
+      label: 'cooperative contract'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

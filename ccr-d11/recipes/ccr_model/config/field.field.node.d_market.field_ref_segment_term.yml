@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_segment_term
+    - node.type.d_market
+    - taxonomy.vocabulary.t_market_segment
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:segmentTerm'
+id: node.d_market.field_ref_segment_term
+field_name: field_ref_segment_term
+entity_type: node
+bundle: d_market
+label: 'Segment term'
+description: 'Segment term.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_market_segment: t_market_segment
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

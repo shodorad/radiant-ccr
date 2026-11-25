@@ -1,0 +1,17 @@
+uuid: 9ab2800d-4f1a-4c3f-91e5-5e64ffc33f7c
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: d_service
+_core:
+  default_config_hash: yy8iLin0z-vA6-TTfddXNPDtEO8F6DEEXhRRQtdYecQ
+name: 'Service family'
+vid: t_service_family
+description: 'Used by: d_service. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

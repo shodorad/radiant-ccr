@@ -1,0 +1,23 @@
+uuid: 78ffb72c-9ac7-4930-be1c-03b70ca9cd27
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: Hdy2LcMSASBKiO1vk2RZuo4YnXVVeOXkgGZFnoUHFTM
+id: node.field_sins
+field_name: field_sins
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

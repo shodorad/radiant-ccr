@@ -1,0 +1,26 @@
+uuid: 1e55173e-3076-4e2a-9846-2244bce75428
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_governance_notes
+    - node.type.g_render_recipe
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: ragEcPmmVLANDu0LliSZnRa-SxCHv-2Y7OHeXtgXNrk
+id: node.g_render_recipe.field_governance_notes
+field_name: field_governance_notes
+entity_type: node
+bundle: g_render_recipe
+label: 'Governance notes'
+description: 'Conditions, restrictions and approval context. Never indexed and never sent to the rendering service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

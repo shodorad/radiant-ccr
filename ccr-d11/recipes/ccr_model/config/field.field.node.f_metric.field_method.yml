@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_method
+    - node.type.f_metric
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 500
+id: node.f_metric.field_method
+field_name: field_method
+entity_type: node
+bundle: f_metric
+label: Method
+description: 'How the number was produced.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

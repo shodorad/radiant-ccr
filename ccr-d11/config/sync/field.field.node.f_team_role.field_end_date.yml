@@ -1,0 +1,23 @@
+uuid: e0b67fcb-e520-426a-b206-3c86ca493821
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_end_date
+    - node.type.f_team_role
+  module:
+    - datetime
+_core:
+  default_config_hash: 3Z1iXkhgUUtJKWTIerPLgps92CZIaUbMDDWfiFqhOHQ
+id: node.f_team_role.field_end_date
+field_name: field_end_date
+entity_type: node
+bundle: f_team_role
+label: End
+description: End.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

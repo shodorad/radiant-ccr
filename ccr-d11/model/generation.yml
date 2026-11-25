@@ -1,0 +1,80 @@
+# Spec section 11. Generation rules are content (nodes) under the same
+# workflow as everything else, so marketing can edit them.
+
+g_brand_voice:
+  label: Brand voice
+  description: 'One per organization or product line that renders in its own voice.'
+  title: { label: Voice name, help: 'For example "Radiant: Experienced Architect".' }
+  fields:
+    field_ref_scope_org: { label: Applies to organization, type: ref, target: [d_organization] }
+    field_ref_scope_product_line: { label: Applies to product line, type: ref, target: [d_product_line] }
+    field_archetype: { label: Archetype, type: text, max: 300, req: true }
+    field_principles: { label: Voice principles, type: string, card: unlimited, req: true, help: 'One principle per value.' }
+    field_vocab_approved: { label: Approved vocabulary, type: string, card: unlimited }
+    field_vocab_prohibited: { label: Prohibited vocabulary, type: string, card: unlimited, help: 'For example "seamlessly", "leverage", "best-in-class".' }
+    field_style_rules: { label: Punctuation and style rules, type: string, card: unlimited, help: 'For example "no em dashes", "no contrast statements".' }
+    field_examples_good: { label: Good examples, type: long, card: unlimited }
+    field_examples_poor: { label: Poor examples, type: long, card: unlimited }
+  rules:
+    - { type: one_of, fields: [field_ref_scope_org, field_ref_scope_product_line] }
+
+g_channel_spec:
+  label: Channel spec
+  description: 'Constraints for one surface. Replaces stored per-channel variants.'
+  title: { label: Channel name, help: 'For example "Radiant deck, 16:9".' }
+  fields:
+    field_ref_channel: { label: Channel, type: term, target: [t_channel], req: true }
+    field_output_format: { label: Output format, type: list, values: [pptx, html, markdown, json, pdf, email], req: true }
+    field_structure_rules: { label: Structure rules, type: string, card: unlimited, req: true, help: 'For example "one idea per slide", "action titles".' }
+    field_length_limits: { label: Length limits, type: string, card: unlimited, help: 'For example "slide title 12 words max", "meta description 155 characters".' }
+    field_required_elements: { label: Required elements, type: string, card: unlimited, help: 'For example "call to action on final slide".' }
+    field_reading_level: { label: Reading level, type: list, values: [executive, practitioner, technical, general public] }
+    field_accessibility_rules: { label: Accessibility rules, type: string, card: unlimited, req: true, help: 'Section 508 and WCAG 2.2 AA requirements for the format.' }
+    field_template_file: { label: Template asset, type: media, media: document, help: 'For example the Radiant PowerPoint template.' }
+    field_design_tokens: { label: Design tokens, type: link, help: 'Link to the governing design system.' }
+
+g_guardrail:
+  label: Guardrail
+  description: 'A rule checked before output is released.'
+  title: { label: Rule name }
+  fields:
+    field_rule_type: { label: Rule type, type: list, values: [prohibited claim, required disclaimer, competitor rule, client naming rule, sensitivity rule, legal rule, pricing rule], req: true }
+    field_rule_text: { label: Rule text, type: text, max: 500, req: true, help: 'Written as an instruction the rendering service can test.' }
+    field_severity: { label: Severity, type: list, values: [block output, require human review, warn], req: true }
+    field_ref_scope_org: { label: Scope organizations, type: ref, target: [d_organization], card: unlimited, help: 'Empty scope means global.' }
+    field_ref_scope_market: { label: Scope markets, type: ref, target: [d_market], card: unlimited }
+    field_ref_scope_channel: { label: Scope channels, type: term, target: [t_channel], card: unlimited }
+    field_test_examples: { label: Test examples, type: long, card: unlimited, help: 'Inputs that must trigger the rule.' }
+
+g_render_recipe:
+  label: Render recipe
+  description: 'How an assembly becomes a deliverable on one channel.'
+  title: { label: Recipe name, help: 'For example "Company overview deck, 12 slides".' }
+  fields:
+    field_assembly_bundle: { label: Assembly bundle, type: list, values_function: assembly_bundles, req: true, help: 'Machine name of an a_ bundle.' }
+    field_ref_channel_spec: { label: Channel spec, type: ref, target: [g_channel_spec], req: true }
+    field_ref_brand_voice: { label: Brand voice, type: ref, target: [g_brand_voice], req: true }
+    field_ref_guardrails: { label: Guardrails, type: ref, target: [g_guardrail], card: unlimited, req: true }
+    field_sections: { label: Sections, type: string, card: unlimited, req: true, help: 'Ordered. Each value is written as "section_key | what the section shows | source fields", for example "proof | three approved claims with qualifiers | field_ref_claims".' }
+    field_instructions: { label: Generation instructions, type: long, req: true, help: 'Narrative instructions for the rendering service.' }
+    field_review_required: { label: Human review required, type: boolean, req: true }
+    field_recipe_version: { label: Recipe version, type: string, req: true, help: 'Semantic version, logged on every rendition.' }
+
+g_skill:
+  label: Skill
+  description: 'A Claude-style skill stored in Drupal and served to Claude Desktop through the MCP server.'
+  title: { label: Skill name, help: 'Kebab-case, for example company-overview-deck.' }
+  fields:
+    field_skill_description: { label: Description, type: text, max: 1024, req: true, help: 'When to use the skill. Claude reads this to decide whether it applies.' }
+    field_skill_body: { label: Instructions, type: markdown, req: true, help: 'The skill body, in Markdown: ordered steps, including which ccr_ MCP tools to call and in what order.' }
+    field_ref_render_recipe: { label: Render recipe, type: ref, target: [g_render_recipe] }
+    field_ref_brand_voice: { label: Brand voice, type: ref, target: [g_brand_voice], req: true }
+    field_ref_channel_spec: { label: Channel spec, type: ref, target: [g_channel_spec] }
+    field_ref_guardrails: { label: Guardrails, type: ref, target: [g_guardrail], card: unlimited, req: true }
+    field_skill_files: { label: Reference files, type: media, media: document, card: unlimited, help: 'Templates or examples the skill points to, for example the Radiant PowerPoint template.' }
+    field_required_tools: { label: Required MCP tools, type: list, card: unlimited, req: true, values: { ccr_get_context_bundle: ccr_get_context_bundle, ccr_get_record: ccr_get_record, ccr_search: ccr_search, ccr_list_claims: ccr_list_claims, ccr_get_generation_rules: ccr_get_generation_rules, ccr_log_rendition: ccr_log_rendition } }
+    field_skill_version: { label: Skill version, type: string, req: true, help: 'Semantic version, logged on every rendition.' }
+    field_user_roles: { label: Audience of users, type: list, card: unlimited, req: true, values_function: roles, help: 'Drupal roles allowed to load the skill.' }
+  rules:
+    - { type: kebab_title, fields: [title] }
+    - { type: skill_body_rules, fields: [field_skill_body] }

@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_external_reference
+    - node.type.d_platform_component
+  module:
+    - options
+id: node.d_platform_component.field_external_reference
+field_name: field_external_reference
+entity_type: node
+bundle: d_platform_component
+label: 'Externally referenceable'
+description: 'Externally referenceable.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

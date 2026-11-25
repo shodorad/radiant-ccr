@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_job_title
+    - node.type.d_person
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: jobTitle
+id: node.d_person.field_job_title
+field_name: field_job_title
+entity_type: node
+bundle: d_person
+label: 'Job title'
+description: 'schema.org jobTitle.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

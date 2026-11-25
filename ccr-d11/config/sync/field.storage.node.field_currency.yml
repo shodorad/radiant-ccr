@@ -1,0 +1,38 @@
+uuid: c66adad3-549b-4593-989c-a980a5ee1a64
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: lxV9e4-InQN8JXlxY99s88em5r16F2xhIq9QC3qGyhs
+id: node.field_currency
+field_name: field_currency
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: USD
+      label: USD
+    -
+      value: INR
+      label: INR
+    -
+      value: SGD
+      label: SGD
+    -
+      value: AED
+      label: AED
+    -
+      value: CAD
+      label: CAD
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

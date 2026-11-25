@@ -1,0 +1,29 @@
+uuid: e87a43e5-727c-46ea-9ddb-cc0103959ed9
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: jcZNQg3oDD7uDyLNjUCzgzTR2P0RX1vF5_p0-AHwTYE
+id: node.field_person_status
+field_name: field_person_status
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: active
+      label: active
+    -
+      value: former
+      label: former
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

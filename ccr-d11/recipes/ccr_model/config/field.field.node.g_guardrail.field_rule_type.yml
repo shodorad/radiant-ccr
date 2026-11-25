@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_rule_type
+    - node.type.g_guardrail
+  module:
+    - options
+id: node.g_guardrail.field_rule_type
+field_name: field_rule_type
+entity_type: node
+bundle: g_guardrail
+label: 'Rule type'
+description: 'Rule type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,23 @@
+uuid: 38b57a3e-ec0b-49f8-a960-a56b3e0b67db
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: zsNPL8Ek1KXirxGLQMa7rlLidEoDL4hPEV0VB6Emh2g
+id: node.field_assembly_bundle
+field_name: field_assembly_bundle
+entity_type: node
+type: list_string
+settings:
+  allowed_values: {  }
+  allowed_values_function: ccr_governance_allowed_assembly_bundles
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

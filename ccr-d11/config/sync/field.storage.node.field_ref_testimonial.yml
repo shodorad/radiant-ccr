@@ -1,0 +1,21 @@
+uuid: c61d6899-f917-4813-8d2a-f84960de3acc
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: SF7d1JUxf1SWkNq-uExm1BIB_zrbuzumAhrTVjREcVs
+id: node.field_ref_testimonial
+field_name: field_ref_testimonial
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

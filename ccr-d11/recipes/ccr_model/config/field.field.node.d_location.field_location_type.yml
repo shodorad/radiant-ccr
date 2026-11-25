@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_location_type
+    - node.type.d_location
+  module:
+    - options
+id: node.d_location.field_location_type
+field_name: field_location_type
+entity_type: node
+bundle: d_location
+label: 'Location type'
+description: 'Location type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_person
+    - node.type.d_person
+    - node.type.f_team_role
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:person'
+id: node.f_team_role.field_ref_person
+field_name: field_ref_person
+entity_type: node
+bundle: f_team_role
+label: Person
+description: Person.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_person: d_person
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

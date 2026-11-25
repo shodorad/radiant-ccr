@@ -1,0 +1,26 @@
+uuid: a6cf3275-3cfb-44ae-9cdd-985a58d173d9
+langcode: en
+status: true
+dependencies:
+  module:
+    - field_permissions
+    - node
+    - taxonomy
+third_party_settings:
+  field_permissions:
+    permission_type: custom
+_core:
+  default_config_hash: x2uYztICS_vv26NJ7-ztj9Shc0btscSbHyh02bx9ioM
+id: node.field_allowed_channels
+field_name: field_allowed_channels
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

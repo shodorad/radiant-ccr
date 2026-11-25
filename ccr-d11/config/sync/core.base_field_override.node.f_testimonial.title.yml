@@ -1,0 +1,20 @@
+uuid: d463a8af-e966-4ea8-83b5-d024f05f72b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_testimonial
+_core:
+  default_config_hash: TTy0tjkXxOxL_SlVSe9X49hwImMTm93mGC0BefPRaGo
+id: node.f_testimonial.title
+field_name: title
+entity_type: node
+bundle: f_testimonial
+label: Label
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

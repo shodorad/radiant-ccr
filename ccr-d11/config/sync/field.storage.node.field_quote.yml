@@ -1,0 +1,21 @@
+uuid: ce42887a-f722-45b2-90fe-ba827487bb00
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: a4_LEi1FH8zgxZEzbbyrSSn02q8C580pybYVxz5P5lE
+id: node.field_quote
+field_name: field_quote
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

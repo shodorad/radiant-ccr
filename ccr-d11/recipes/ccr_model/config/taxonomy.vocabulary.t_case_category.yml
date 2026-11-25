@@ -1,0 +1,14 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: 'Case studies, services'
+name: 'Impact area (case category)'
+vid: t_case_category
+description: 'Used by: Case studies, services. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

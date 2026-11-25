@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_claim_qualifier
+    - node.type.f_claim
+id: node.f_claim.field_claim_qualifier
+field_name: field_claim_qualifier
+entity_type: node
+bundle: f_claim
+label: Qualifier
+description: 'Conditions that must appear with the claim, for example "across 10 deployments, 2025".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

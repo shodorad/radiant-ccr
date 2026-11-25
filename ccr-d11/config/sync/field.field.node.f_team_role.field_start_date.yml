@@ -1,0 +1,23 @@
+uuid: 8fed66cf-b729-455f-9676-48e5e5198d9e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_start_date
+    - node.type.f_team_role
+  module:
+    - datetime
+_core:
+  default_config_hash: OCogHUOXvrsGbxcnZEHnGsAuvrGBHbZHAJYhbb-pJ-k
+id: node.f_team_role.field_start_date
+field_name: field_start_date
+entity_type: node
+bundle: f_team_role
+label: Start
+description: Start.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

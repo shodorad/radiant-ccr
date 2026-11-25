@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_required_tools
+    - node.type.g_skill
+  module:
+    - options
+id: node.g_skill.field_required_tools
+field_name: field_required_tools
+entity_type: node
+bundle: g_skill
+label: 'Required MCP tools'
+description: 'Required MCP tools.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,27 @@
+uuid: 8e48d5cc-e7d7-41b7-a421-46d956c27254
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_unit
+    - node.type.f_metric
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    schema_org: unitText
+_core:
+  default_config_hash: k5CS6pFjMZKZbBAY2BI4p-3OxnYgNauE9V5bI8LGuoM
+id: node.f_metric.field_unit
+field_name: field_unit
+entity_type: node
+bundle: f_metric
+label: Unit
+description: 'schema.org unitText.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

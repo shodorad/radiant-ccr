@@ -1,0 +1,14 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: d_integration
+name: 'Integration category'
+vid: t_integration_category
+description: 'Used by: d_integration. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

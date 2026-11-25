@@ -1,0 +1,28 @@
+uuid: 6a1dbe00-1357-4f42-8dd5-1e0c04df818b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_review_by
+    - node.type.f_testimonial
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: iSjRfuU8Zt-xJA4GhGg8LjN6qIk6Yv39ZplTsvroxY8
+id: node.f_testimonial.field_review_by
+field_name: field_review_by
+entity_type: node
+bundle: f_testimonial
+label: 'Review by'
+description: 'After this date the record moves to Needs refresh and stops being retrievable. Defaults on approval to the approval date plus 6 months (claims, metrics) or 12 months (everything else).'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

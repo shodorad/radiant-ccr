@@ -1,0 +1,30 @@
+uuid: 5d03622d-3153-4eec-b47f-84ec89caab82
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sensitivity
+    - node.type.a_case_study
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: 20-9CcrqXmameRjLdLqyMP753YR6Ivn4F14472Bl1vo
+id: node.a_case_study.field_sensitivity
+field_name: field_sensitivity
+entity_type: node
+bundle: a_case_study
+label: Sensitivity
+description: 'Restricted records are reachable only with the ccr:restricted scope.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

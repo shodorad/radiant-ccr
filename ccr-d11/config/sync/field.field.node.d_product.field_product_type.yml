@@ -1,0 +1,27 @@
+uuid: 3b2ae93d-0d77-4ee4-b731-d6faa6eadcba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_product_type
+    - node.type.d_product
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    schema_org: category
+_core:
+  default_config_hash: QLmL4j0XHw7rMmQwIcQdEPPG-_6KFhSk-4rWnA8y6Ic
+id: node.d_product.field_product_type
+field_name: field_product_type
+entity_type: node
+bundle: d_product
+label: 'Product type'
+description: 'schema.org category.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

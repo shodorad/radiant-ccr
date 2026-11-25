@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_faqs
+    - node.type.a_product_line_overview
+    - node.type.f_faq
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:faqs'
+id: node.a_product_line_overview.field_ref_faqs
+field_name: field_ref_faqs
+entity_type: node
+bundle: a_product_line_overview
+label: FAQs
+description: FAQs.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_faq: f_faq
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

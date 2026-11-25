@@ -1,0 +1,38 @@
+[
+  {
+    "field_ccr_key": "industry.technology-media-and-telecom",
+    "name": "Technology Media and Telecom"
+  },
+  {
+    "field_ccr_key": "industry.financial-services",
+    "name": "Financial Services"
+  },
+  {
+    "field_ccr_key": "industry.health",
+    "name": "Health"
+  },
+  {
+    "field_ccr_key": "industry.energy-oil-and-gas",
+    "name": "Energy (Oil and Gas)"
+  },
+  {
+    "field_ccr_key": "industry.entertainment-and-hospitality",
+    "name": "Entertainment and Hospitality"
+  },
+  {
+    "field_ccr_key": "industry.transportation",
+    "name": "Transportation"
+  },
+  {
+    "field_ccr_key": "industry.public-sector",
+    "name": "Public Sector"
+  },
+  {
+    "field_ccr_key": "industry.education",
+    "name": "Education"
+  },
+  {
+    "field_ccr_key": "industry.automotive-and-fleet",
+    "name": "Automotive and Fleet"
+  }
+]

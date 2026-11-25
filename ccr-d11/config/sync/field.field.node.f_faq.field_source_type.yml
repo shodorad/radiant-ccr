@@ -1,0 +1,27 @@
+uuid: 1fc91a7f-c48e-4b8d-a77f-8f68b1fca597
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.f_faq
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: m9I_9g1dMiyTVn5b8Pf-TK374w0W2omkWnQujYpl3h8
+id: node.f_faq.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: f_faq
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

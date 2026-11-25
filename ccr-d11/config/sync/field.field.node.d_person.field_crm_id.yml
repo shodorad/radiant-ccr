@@ -1,0 +1,21 @@
+uuid: 346a8043-e8f8-4254-80e0-cbec3b82f86e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_crm_id
+    - node.type.d_person
+_core:
+  default_config_hash: kl8-2n7Zc-i086Ec6VtaJF8Az05YJ0K45cVb4x0nzvc
+id: node.d_person.field_crm_id
+field_name: field_crm_id
+entity_type: node
+bundle: d_person
+label: 'CRM ID'
+description: 'Pipedrive person ID. Contact details stay in the CRM.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

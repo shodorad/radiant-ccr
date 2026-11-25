@@ -1,0 +1,23 @@
+uuid: 11a4baa6-0fdb-4f70-96bc-2aa1f9025bde
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_solution_type
+    - node.type.d_solution
+  module:
+    - options
+_core:
+  default_config_hash: NBBdYP62UdBfkdB7NKFErPbwhg0fGt_zRSv5slghYAw
+id: node.d_solution.field_solution_type
+field_name: field_solution_type
+entity_type: node
+bundle: d_solution
+label: 'Solution type'
+description: 'Solution type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,17 @@
+uuid: 4a9ce304-f121-4d28-8adc-b949d79b1087
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: 'Clients, use cases, case studies'
+_core:
+  default_config_hash: euQwhkPs_8XskWc1DDTnotxjVzh8nUqh6m1nYbWxuTo
+name: Industry
+vid: t_industry
+description: 'Used by: Clients, use cases, case studies. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

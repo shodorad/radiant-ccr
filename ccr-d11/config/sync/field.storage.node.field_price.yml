@@ -1,0 +1,22 @@
+uuid: 0dac70bf-85c5-4dbd-92e8-e198fa1e68e9
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 4tPTPpYP8G251nJU-iqEYwrkZA3ApieCR4IDVE4YiBk
+id: node.field_price
+field_name: field_price
+entity_type: node
+type: decimal
+settings:
+  precision: 14
+  scale: 4
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,21 @@
+uuid: 2930e19d-a73c-496d-a651-16d6e9f79ea2
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: market
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: jDZkPWVOjm72Ev2Lf2KgcVwHH3cqg7lGroxnlQA4Q2g
+name: 'Contract vehicle'
+type: d_contract_vehicle
+description: 'Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

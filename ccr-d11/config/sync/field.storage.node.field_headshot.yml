@@ -1,0 +1,22 @@
+uuid: 18f0257d-a816-4d32-9967-7f03269cc878
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - node
+_core:
+  default_config_hash: fIShFgAYeGtyZUYZRgvj2JvCVymmQUPICU8-0XGOr1E
+id: node.field_headshot
+field_name: field_headshot
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

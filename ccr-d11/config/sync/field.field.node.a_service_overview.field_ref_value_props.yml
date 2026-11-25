@@ -1,0 +1,35 @@
+uuid: e640a19f-0301-44a7-a1a6-62cb506fd88d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_value_props
+    - node.type.a_service_overview
+    - node.type.f_value_prop
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:valueProps'
+_core:
+  default_config_hash: jy4Kcqe-vEG8t9JGwGF3Mzhp4PPBcq9fzRrZ_wOKjjU
+id: node.a_service_overview.field_ref_value_props
+field_name: field_ref_value_props
+entity_type: node
+bundle: a_service_overview
+label: 'Value propositions'
+description: 'Value propositions.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_value_prop: f_value_prop
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

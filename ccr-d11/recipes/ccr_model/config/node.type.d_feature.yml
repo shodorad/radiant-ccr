@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: offer
+    schema_org: ''
+    rules: {  }
+name: Feature
+type: d_feature
+description: 'One discrete capability of a product. Benefits are f_value_prop fragments that reference the feature. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

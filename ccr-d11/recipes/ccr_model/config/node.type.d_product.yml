@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: offer
+    schema_org: Product
+    rules: {  }
+name: Product
+type: d_product
+description: 'Sellable products, for example Tracklynk Lite. schema.org Product, SoftwareApplication where applicable. schema.org Product.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

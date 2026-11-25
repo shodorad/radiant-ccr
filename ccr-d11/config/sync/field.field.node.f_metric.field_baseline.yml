@@ -1,0 +1,21 @@
+uuid: a3bb7a47-104d-499e-8c51-da661baf4147
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_baseline
+    - node.type.f_metric
+_core:
+  default_config_hash: ojO9dEVzVhq1FaLxt7ptBpgwML_CD2wW4UbcTGj-iHA
+id: node.f_metric.field_baseline
+field_name: field_baseline
+entity_type: node
+bundle: f_metric
+label: Baseline
+description: Baseline.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

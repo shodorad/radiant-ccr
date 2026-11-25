@@ -1,0 +1,16 @@
+[
+  {
+    "field_ccr_key": "integration.obd-ii",
+    "title": "OBD-II",
+    "field_ref_integration_category": "integration_category.vehicle-and-device",
+    "field_ref_products": [
+      "product.tracklynk-lite"
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

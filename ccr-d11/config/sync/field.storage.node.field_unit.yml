@@ -1,0 +1,41 @@
+uuid: dc89ad95-c471-458a-82d3-ea2fd58abed5
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: IcawTsZZ3cI20yhTOOLuwR5nUattbC30c8OSQTSFkL8
+id: node.field_unit
+field_name: field_unit
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: percent
+      label: percent
+    -
+      value: multiplier
+      label: multiplier
+    -
+      value: count
+      label: count
+    -
+      value: USD
+      label: USD
+    -
+      value: days
+      label: days
+    -
+      value: hours
+      label: hours
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

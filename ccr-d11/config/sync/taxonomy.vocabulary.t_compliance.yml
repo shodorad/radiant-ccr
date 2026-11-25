@@ -1,0 +1,17 @@
+uuid: 6d938256-44f6-4355-b6f1-4f8235ba63df
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: 'Products, markets'
+_core:
+  default_config_hash: Xt-_UQC45WCMszdDyDAnz8Y9jOQd0azfH7FJmWilEZg
+name: Compliance
+vid: t_compliance
+description: 'Used by: Products, markets. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

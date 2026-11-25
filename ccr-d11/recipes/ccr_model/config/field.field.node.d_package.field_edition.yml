@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_edition
+    - node.type.d_package
+id: node.d_package.field_edition
+field_name: field_edition
+entity_type: node
+bundle: d_package
+label: Edition
+description: 'For example Lite, Pro, Enterprise.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

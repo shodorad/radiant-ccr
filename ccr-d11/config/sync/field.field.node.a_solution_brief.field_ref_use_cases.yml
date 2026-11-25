@@ -1,0 +1,35 @@
+uuid: 4f0901f5-14a9-40c0-8941-eabd2c1c3164
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_use_cases
+    - node.type.a_solution_brief
+    - node.type.d_use_case
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:useCases'
+_core:
+  default_config_hash: 5mmEWEkV5DZ3hJDu0NvMUEDIBqVdM276_qLHvZWzcLE
+id: node.a_solution_brief.field_ref_use_cases
+field_name: field_ref_use_cases
+entity_type: node
+bundle: a_solution_brief
+label: 'Use cases'
+description: 'Use cases.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_use_case: d_use_case
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

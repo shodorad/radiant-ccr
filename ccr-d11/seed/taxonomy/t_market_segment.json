@@ -1,0 +1,26 @@
+[
+  {
+    "field_ccr_key": "market_segment.federal",
+    "name": "Federal"
+  },
+  {
+    "field_ccr_key": "market_segment.state-and-local",
+    "name": "State and Local"
+  },
+  {
+    "field_ccr_key": "market_segment.commercial",
+    "name": "Commercial"
+  },
+  {
+    "field_ccr_key": "market_segment.education",
+    "name": "Education"
+  },
+  {
+    "field_ccr_key": "market_segment.international",
+    "name": "International"
+  },
+  {
+    "field_ccr_key": "market_segment.consumer",
+    "name": "Consumer"
+  }
+]

@@ -1,0 +1,26 @@
+uuid: 37d0f320-174f-4e3c-9c18-1ae83b89adda
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: assembly
+    group: ''
+    schema_org: ''
+    rules:
+      -
+        type: metrics_from_engagement
+        fields:
+          - field_ref_metrics
+        scope_field: field_ref_engagement
+_core:
+  default_config_hash: o8g4rx057K7QxH1xeIlSJT-3KBT1KFekBLj1_pPnJHs
+name: 'Case study'
+type: a_case_study
+description: 'Built from one engagement. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

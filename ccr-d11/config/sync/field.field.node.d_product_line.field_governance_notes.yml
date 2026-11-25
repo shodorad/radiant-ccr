@@ -1,0 +1,26 @@
+uuid: 667702f7-3315-4cd6-84a9-80dbfa4beaf4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_governance_notes
+    - node.type.d_product_line
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: py5RC983HPdSKX5IDgIHv9ap3mqkrdxrdErt0ISx6T8
+id: node.d_product_line.field_governance_notes
+field_name: field_governance_notes
+entity_type: node
+bundle: d_product_line
+label: 'Governance notes'
+description: 'Conditions, restrictions and approval context. Never indexed and never sent to the rendering service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

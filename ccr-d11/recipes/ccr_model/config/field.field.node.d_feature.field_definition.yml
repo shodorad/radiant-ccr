@@ -1,0 +1,24 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_definition
+    - node.type.d_feature
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 300
+    schema_org: description
+id: node.d_feature.field_definition
+field_name: field_definition
+entity_type: node
+bundle: d_feature
+label: 'What it does'
+description: 'Function only, no benefit language. schema.org description.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

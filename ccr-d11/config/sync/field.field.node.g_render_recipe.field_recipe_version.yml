@@ -1,0 +1,21 @@
+uuid: 094be4fc-29cb-4509-8784-4efa36ee1e5a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_recipe_version
+    - node.type.g_render_recipe
+_core:
+  default_config_hash: V3qj4I4D7-fvEk3NX46M09Fqd1O9sib1ahfmh6sgKow
+id: node.g_render_recipe.field_recipe_version
+field_name: field_recipe_version
+entity_type: node
+bundle: g_render_recipe
+label: 'Recipe version'
+description: 'Semantic version, logged on every rendition.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

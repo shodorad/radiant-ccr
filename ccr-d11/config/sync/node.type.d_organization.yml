@@ -1,0 +1,29 @@
+uuid: 6aea6ee1-cceb-444c-8dab-3f817c389c8e
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: who
+    schema_org: Organization
+    rules:
+      -
+        type: required_if
+        fields:
+          - field_ref_parent_org
+        when_field: field_org_type
+        operator: not_in
+        values:
+          - parent
+_core:
+  default_config_hash: FTLkFpkureOePrsdbsyYgj81OG8aH7ygwb0693W6Uao
+name: Organization
+type: d_organization
+description: 'Radiant Digital, subsidiaries (Tracklynk, BeaconGov, Radiant Digital Ventures) and partners. schema.org Organization.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

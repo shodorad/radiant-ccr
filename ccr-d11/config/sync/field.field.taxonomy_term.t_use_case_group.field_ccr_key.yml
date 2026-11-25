@@ -1,0 +1,21 @@
+uuid: e518a459-6eea-4e5e-a2b3-ae6192a8fc08
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_ccr_key
+    - taxonomy.vocabulary.t_use_case_group
+_core:
+  default_config_hash: sbIkSfMN8PErmFwLRdbcUnguuW0w23XIRfXptRfRi4U
+id: taxonomy_term.t_use_case_group.field_ccr_key
+field_name: field_ccr_key
+entity_type: taxonomy_term
+bundle: t_use_case_group
+label: 'Stable key'
+description: 'Same rule as nodes: <vocabulary without prefix>.<slug>, locked once set.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

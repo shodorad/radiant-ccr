@@ -1,0 +1,21 @@
+uuid: 37b33bc0-911a-4d18-8404-323d03843301
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_instructions
+    - node.type.g_render_recipe
+_core:
+  default_config_hash: NtHFEphOX_BU-0QlY4yxBt3gXFWGyERdKDjS2LpgNI4
+id: node.g_render_recipe.field_instructions
+field_name: field_instructions
+entity_type: node
+bundle: g_render_recipe
+label: 'Generation instructions'
+description: 'Narrative instructions for the rendering service.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

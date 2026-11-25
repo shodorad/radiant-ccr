@@ -1,0 +1,39 @@
+uuid: 8381673b-0dcb-40e2-8aa1-c5d4880e01e1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_person
+    - node.type.d_person
+    - node.type.f_testimonial
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:person'
+    ref_filter:
+      field: field_consent_to_attribute
+      values:
+        - '1'
+_core:
+  default_config_hash: zTHCdCkBbCOXK7Kp8AfGgx9ILUagj5H4VSm-ETiXYDM
+id: node.f_testimonial.field_ref_person
+field_name: field_ref_person
+entity_type: node
+bundle: f_testimonial
+label: Speaker
+description: 'A person with consent to attribute.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_person: d_person
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

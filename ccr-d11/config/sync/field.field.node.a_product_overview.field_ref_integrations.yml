@@ -1,0 +1,35 @@
+uuid: b25b6988-9003-4317-b466-b2a7b8d6b282
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_integrations
+    - node.type.a_product_overview
+    - node.type.d_integration
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:integrations'
+_core:
+  default_config_hash: BzPxWmjvBdxWPiqWY9h3Tw5IgUcau7HosqcLGFfjJC4
+id: node.a_product_overview.field_ref_integrations
+field_name: field_ref_integrations
+entity_type: node
+bundle: a_product_overview
+label: Integrations
+description: Integrations.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_integration: d_integration
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,54 @@
+ccr_api.context_bundle:
+  path: '/ccr/api/context-bundle'
+  methods: [GET]
+  defaults:
+    _controller: '\Drupal\ccr_api\Controller\CcrApiController::contextBundle'
+  requirements:
+    _permission: 'access ccr content+access ccr public content'
+    _format: 'json'
+  options:
+    _auth: ['oauth2', 'cookie']
+    no_cache: TRUE
+
+ccr_api.record:
+  path: '/ccr/api/record/{key}'
+  methods: [GET]
+  defaults:
+    _controller: '\Drupal\ccr_api\Controller\CcrApiController::record'
+  requirements:
+    _permission: 'access ccr content+access ccr public content'
+    key: '[a-z0-9_]+\.[a-z0-9-]+'
+  options:
+    _auth: ['oauth2', 'cookie']
+    no_cache: TRUE
+
+ccr_api.predicates:
+  path: '/ccr/api/predicates'
+  methods: [GET]
+  defaults:
+    _controller: '\Drupal\ccr_api\Controller\CcrApiController::predicates'
+  requirements:
+    _permission: 'access ccr content+view ccr readiness'
+  options:
+    _auth: ['oauth2', 'cookie']
+
+ccr_api.readiness_json:
+  path: '/ccr/api/readiness'
+  methods: [GET]
+  defaults:
+    _controller: '\Drupal\ccr_api\Controller\CcrApiController::readinessJson'
+  requirements:
+    _permission: 'view ccr readiness'
+  options:
+    _auth: ['oauth2', 'cookie']
+    no_cache: TRUE
+
+ccr_api.readiness:
+  path: '/admin/reports/ccr-readiness'
+  defaults:
+    _controller: '\Drupal\ccr_api\Controller\CcrApiController::readinessPage'
+    _title: 'CCR generation target readiness'
+  requirements:
+    _permission: 'view ccr readiness'
+  options:
+    _admin_route: TRUE

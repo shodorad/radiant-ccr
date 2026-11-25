@@ -1,0 +1,23 @@
+uuid: 586f847b-ec53-4e53-9198-792a036013b8
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: zRgeIoYz6oH0F8O0qv3EvOYhfs2VEq3WGzUWLIITuLE
+id: node.field_crm_id
+field_name: field_crm_id
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pains
+    - node.type.d_persona
+id: node.d_persona.field_pains
+field_name: field_pains
+entity_type: node
+bundle: d_persona
+label: Pains
+description: Pains.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

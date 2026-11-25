@@ -1,0 +1,110 @@
+# Spec section 10. An assembly stores at most a working title, an intent
+# statement and ordering; everything else is a reference. `common` fields are
+# added to every assembly bundle. 10.2 bundles are defined in the spec and
+# built when a target needs them; they are listed under `later` so the
+# render-recipe list and the docs know about them.
+
+common:
+  title: { label: Working title, help: 'Internal.' }
+  fields:
+    field_intent: { label: Intent, type: text, max: 300, req: true, help: 'What the reader should understand or do after this content.' }
+    field_ref_personas: { label: Primary audience, type: ref, target: [d_persona], card: unlimited, req: true }
+    field_ref_markets: { label: Market, type: ref, target: [d_market], card: unlimited }
+    field_ref_theme: { label: Positioning theme, type: ref, target: [f_message], req: true, ref_filter: { field: field_message_type, values: [positioning_theme] } }
+
+bundles:
+  a_company_overview:
+    label: Company overview
+    description: 'Source for the company overview deck and the radiantdigital.ai about content.'
+    fields:
+      field_ref_org: { label: Organization, type: ref, target: [d_organization], req: true }
+      field_ref_orgs_featured: { label: Brand family, type: ref, target: [d_organization], card: unlimited, help: 'Subsidiaries and divisions to show.' }
+      field_ref_messages: { label: Messages, type: ref, target: [f_message], card: unlimited, req: true, help: 'Headline, supporting statement, pillars, values, call to action.' }
+      field_ref_product_lines: { label: Product lines, type: ref, target: [d_product_line], card: unlimited, req: true }
+      field_ref_services: { label: Services, type: ref, target: [d_service], card: unlimited, req: true }
+      field_ref_markets_featured: { label: Markets, type: ref, target: [d_market], card: unlimited, req: true }
+      field_ref_claims: { label: Proof claims, type: ref, target: [f_claim], card: unlimited, req: true }
+      field_ref_case_studies: { label: Case studies, type: ref, target: [a_case_study], card: unlimited }
+      field_ref_client_refs: { label: Client references, type: ref, target: [f_client_reference], card: unlimited, ref_filter: { field: field_reference_permission, values: [logo_display] }, help: 'Client references with logo display permission.' }
+      field_ref_recognitions: { label: Recognitions, type: ref, target: [f_recognition], card: unlimited }
+      field_ref_credentials: { label: Credentials, type: ref, target: [d_credential], card: unlimited }
+      field_ref_contract_vehicles: { label: Contract vehicles, type: ref, target: [d_contract_vehicle], card: unlimited }
+      field_ref_locations: { label: Locations, type: ref, target: [d_location], card: unlimited }
+    rules:
+      - { type: min_count, fields: [field_ref_claims], count: 3 }
+
+  a_product_line_overview:
+    label: Product line overview
+    description: 'Source for the Tracklynk.ai and Cockpit.ai product line pages and deck sections.'
+    fields:
+      field_ref_product_line: { label: Product line, type: ref, target: [d_product_line], req: true }
+      field_ref_products: { label: Products, type: ref, target: [d_product], card: unlimited, req: true }
+      field_ref_messages: { label: Messages, type: ref, target: [f_message], card: unlimited, req: true, help: 'Messages scoped to the product line.' }
+      field_ref_value_props: { label: Value propositions, type: ref, target: [f_value_prop], card: unlimited, req: true }
+      field_ref_use_cases: { label: Use cases, type: ref, target: [d_use_case], card: unlimited }
+      field_ref_claims: { label: Proof claims, type: ref, target: [f_claim], card: unlimited }
+      field_ref_testimonials: { label: Testimonials, type: ref, target: [f_testimonial], card: unlimited }
+      field_ref_faqs: { label: FAQs, type: ref, target: [f_faq], card: unlimited }
+      field_ref_packages: { label: Packages, type: ref, target: [d_package], card: unlimited }
+    rules:
+      - { type: scoped_messages, fields: [field_ref_messages], scope_field: field_ref_product_line, message_scope_field: field_ref_scope_product_line }
+
+  a_product_overview:
+    label: Product overview
+    description: 'One product in depth.'
+    fields:
+      field_ref_product: { label: Product, type: ref, target: [d_product], req: true }
+      field_ref_features: { label: Featured features, type: ref, target: [d_feature], card: unlimited, req: true }
+      field_ref_value_props: { label: Value propositions, type: ref, target: [f_value_prop], card: unlimited, req: true }
+      field_ref_integrations: { label: Integrations, type: ref, target: [d_integration], card: unlimited }
+      field_ref_packages: { label: Packages, type: ref, target: [d_package], card: unlimited }
+      field_ref_claims: { label: Proof claims, type: ref, target: [f_claim], card: unlimited }
+      field_ref_case_studies: { label: Case studies, type: ref, target: [a_case_study], card: unlimited }
+      field_ref_faqs: { label: FAQs, type: ref, target: [f_faq], card: unlimited }
+
+  a_service_overview:
+    label: Service overview
+    description: 'One service or AI service line.'
+    fields:
+      field_ref_service: { label: Service, type: ref, target: [d_service], req: true }
+      field_ref_messages: { label: Messages, type: ref, target: [f_message], card: unlimited, req: true }
+      field_ref_value_props: { label: Value propositions, type: ref, target: [f_value_prop], card: unlimited }
+      field_ref_products: { label: Products, type: ref, target: [d_product], card: unlimited }
+      field_ref_solutions: { label: Solutions, type: ref, target: [d_solution], card: unlimited }
+      field_ref_use_cases: { label: Use cases, type: ref, target: [d_use_case], card: unlimited }
+      field_ref_claims: { label: Proof claims, type: ref, target: [f_claim], card: unlimited }
+      field_ref_case_studies: { label: Case studies, type: ref, target: [a_case_study], card: unlimited }
+
+  a_solution_brief:
+    label: Solution brief
+    description: 'One solution for a market.'
+    fields:
+      field_ref_solution: { label: Solution, type: ref, target: [d_solution], req: true }
+      field_ref_use_cases: { label: Use cases, type: ref, target: [d_use_case], card: unlimited, req: true }
+      field_ref_value_props: { label: Value propositions, type: ref, target: [f_value_prop], card: unlimited }
+      field_ref_claims: { label: Proof claims, type: ref, target: [f_claim], card: unlimited }
+      field_ref_case_studies: { label: Case studies, type: ref, target: [a_case_study], card: unlimited }
+
+  a_case_study:
+    label: Case study
+    description: 'Built from one engagement.'
+    fields:
+      field_ref_engagement: { label: Engagement, type: ref, target: [f_engagement], req: true, predicate: 'ccr:derivedFrom' }
+      field_result_summary: { label: Result summary, type: text, max: 300, req: true, help: 'Factual.' }
+      field_ref_metrics: { label: Featured metrics, type: ref, target: [f_metric], card: unlimited, req: true, help: 'Metrics from this case study''s engagement.' }
+      field_ref_testimonial: { label: Testimonial, type: ref, target: [f_testimonial] }
+      field_ref_case_category: { label: Case category, type: term, target: [t_case_category], req: true }
+    rules:
+      - { type: metrics_from_engagement, fields: [field_ref_metrics], scope_field: field_ref_engagement }
+
+later:
+  a_expert_profile: 'd_person, f_team_role, f_engagement, f_insight; optional field_locked_narrative for proposal use only. Trigger: proposal key personnel or leadership page.'
+  a_capability_statement: 'd_organization, d_market, d_service, d_credential, d_contract_vehicle, f_engagement. Trigger: federal or SLED capture.'
+  a_market_overview: 'd_market, d_use_case, d_persona, a_case_study. Trigger: market pages.'
+  a_region_overview: 'd_location, t_region, d_organization. Trigger: international pages.'
+  a_vehicle_overview: 'd_contract_vehicle, d_package, d_service. Trigger: vehicle pages.'
+  a_article: 'f_insight, f_claim. Trigger: insights program.'
+  a_white_paper: 'f_insight, f_claim, f_metric. Trigger: insights program.'
+  a_event: 'd_location, d_person, f_message. Trigger: events program.'
+  a_news_item: 'f_recognition, f_message, f_engagement. Trigger: news and press.'
+  a_career_opening: 'd_organization, d_location, d_service. Trigger: careers integration.'

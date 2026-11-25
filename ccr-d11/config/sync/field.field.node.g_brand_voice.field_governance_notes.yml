@@ -1,0 +1,26 @@
+uuid: bc95b6a2-5e1e-4df0-a6b7-2ad012d88b82
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_governance_notes
+    - node.type.g_brand_voice
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: gSYqgbgnJ1dhJS-gSet2FcHvCfeFQiR9GnhcRY0izx8
+id: node.g_brand_voice.field_governance_notes
+field_name: field_governance_notes
+entity_type: node
+bundle: g_brand_voice
+label: 'Governance notes'
+description: 'Conditions, restrictions and approval context. Never indexed and never sent to the rendering service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

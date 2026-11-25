@@ -1,0 +1,22 @@
+uuid: 59ec7575-1677-4f95-8d92-c69240f10eda
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - node
+_core:
+  default_config_hash: _HPRVy2xaGebrk7j2QRWkFYYUEaZuuYU3esrOO93hVA
+id: node.field_source_file
+field_name: field_source_file
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

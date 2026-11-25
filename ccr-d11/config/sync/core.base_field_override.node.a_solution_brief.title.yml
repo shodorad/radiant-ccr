@@ -1,0 +1,20 @@
+uuid: e291c642-a00b-4bd3-8201-5992d5ae9b41
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.a_solution_brief
+_core:
+  default_config_hash: 14dg883vgugF8AOIwSSKpklTcYIYt-cnApSxwKrDn_0
+id: node.a_solution_brief.title
+field_name: title
+entity_type: node
+bundle: a_solution_brief
+label: 'Working title'
+description: Internal.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

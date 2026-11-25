@@ -1,0 +1,21 @@
+uuid: a36c7475-5829-4d76-a90c-3cc32f6eb9af
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: fragment
+    group: ''
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: C8BOAgb8Uj6MWPlQmEdimsZIsSDGt_t00Pa6M9R_TD4
+name: 'Value proposition'
+type: f_value_prop
+description: 'A benefit tied to a feature, product or service for a specific persona. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

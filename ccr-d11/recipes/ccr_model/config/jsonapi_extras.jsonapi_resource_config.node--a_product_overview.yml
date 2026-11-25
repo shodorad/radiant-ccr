@@ -1,0 +1,226 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.a_product_overview
+id: node--a_product_overview
+disabled: false
+path: ccr/assembly/product_overview
+resourceType: ccr/assembly/product_overview
+resourceFields:
+  field_ccr_key:
+    disabled: false
+    fieldName: field_ccr_key
+    publicName: ccr_key
+    enhancer:
+      id: ''
+  field_owning_org:
+    disabled: false
+    fieldName: field_owning_org
+    publicName: owning_org
+    enhancer:
+      id: ''
+  field_owner:
+    disabled: false
+    fieldName: field_owner
+    publicName: owner
+    enhancer:
+      id: ''
+  field_source_type:
+    disabled: false
+    fieldName: field_source_type
+    publicName: source_type
+    enhancer:
+      id: ''
+  field_source:
+    disabled: false
+    fieldName: field_source
+    publicName: source
+    enhancer:
+      id: ''
+  field_source_file:
+    disabled: false
+    fieldName: field_source_file
+    publicName: source_file
+    enhancer:
+      id: ''
+  field_verified_by:
+    disabled: false
+    fieldName: field_verified_by
+    publicName: verified_by
+    enhancer:
+      id: ''
+  field_verified_on:
+    disabled: false
+    fieldName: field_verified_on
+    publicName: verified_on
+    enhancer:
+      id: ''
+  field_confidence:
+    disabled: false
+    fieldName: field_confidence
+    publicName: confidence
+    enhancer:
+      id: ''
+  field_review_by:
+    disabled: false
+    fieldName: field_review_by
+    publicName: review_by
+    enhancer:
+      id: ''
+  field_effective_from:
+    disabled: false
+    fieldName: field_effective_from
+    publicName: effective_from
+    enhancer:
+      id: ''
+  field_effective_until:
+    disabled: false
+    fieldName: field_effective_until
+    publicName: effective_until
+    enhancer:
+      id: ''
+  field_usage_rights:
+    disabled: false
+    fieldName: field_usage_rights
+    publicName: usage_rights
+    enhancer:
+      id: ''
+  field_allowed_channels:
+    disabled: false
+    fieldName: field_allowed_channels
+    publicName: allowed_channels
+    enhancer:
+      id: ''
+  field_client_naming:
+    disabled: false
+    fieldName: field_client_naming
+    publicName: client_naming
+    enhancer:
+      id: ''
+  field_sensitivity:
+    disabled: false
+    fieldName: field_sensitivity
+    publicName: sensitivity
+    enhancer:
+      id: ''
+  field_ai_use:
+    disabled: false
+    fieldName: field_ai_use
+    publicName: ai_use
+    enhancer:
+      id: ''
+  field_governance_notes:
+    disabled: true
+    fieldName: field_governance_notes
+    publicName: governance_notes
+    enhancer:
+      id: ''
+  field_intent:
+    disabled: false
+    fieldName: field_intent
+    publicName: intent
+    enhancer:
+      id: ''
+  field_ref_personas:
+    disabled: false
+    fieldName: field_ref_personas
+    publicName: ref_personas
+    enhancer:
+      id: ''
+  field_ref_markets:
+    disabled: false
+    fieldName: field_ref_markets
+    publicName: ref_markets
+    enhancer:
+      id: ''
+  field_ref_theme:
+    disabled: false
+    fieldName: field_ref_theme
+    publicName: ref_theme
+    enhancer:
+      id: ''
+  field_ref_product:
+    disabled: false
+    fieldName: field_ref_product
+    publicName: ref_product
+    enhancer:
+      id: ''
+  field_ref_features:
+    disabled: false
+    fieldName: field_ref_features
+    publicName: ref_features
+    enhancer:
+      id: ''
+  field_ref_value_props:
+    disabled: false
+    fieldName: field_ref_value_props
+    publicName: ref_value_props
+    enhancer:
+      id: ''
+  field_ref_integrations:
+    disabled: false
+    fieldName: field_ref_integrations
+    publicName: ref_integrations
+    enhancer:
+      id: ''
+  field_ref_packages:
+    disabled: false
+    fieldName: field_ref_packages
+    publicName: ref_packages
+    enhancer:
+      id: ''
+  field_ref_claims:
+    disabled: false
+    fieldName: field_ref_claims
+    publicName: ref_claims
+    enhancer:
+      id: ''
+  field_ref_case_studies:
+    disabled: false
+    fieldName: field_ref_case_studies
+    publicName: ref_case_studies
+    enhancer:
+      id: ''
+  field_ref_faqs:
+    disabled: false
+    fieldName: field_ref_faqs
+    publicName: ref_faqs
+    enhancer:
+      id: ''
+  revision_log:
+    disabled: true
+    fieldName: revision_log
+    publicName: revision_log
+    enhancer:
+      id: ''
+  revision_uid:
+    disabled: true
+    fieldName: revision_uid
+    publicName: revision_uid
+    enhancer:
+      id: ''
+  uid:
+    disabled: true
+    fieldName: uid
+    publicName: uid
+    enhancer:
+      id: ''
+  promote:
+    disabled: true
+    fieldName: promote
+    publicName: promote
+    enhancer:
+      id: ''
+  sticky:
+    disabled: true
+    fieldName: sticky
+    publicName: sticky
+    enhancer:
+      id: ''
+  path:
+    disabled: true
+    fieldName: path
+    publicName: path
+    enhancer:
+      id: ''

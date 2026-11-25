@@ -1,0 +1,27 @@
+uuid: 99975772-e6ba-469a-b113-9d214c8d2401
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_published_date
+    - node.type.f_insight
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    schema_org: datePublished
+_core:
+  default_config_hash: uirxrB1vl9--s4P6IbtDr3MJA2ZaqrJZ7_wvYCDgseQ
+id: node.f_insight.field_published_date
+field_name: field_published_date
+entity_type: node
+bundle: f_insight
+label: Published
+description: 'schema.org datePublished.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

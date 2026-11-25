@@ -1,0 +1,17 @@
+uuid: 534ed88b-c9f3-4a70-9690-73515f24d23e
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: d_integration
+_core:
+  default_config_hash: 7dLxqp-8OlQjJSQAhRg76QyVdT2rWdEw1-7ZPrR7r48
+name: 'Integration category'
+vid: t_integration_category
+description: 'Used by: d_integration. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

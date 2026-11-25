@@ -1,0 +1,38 @@
+uuid: 8f442ee1-bd86-4f30-bdb7-3f0f08d461d7
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: p5-PTBoLXQdQpsY-9-v3IUXxxnmN6lQrqqki6HS6U9c
+id: node.field_employee_range
+field_name: field_employee_range
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: '1_50'
+      label: 1-50
+    -
+      value: '51_200'
+      label: 51-200
+    -
+      value: '201_500'
+      label: 201-500
+    -
+      value: '501_1000'
+      label: 501-1000
+    -
+      value: 1000_plus
+      label: 1000+
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

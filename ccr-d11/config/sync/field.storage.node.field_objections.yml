@@ -1,0 +1,23 @@
+uuid: 6aeb0a8c-3b90-432b-9e82-29625442f558
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: yYbopT4-4AIecaB-PjyTDco7MCaf6HfvTRhv-ja3ER4
+id: node.field_objections
+field_name: field_objections
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

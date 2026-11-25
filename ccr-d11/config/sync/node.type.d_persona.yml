@@ -1,0 +1,21 @@
+uuid: f0e49d7b-f672-4ff9-8ab4-38b3ad993126
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: market
+    schema_org: Audience
+    rules: {  }
+_core:
+  default_config_hash: ONmqMWqaI_-7ENU-4hs69MCr5iHKlGL93rHOhEDnJts
+name: Persona
+type: d_persona
+description: 'schema.org Audience.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

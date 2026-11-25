@@ -1,0 +1,27 @@
+uuid: 44d0ff2b-3e3f-4d89-b24e-97a18d4e03e1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.g_skill
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: ykosF0Jgu7NZ6coDF4O2WtQxQLtjtpOmj5n8UDPXezw
+id: node.g_skill.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: g_skill
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

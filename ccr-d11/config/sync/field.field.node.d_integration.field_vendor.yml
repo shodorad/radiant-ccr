@@ -1,0 +1,26 @@
+uuid: 3fff3da9-6d1f-4d77-8fde-c37f9dc2408e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_vendor
+    - node.type.d_integration
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: manufacturer
+_core:
+  default_config_hash: KG1mqnO5aZQqSlCyIkHhx5XalITcydNJ47lvNkW7lvU
+id: node.d_integration.field_vendor
+field_name: field_vendor
+entity_type: node
+bundle: d_integration
+label: Vendor
+description: 'schema.org manufacturer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

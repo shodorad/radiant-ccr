@@ -1,0 +1,38 @@
+uuid: 81a1fae9-9ab1-4bae-bb4b-47fd1c38e402
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verified_by
+    - node.type.f_message
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+    predicate: 'prov:wasAttributedTo'
+_core:
+  default_config_hash: wTKhQeTOVo-3ppNvkcC90zmHXxU3_Faf_h2m3rJOiII
+id: node.f_message.field_verified_by
+field_name: field_verified_by
+entity_type: node
+bundle: f_message
+label: 'Verified by'
+description: 'The SME verifier who checked this record against its source. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:user'
+  handler_settings:
+    target_bundles: null
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+    filter:
+      type: _none
+    include_anonymous: false
+field_type: entity_reference

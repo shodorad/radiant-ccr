@@ -1,0 +1,21 @@
+uuid: 90d353f0-b830-4b61-b1b1-918448c7443a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_roadmap_target
+    - node.type.d_feature
+_core:
+  default_config_hash: tV4MZKwIzxEKP-qhAXET0QPlcmpTpGE9F76o7x8MdKU
+id: node.d_feature.field_roadmap_target
+field_name: field_roadmap_target
+entity_type: node
+bundle: d_feature
+label: 'Roadmap target'
+description: 'Quarter, for example 2027-Q2.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

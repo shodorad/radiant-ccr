@@ -1,0 +1,307 @@
+# Spec section 8. Domain records hold facts only: no marketing copy, no
+# adjectives, no bios. Narrative lives in fragments.
+
+# ---------------------------------------------------------------- 8.1 Who
+d_organization:
+  label: Organization
+  group: who
+  schema_org: Organization
+  description: 'Radiant Digital, subsidiaries (Tracklynk, BeaconGov, Radiant Digital Ventures) and partners.'
+  title: { label: Brand name, schema: name }
+  fields:
+    field_legal_name: { label: Legal name, type: string, req: true, schema: legalName }
+    field_org_type: { label: Organization type, type: list, values: [parent, subsidiary, division, partner], req: true }
+    field_ref_parent_org: { label: Parent organization, type: ref, target: [d_organization], schema: parentOrganization }
+    field_definition: { label: Factual description, type: text, max: 300, req: true, schema: description, help: 'What the organization does. No claims.' }
+    field_mission: { label: Mission, type: long, help: 'Approved mission statement.' }
+    field_founded_year: { label: Founded, type: integer, schema: foundingDate }
+    field_ref_hq: { label: Headquarters, type: ref, target: [d_location], req: true, schema: location }
+    field_ref_locations: { label: Offices, type: ref, target: [d_location], card: unlimited, schema: location }
+    field_website: { label: Website, type: link, card: unlimited, schema: url }
+    field_logo: { label: Logos, type: media, media: image, card: unlimited, req: true, schema: logo, help: 'Name each variant in the media title: primary, reversed, mark.' }
+    field_uei: { label: UEI, type: string, help: 'Federal unique entity ID.' }
+    field_cage_code: { label: CAGE code, type: string }
+    field_naics: { label: NAICS codes, type: string, card: unlimited, schema: naics }
+    field_ref_credentials: { label: Credentials, type: ref, target: [d_credential], card: unlimited, schema: hasCredential }
+    field_employee_range: { label: Employee range, type: list, values: { '1_50': '1-50', '51_200': '51-200', '201_500': '201-500', '501_1000': '501-1000', '1000_plus': '1000+' }, schema: numberOfEmployees }
+  rules:
+    - { type: required_if, fields: [field_ref_parent_org], when_field: field_org_type, operator: not_in, values: [parent] }
+
+d_person:
+  label: Person
+  group: who
+  schema_org: Person
+  description: 'Employees, client contacts, partner contacts and advisors. Facts only; narrative is composed in a_expert_profile.'
+  title: { label: Full name, schema: name }
+  fields:
+    field_person_type: { label: Person type, type: list, card: unlimited, values: [employee, client_contact, partner_contact, advisor], req: true }
+    field_ref_org: { label: Organization, type: ref, target: [d_organization], schema: worksFor }
+    field_ref_client: { label: Client, type: ref, target: [d_client], schema: worksFor }
+    field_job_title: { label: Job title, type: string, req: true, schema: jobTitle }
+    field_person_status: { label: Status, type: list, values: [active, former], req: true }
+    field_ref_expertise: { label: Expertise, type: term, target: [t_topic], card: unlimited, schema: knowsAbout }
+    field_ref_services: { label: Services delivered, type: ref, target: [d_service], card: unlimited }
+    field_ref_credentials: { label: Credentials, type: ref, target: [d_credential], card: unlimited, schema: hasCredential }
+    field_years_experience: { label: Years of experience, type: integer }
+    field_education: { label: Education, type: string, card: unlimited, schema: alumniOf, help: 'Degree, institution.' }
+    field_ref_location: { label: Location, type: ref, target: [d_location], schema: workLocation }
+    field_consent_to_attribute: { label: Consent to attribute, type: boolean }
+    field_attribution_format: { label: Attribution format, type: list, values: [full name and title, title only, anonymous role] }
+    field_public_profile: { label: Public profile allowed, type: boolean }
+    field_headshot: { label: Headshot, type: media, media: image, schema: image, help: 'Only with public profile allowed.' }
+    field_linkedin: { label: LinkedIn, type: link, schema: sameAs }
+    field_crm_id: { label: CRM ID, type: string, help: 'Pipedrive person ID. Contact details stay in the CRM.' }
+  rules:
+    - { type: one_of, fields: [field_ref_org, field_ref_client] }
+    - { type: required_if, fields: [field_consent_to_attribute, field_attribution_format], when_field: field_person_type, operator: in, values: [client_contact] }
+    - { type: required_if, fields: [field_public_profile], when_field: field_person_type, operator: in, values: [employee] }
+    - { type: required_if, fields: [field_public_profile], when_field: field_headshot, operator: filled, values: [] }
+
+d_client:
+  label: Client
+  group: who
+  schema_org: Organization
+  description: 'Customers and agencies. Contact details stay in the CRM.'
+  title: { label: Client name, schema: name }
+  fields:
+    field_anonymized_label: { label: Anonymized label, type: string, req: true, help: 'Used when client naming is anonymized, for example "Fortune 500 telecom provider".' }
+    field_client_type: { label: Client type, type: list, values: [federal agency, state agency, local government, education, commercial enterprise, nonprofit], req: true }
+    field_ref_parent_client: { label: Parent client, type: ref, target: [d_client], schema: parentOrganization, help: 'Sub-agency to department.' }
+    field_ref_market: { label: Market, type: ref, target: [d_market], req: true }
+    field_ref_industry: { label: Industry, type: term, target: [t_industry], req: true }
+    field_logo: { label: Logo, type: media, media: image, schema: logo }
+    field_logo_rights: { label: Logo rights, type: list, values: [approved, not approved, unknown], req: true }
+    field_crm_id: { label: CRM ID, type: string, help: 'Pipedrive organization ID.' }
+
+d_location:
+  label: Location
+  group: who
+  schema_org: Place
+  title: { label: Location name, schema: name, help: 'For example "Vienna, VA headquarters".' }
+  fields:
+    field_location_type: { label: Location type, type: list, values: [headquarters, office, delivery center], req: true }
+    field_street_address: { label: Street address, type: string, schema: streetAddress }
+    field_city: { label: City, type: string, req: true, schema: addressLocality }
+    field_region: { label: Region or state, type: string, schema: addressRegion }
+    field_country: { label: Country, type: list, values_function: country, req: true, schema: addressCountry, help: 'ISO 3166 alpha-2.' }
+    field_ref_region: { label: Region group, type: term, target: [t_region], req: true }
+
+d_credential:
+  label: Credential
+  group: who
+  schema_org: ''
+  description: 'Certifications, appraisals, clearances, set-aside status and partner tiers. Awards are f_recognition fragments.'
+  title: { label: Credential name, schema: name }
+  fields:
+    field_credential_type: { label: Credential type, type: list, values: [certification, maturity appraisal, facility clearance, set-aside status, partner tier], req: true, schema: credentialCategory }
+    field_issuer: { label: Issuer, type: string, req: true, schema: recognizedBy }
+    field_level: { label: Level, type: string }
+    field_identifier: { label: Identifier, type: string, schema: identifier, help: 'Certificate number.' }
+    field_valid_from: { label: Valid from, type: date, schema: validFrom }
+    field_valid_until: { label: Valid until, type: date, schema: validUntil, help: 'Retired automatically once passed.' }
+    field_ref_holder_org: { label: Holder, type: ref, target: [d_organization], req: true }
+
+# -------------------------------------------------------------- 8.2 Offer
+d_product_line:
+  label: Product line
+  group: offer
+  schema_org: Brand
+  description: 'Tracklynk.ai and Cockpit.ai at launch.'
+  title: { label: Current display name, schema: name }
+  fields:
+    field_name_status: { label: Name status, type: list, values: [working, candidate, approved, trademark cleared], req: true }
+    field_name_history: { label: Previous names, type: string, card: unlimited, schema: alternateName, help: 'For example "Insights Factory", "Radiant.ai".' }
+    field_definition: { label: Factual definition, type: text, max: 300, req: true, schema: description, help: 'What it is and who it serves. No claims.' }
+    field_ref_platform: { label: Platform, type: ref, target: [d_platform] }
+    field_ref_markets: { label: Markets, type: ref, target: [d_market], card: unlimited, req: true }
+    field_ref_personas: { label: Personas, type: ref, target: [d_persona], card: unlimited, schema: audience }
+    field_lifecycle_stage: { label: Lifecycle stage, type: list, values: [concept, pilot, beta, general availability, sunset], req: true }
+    field_domain: { label: Domain, type: string, card: unlimited, help: 'For example tracklynk.ai.' }
+    field_website: { label: Website, type: link, card: 1, schema: url }
+    field_logo: { label: Logo, type: media, media: image, card: unlimited, schema: logo }
+
+d_product:
+  label: Product
+  group: offer
+  schema_org: Product
+  description: 'Sellable products, for example Tracklynk Lite. schema.org Product, SoftwareApplication where applicable.'
+  title: { label: Product name, schema: name }
+  fields:
+    field_ref_product_line: { label: Product line, type: ref, target: [d_product_line], req: true, schema: brand }
+    field_definition: { label: Factual definition, type: text, max: 300, req: true, schema: description }
+    field_product_type: { label: Product type, type: list, values: [SaaS application, platform application, hardware bundle, mobile application, service-enabled product], req: true, schema: category }
+    field_lifecycle_stage: { label: Lifecycle stage, type: list, values: [concept, pilot, beta, general availability, sunset], req: true }
+    field_ref_platform: { label: Platform, type: ref, target: [d_platform] }
+    field_ref_features: { label: Features, type: ref, target: [d_feature], card: unlimited, predicate: 'ccr:hasFeature' }
+    field_ref_integrations: { label: Integrations, type: ref, target: [d_integration], card: unlimited }
+    field_deployment_options: { label: Deployment options, type: list, card: unlimited, values: [SaaS, dedicated cloud tenant, government cloud, on-premises, device] }
+    field_ref_compliance: { label: Compliance, type: term, target: [t_compliance], card: unlimited }
+    field_ref_markets: { label: Markets, type: ref, target: [d_market], card: unlimited, req: true }
+    field_ref_use_cases: { label: Use cases, type: ref, target: [d_use_case], card: unlimited }
+    field_ref_personas: { label: Personas, type: ref, target: [d_persona], card: unlimited, schema: audience }
+    field_pricing_model: { label: Pricing model, type: list, values: [subscription, per device, per seat, usage-based, custom quote] }
+    field_demo_status: { label: Demo status, type: list, values: [none, recorded, live demo, self-serve trial] }
+    field_demo_url: { label: Demo link, type: link }
+    field_media: { label: Product media, type: media, media: image, card: unlimited, schema: image, help: 'Screenshots, device photos.' }
+
+d_feature:
+  label: Feature
+  group: offer
+  schema_org: ''
+  description: 'One discrete capability of a product. Benefits are f_value_prop fragments that reference the feature.'
+  title: { label: Feature name, schema: name }
+  fields:
+    field_ref_products: { label: Products, type: ref, target: [d_product], card: unlimited, req: true }
+    field_definition: { label: What it does, type: text, max: 300, req: true, schema: description, help: 'Function only, no benefit language.' }
+    field_ref_capability: { label: Capability tags, type: term, target: [t_capability], card: unlimited }
+    field_ref_components: { label: Platform components, type: ref, target: [d_platform_component], card: unlimited }
+    field_availability: { label: Availability, type: list, values: [general availability, beta, roadmap], req: true }
+    field_roadmap_target: { label: Roadmap target, type: string, help: 'Quarter, for example 2027-Q2.' }
+
+d_package:
+  label: Package
+  group: offer
+  schema_org: Offer
+  description: 'An edition plus included services, the unit of product-led consulting sales.'
+  title: { label: Package name, schema: name }
+  fields:
+    field_ref_product: { label: Product, type: ref, target: [d_product], req: true, schema: itemOffered }
+    field_edition: { label: Edition, type: string, help: 'For example Lite, Pro, Enterprise.' }
+    field_ref_features: { label: Features included, type: ref, target: [d_feature], card: unlimited }
+    field_ref_services: { label: Services included, type: ref, target: [d_service], card: unlimited, schema: addOn }
+    field_ref_contract_vehicles: { label: Contract vehicles, type: ref, target: [d_contract_vehicle], card: unlimited }
+    field_price: { label: Price, type: decimal, schema: price, help: 'Visibility is controlled by usage rights.' }
+    field_price_unit: { label: Price unit, type: list, values: [per month, per year, per device, per seat, one time], schema: unitText }
+    field_currency: { label: Currency, type: list, values: { USD: USD, INR: INR, SGD: SGD, AED: AED, CAD: CAD }, schema: priceCurrency }
+    field_term: { label: Term, type: string }
+
+d_platform:
+  label: Platform
+  group: offer
+  schema_org: SoftwareApplication
+  description: 'Radiant Ultra and any future platform.'
+  title: { label: Platform name, schema: name }
+  fields:
+    field_definition: { label: Factual definition, type: text, max: 300, req: true, schema: description }
+    field_ref_components: { label: Components, type: ref, target: [d_platform_component], card: unlimited }
+    field_lifecycle_stage: { label: Lifecycle stage, type: list, values: [concept, pilot, beta, general availability, sunset], req: true }
+
+d_platform_component:
+  label: Platform component
+  group: offer
+  schema_org: ''
+  description: 'Reusable building blocks, for example the Precision Context Engine and its sub-components.'
+  title: { label: Component name, schema: name }
+  fields:
+    field_definition: { label: Factual definition, type: text, max: 300, req: true, schema: description }
+    field_component_type: { label: Component type, type: list, values: [engine, agent, data layer, interface generator, pipeline, governance], req: true }
+    field_ref_parent_component: { label: Parent component, type: ref, target: [d_platform_component], schema: isPartOf }
+    field_ref_capability: { label: Capability tags, type: term, target: [t_capability], card: unlimited }
+    field_external_reference: { label: Externally referenceable, type: list, values: [marketing copy, technical proposals only, internal only], req: true }
+
+d_solution:
+  label: Solution
+  group: offer
+  schema_org: ''
+  description: 'Packaged offerings not yet graduated to a product, for example Enterprise ICX or Knowledge Hub.'
+  title: { label: Solution name, schema: name }
+  fields:
+    field_solution_type: { label: Solution type, type: list, values: [platform solution, service-based solution], req: true }
+    field_definition: { label: Factual definition, type: text, max: 300, req: true, schema: description }
+    field_ref_product_line: { label: Product line, type: ref, target: [d_product_line], help: 'Solutions described as Radiant.ai solutions attach to the Cockpit.ai product line.' }
+    field_ref_components: { label: Components, type: ref, target: [d_platform_component], card: unlimited }
+    field_ref_services: { label: Services, type: ref, target: [d_service], card: unlimited }
+    field_ref_use_cases: { label: Use cases, type: ref, target: [d_use_case], card: unlimited }
+    field_ref_product: { label: Graduated to product, type: ref, target: [d_product], help: 'Once set, assemblies use the product.' }
+    field_demo_status: { label: Demo status, type: list, values: [none, recorded, live demo, self-serve trial] }
+    field_lifecycle_stage: { label: Lifecycle stage, type: list, values: [concept, pilot, beta, general availability, sunset], req: true }
+
+d_service:
+  label: Service
+  group: offer
+  schema_org: Service
+  description: 'One bundle for every service family, so a repositioning changes families and messaging without new bundles.'
+  title: { label: Service name, schema: name }
+  fields:
+    field_ref_service_family: { label: Service family, type: term, target: [t_service_family], req: true, schema: serviceType }
+    field_definition: { label: Factual definition, type: text, max: 300, req: true, schema: description }
+    field_ref_capability: { label: Capabilities, type: term, target: [t_capability], card: unlimited }
+    field_ref_products: { label: Products supported, type: ref, target: [d_product], card: unlimited, schema: isRelatedTo, help: 'Implementation, onboarding, managed service.' }
+    field_ref_solutions: { label: Solutions, type: ref, target: [d_solution], card: unlimited }
+    field_ref_markets: { label: Markets, type: ref, target: [d_market], card: unlimited, schema: areaServed }
+    field_ref_personas: { label: Personas, type: ref, target: [d_persona], card: unlimited, schema: audience }
+    field_engagement_models: { label: Engagement models, type: list, card: unlimited, values: [fixed price, time and materials, managed service, staff augmentation, subscription] }
+
+d_integration:
+  label: Integration
+  group: offer
+  schema_org: ''
+  description: 'Third-party systems products connect to, for example Salesforce, Genesys or OBD-II.'
+  title: { label: System name, schema: name }
+  fields:
+    field_vendor: { label: Vendor, type: string, schema: manufacturer }
+    field_ref_integration_category: { label: Category, type: term, target: [t_integration_category], req: true }
+    field_ref_products: { label: Products, type: ref, target: [d_product], card: unlimited }
+    field_integration_status: { label: Status, type: list, values: [available, in development, custom build], req: true }
+
+# ------------------------------------------------------------- 8.3 Market
+d_market:
+  label: Market
+  group: market
+  schema_org: ''
+  description: 'Federal, State and Local, Commercial, Education, International, and sub-markets.'
+  title: { label: Market name, schema: name }
+  fields:
+    field_ref_segment_term: { label: Segment term, type: term, target: [t_market_segment], req: true }
+    field_ref_parent_market: { label: Parent market, type: ref, target: [d_market], help: 'For example State and Local > Transportation.' }
+    field_definition: { label: Factual definition, type: text, max: 300, req: true, schema: description }
+    field_ref_compliance: { label: Compliance requirements, type: term, target: [t_compliance], card: unlimited }
+    field_ref_contract_vehicles: { label: Contract vehicles, type: ref, target: [d_contract_vehicle], card: unlimited }
+    field_ref_personas: { label: Buyer personas, type: ref, target: [d_persona], card: unlimited }
+    field_buying_process: { label: Buying process, type: long, help: 'Factual procurement path.' }
+    field_proof_preference: { label: Preferred proof, type: list, card: unlimited, values: [past performance, CPARS, ROI metrics, case studies, certifications, references] }
+
+d_use_case:
+  label: Use case
+  group: market
+  schema_org: ''
+  description: 'A client problem solved by combining products, solutions and services.'
+  title: { label: Use case name, schema: name, help: 'For example "Revenue leakage detection".' }
+  fields:
+    field_ref_use_case_group: { label: Use case group, type: term, target: [t_use_case_group] }
+    field_ref_markets: { label: Markets, type: ref, target: [d_market], card: unlimited, req: true }
+    field_ref_industry: { label: Industry, type: term, target: [t_industry], card: unlimited }
+    field_problem_statement: { label: Problem statement, type: text, max: 500, req: true, help: 'Problem only, no solution language.' }
+    field_ref_products: { label: Products, type: ref, target: [d_product], card: unlimited }
+    field_ref_solutions: { label: Solutions, type: ref, target: [d_solution], card: unlimited }
+    field_ref_services: { label: Services, type: ref, target: [d_service], card: unlimited }
+
+d_persona:
+  label: Persona
+  group: market
+  schema_org: Audience
+  title: { label: Role name, schema: audienceType, help: 'For example "Agency CIO", "Fleet operations manager".' }
+  fields:
+    field_ref_audience_term: { label: Audience term, type: term, target: [t_audience], req: true }
+    field_ref_markets: { label: Markets, type: ref, target: [d_market], card: unlimited, req: true }
+    field_decision_role: { label: Decision role, type: list, values: [economic buyer, technical evaluator, end user, influencer], req: true }
+    field_goals: { label: Goals, type: string, card: unlimited, req: true }
+    field_pains: { label: Pains, type: string, card: unlimited, req: true }
+    field_objections: { label: Objections, type: string, card: unlimited }
+    field_research_basis: { label: Research basis, type: list, values: [interviews, client data, desk research, assumption], req: true }
+
+d_contract_vehicle:
+  label: Contract vehicle
+  group: market
+  schema_org: ''
+  title: { label: Vehicle name, schema: name }
+  fields:
+    field_vehicle_type: { label: Vehicle type, type: list, values: [GWAC, IDIQ, GSA schedule, BPA, state contract, cooperative contract], req: true }
+    field_contract_number: { label: Contract number, type: string, req: true, schema: identifier }
+    field_issuing_agency: { label: Issuing agency, type: string, req: true }
+    field_ref_holder_org: { label: Holder, type: ref, target: [d_organization], req: true, help: 'Radiant Digital for federal vehicles; BeaconGov for SLED vehicles.' }
+    field_ref_market: { label: Market, type: ref, target: [d_market], req: true }
+    field_valid_from: { label: Period start, type: date, req: true, schema: validFrom }
+    field_valid_until: { label: Period end, type: date, req: true, schema: validThrough, help: 'Retired automatically once passed.' }
+    field_sins: { label: SINs or lots, type: string, card: unlimited }
+    field_website: { label: Reference link, type: link, card: 1, schema: url }

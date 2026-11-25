@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_claims
+    - node.type.a_product_line_overview
+    - node.type.f_claim
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:claims'
+id: node.a_product_line_overview.field_ref_claims
+field_name: field_ref_claims
+entity_type: node
+bundle: a_product_line_overview
+label: 'Proof claims'
+description: 'Proof claims.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_claim: f_claim
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

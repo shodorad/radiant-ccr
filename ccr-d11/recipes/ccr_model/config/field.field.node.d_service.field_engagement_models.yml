@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_engagement_models
+    - node.type.d_service
+  module:
+    - options
+id: node.d_service.field_engagement_models
+field_name: field_engagement_models
+entity_type: node
+bundle: d_service
+label: 'Engagement models'
+description: 'Engagement models.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

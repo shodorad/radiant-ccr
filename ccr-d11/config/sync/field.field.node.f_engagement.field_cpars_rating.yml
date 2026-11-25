@@ -1,0 +1,23 @@
+uuid: 800f62f3-4215-414f-a0d9-41ddd0ba70cb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cpars_rating
+    - node.type.f_engagement
+  module:
+    - options
+_core:
+  default_config_hash: HOLD4ezcOE_8PS1_fR3vHkq9slQC8PJgPuhJBkbHSSU
+id: node.f_engagement.field_cpars_rating
+field_name: field_cpars_rating
+entity_type: node
+bundle: f_engagement
+label: 'CPARS rating'
+description: 'CPARS rating.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

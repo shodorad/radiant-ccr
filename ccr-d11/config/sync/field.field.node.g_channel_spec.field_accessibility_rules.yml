@@ -1,0 +1,21 @@
+uuid: 83a9174f-d2ff-44ff-a60f-dee93b3472ed
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_accessibility_rules
+    - node.type.g_channel_spec
+_core:
+  default_config_hash: rV4b2ilVb0TxxdeBTrt_0P0K2iHGkz6lLmtMS7wVaFs
+id: node.g_channel_spec.field_accessibility_rules
+field_name: field_accessibility_rules
+entity_type: node
+bundle: g_channel_spec
+label: 'Accessibility rules'
+description: 'Section 508 and WCAG 2.2 AA requirements for the format.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

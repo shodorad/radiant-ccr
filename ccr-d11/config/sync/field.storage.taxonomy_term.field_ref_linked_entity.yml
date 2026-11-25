@@ -1,0 +1,22 @@
+uuid: 6e83c626-c274-40bb-ba28-d7d33ea4b415
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+_core:
+  default_config_hash: 8u--4ng5dYfk-P95o-GMJlgEF7r38mG70-ZYtUwHm3g
+id: taxonomy_term.field_ref_linked_entity
+field_name: field_ref_linked_entity
+entity_type: taxonomy_term
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

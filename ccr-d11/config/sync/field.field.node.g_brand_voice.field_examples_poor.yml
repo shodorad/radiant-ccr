@@ -1,0 +1,21 @@
+uuid: 612d7094-ae9f-4f7e-9632-8f59acdc871a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_examples_poor
+    - node.type.g_brand_voice
+_core:
+  default_config_hash: m1HqVW9x8nXozPB-h16CLL4YvBRHme-xdFIccsP7DMs
+id: node.g_brand_voice.field_examples_poor
+field_name: field_examples_poor
+entity_type: node
+bundle: g_brand_voice
+label: 'Poor examples'
+description: 'Poor examples.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

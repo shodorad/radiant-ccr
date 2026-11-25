@@ -1,0 +1,21 @@
+uuid: 29e267b4-3b16-4490-8965-dcb4cfbe8217
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: r7m6JSKBC2DsnN8nOso8RVx46NyqH4IeNXzQaPESwxg
+id: node.field_ref_render_recipe
+field_name: field_ref_render_recipe
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

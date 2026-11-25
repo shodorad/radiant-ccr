@@ -1,0 +1,14 @@
+uuid: 9eafc627-1d04-4abf-8828-dee8f8c65b18
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.generation_editor
+  module:
+    - user
+id: user_add_role_action.generation_editor
+label: 'Add the Generation editor role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: generation_editor

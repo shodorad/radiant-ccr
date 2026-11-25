@@ -1,0 +1,41 @@
+uuid: f0b88c72-c01f-4801-afbc-f011cb9c9cae
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: B5yXCy33j7v1T6Rr3E00LTougY7hILuDZ5Iv8p0O4V8
+id: node.field_vehicle_type
+field_name: field_vehicle_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: gwac
+      label: GWAC
+    -
+      value: idiq
+      label: IDIQ
+    -
+      value: gsa_schedule
+      label: 'GSA schedule'
+    -
+      value: bpa
+      label: BPA
+    -
+      value: state_contract
+      label: 'state contract'
+    -
+      value: cooperative_contract
+      label: 'cooperative contract'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,27 @@
+uuid: b752b9df-f06f-4693-a94c-9ad057f41b56
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.a_company_overview
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: Wu1zJJ045JplTPTDoasPlAvOhogxIJXGlyQk7RX5C8o
+id: node.a_company_overview.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: a_company_overview
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

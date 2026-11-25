@@ -1,0 +1,21 @@
+uuid: 8e72b86a-6500-470a-bd26-e5b1bb6becf2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 0sQZkSUK0pY8ELkZMhkZ4jDaKdwSHnTp2pdLajjlmzw
+id: node.field_ref_brand_voice
+field_name: field_ref_brand_voice
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

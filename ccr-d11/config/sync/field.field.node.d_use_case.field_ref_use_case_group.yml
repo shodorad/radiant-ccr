@@ -1,0 +1,35 @@
+uuid: d30199b8-aff2-4e65-9aef-5a87673178b3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_use_case_group
+    - node.type.d_use_case
+    - taxonomy.vocabulary.t_use_case_group
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:useCaseGroup'
+_core:
+  default_config_hash: 1sYKLNqPOz2EOFrnonnTyYdZmehj4KdzJxwWzQw6xD4
+id: node.d_use_case.field_ref_use_case_group
+field_name: field_ref_use_case_group
+entity_type: node
+bundle: d_use_case
+label: 'Use case group'
+description: 'Use case group.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_use_case_group: t_use_case_group
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

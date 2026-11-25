@@ -1,0 +1,20 @@
+uuid: 74179f92-db2b-4fd4-9c56-9aa74d4639ee
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_use_case
+_core:
+  default_config_hash: SNPLjxLqZg2yHEAXQeUEk0Pv8H--DOsLxkU0fJaquI8
+id: node.d_use_case.title
+field_name: title
+entity_type: node
+bundle: d_use_case
+label: 'Use case name'
+description: 'For example "Revenue leakage detection".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

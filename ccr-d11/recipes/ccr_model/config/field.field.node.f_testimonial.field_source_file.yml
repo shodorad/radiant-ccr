@@ -1,0 +1,31 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_file
+    - media.type.document
+    - node.type.f_testimonial
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_values: 1
+    governance: true
+    predicate: 'ccr:sourceFile'
+id: node.f_testimonial.field_source_file
+field_name: field_source_file
+entity_type: node
+bundle: f_testimonial
+label: 'Client approval record'
+description: 'Written client approval of the quote.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      document: document
+    auto_create: false
+field_type: entity_reference

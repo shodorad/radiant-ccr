@@ -1,0 +1,35 @@
+uuid: dd75e369-1958-4475-a109-7ed31a354bfc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_case_studies
+    - node.type.a_case_study
+    - node.type.a_service_overview
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:caseStudies'
+_core:
+  default_config_hash: LGvgxqvImJsUwX1_MV1cISvt0yioVSeLXzSTtHrBOZc
+id: node.a_service_overview.field_ref_case_studies
+field_name: field_ref_case_studies
+entity_type: node
+bundle: a_service_overview
+label: 'Case studies'
+description: 'Case studies.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      a_case_study: a_case_study
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

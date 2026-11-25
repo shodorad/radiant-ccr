@@ -1,0 +1,35 @@
+uuid: bd28f663-b52f-4604-99ed-1133772c3aca
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_contract_vehicles
+    - node.type.a_company_overview
+    - node.type.d_contract_vehicle
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:contractVehicles'
+_core:
+  default_config_hash: 4h9Qn3v7JHa8bF2XuB_FUXXWJOu60QMeoGm0SE0fhf4
+id: node.a_company_overview.field_ref_contract_vehicles
+field_name: field_ref_contract_vehicles
+entity_type: node
+bundle: a_company_overview
+label: 'Contract vehicles'
+description: 'Contract vehicles.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_contract_vehicle: d_contract_vehicle
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

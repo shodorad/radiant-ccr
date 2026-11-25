@@ -1,0 +1,37 @@
+uuid: 9fb0a217-097c-46bb-8f8f-c3e913b1d6cf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_allowed_channels
+    - node.type.d_product
+    - taxonomy.vocabulary.t_channel
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+    predicate: 'ccr:allowedChannels'
+_core:
+  default_config_hash: 91dzEfs5WDQqLjyGOMNadB2c11JGg2bp4zS26dEpDk8
+id: node.d_product.field_allowed_channels
+field_name: field_allowed_channels
+entity_type: node
+bundle: d_product
+label: 'Allowed channels'
+description: 'The channels this record may render in.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_channel: t_channel
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

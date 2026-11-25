@@ -1,0 +1,27 @@
+uuid: 978fc7ac-fa07-40f1-b0a3-3ddca5e5d59b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_confidence
+    - node.type.d_product_line
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: vJ5A8T_MBodQSkyRBS82nSULexoE9FpT8Sf028V0stA
+id: node.d_product_line.field_confidence
+field_name: field_confidence
+entity_type: node
+bundle: d_product_line
+label: Confidence
+description: 'How certain the content is. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

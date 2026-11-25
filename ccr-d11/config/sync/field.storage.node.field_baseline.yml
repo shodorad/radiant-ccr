@@ -1,0 +1,23 @@
+uuid: 5999a96b-937a-4af6-8524-bd3f026ec630
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 8KOiaLoXzs4H_HYaWKR5B5BtLxjJ21tys5PRhOqkPOs
+id: node.field_baseline
+field_name: field_baseline
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

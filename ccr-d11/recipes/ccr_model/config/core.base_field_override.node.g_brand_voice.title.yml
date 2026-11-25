@@ -1,0 +1,17 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.g_brand_voice
+id: node.g_brand_voice.title
+field_name: title
+entity_type: node
+bundle: g_brand_voice
+label: 'Voice name'
+description: 'For example "Radiant: Experienced Architect".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

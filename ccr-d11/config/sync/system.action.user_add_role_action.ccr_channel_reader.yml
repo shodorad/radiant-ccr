@@ -1,0 +1,14 @@
+uuid: 3a0a6cc5-6d93-4a53-84b0-5f18b3bc8967
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_channel_reader
+  module:
+    - user
+id: user_add_role_action.ccr_channel_reader
+label: 'Add the Channel reader role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: ccr_channel_reader

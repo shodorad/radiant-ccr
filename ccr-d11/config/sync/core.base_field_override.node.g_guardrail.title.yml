@@ -1,0 +1,20 @@
+uuid: 30ec0144-bc14-4099-9901-82f2d7989262
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.g_guardrail
+_core:
+  default_config_hash: 6EFjjE52bwnmxRVl1KmucDRggEJVpPI92kVLVQXW_uM
+id: node.g_guardrail.title
+field_name: title
+entity_type: node
+bundle: g_guardrail
+label: 'Rule name'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

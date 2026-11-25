@@ -1,0 +1,26 @@
+uuid: 3146013a-7287-4a02-a332-2d9cd0bc4ca2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_claim_statement
+    - node.type.f_claim
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 280
+_core:
+  default_config_hash: _osnBP7LRo1T-qCMeAWD2DHV7VaqUDk86tT8ek_8jRc
+id: node.f_claim.field_claim_statement
+field_name: field_claim_statement
+entity_type: node
+bundle: f_claim
+label: Statement
+description: 'Exact approved wording, for example "40% faster time to value".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

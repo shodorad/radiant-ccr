@@ -1,0 +1,13 @@
+uuid: c8144b9e-03ad-4def-a2b9-6628cfdd6fee
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.image
+_core:
+  default_config_hash: urVk4R9vktNSqzSFXKZ6aTfRtID157eB5lodyjHIIHY
+id: media--image
+disabled: false
+path: ccr/media/image
+resourceType: ccr/media/image
+resourceFields: {  }

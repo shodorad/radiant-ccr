@@ -1,0 +1,14 @@
+uuid: 4b84bad4-f2fe-4826-a802-556beee8543e
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.content_architect
+  module:
+    - user
+id: user_add_role_action.content_architect
+label: 'Add the Content architect role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: content_architect

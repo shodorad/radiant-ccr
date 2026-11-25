@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies: {  }
+id: ccr_rendition_write
+name: 'ccr:rendition:write'
+description: 'Write rendition records.'
+grant_types:
+  authorization_code:
+    status: true
+    description: ''
+  client_credentials:
+    status: true
+    description: ''
+  refresh_token:
+    status: true
+    description: ''
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration:
+  permission: 'create ccr_rendition'

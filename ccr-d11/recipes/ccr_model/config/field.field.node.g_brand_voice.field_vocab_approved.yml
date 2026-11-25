@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_vocab_approved
+    - node.type.g_brand_voice
+id: node.g_brand_voice.field_vocab_approved
+field_name: field_vocab_approved
+entity_type: node
+bundle: g_brand_voice
+label: 'Approved vocabulary'
+description: 'Approved vocabulary.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

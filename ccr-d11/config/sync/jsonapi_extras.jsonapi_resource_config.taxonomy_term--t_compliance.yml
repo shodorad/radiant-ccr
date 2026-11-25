@@ -1,0 +1,49 @@
+uuid: 0665924c-dc8b-46fb-a9dc-f93471d058a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.t_compliance
+_core:
+  default_config_hash: OSY7VF_LoVmRpIQSwYPYAn-KK4-NQYjKGZzTykhwmzM
+id: taxonomy_term--t_compliance
+disabled: false
+path: ccr/taxonomy/compliance
+resourceType: ccr/taxonomy/compliance
+resourceFields:
+  field_alt_labels:
+    disabled: false
+    fieldName: field_alt_labels
+    publicName: alt_labels
+    enhancer:
+      id: ''
+  field_definition:
+    disabled: false
+    fieldName: field_definition
+    publicName: definition
+    enhancer:
+      id: ''
+  field_exact_match:
+    disabled: false
+    fieldName: field_exact_match
+    publicName: exact_match
+    enhancer:
+      id: ''
+  field_ref_linked_entity:
+    disabled: false
+    fieldName: field_ref_linked_entity
+    publicName: ref_linked_entity
+    enhancer:
+      id: ''
+  field_deprecated:
+    disabled: false
+    fieldName: field_deprecated
+    publicName: deprecated
+    enhancer:
+      id: ''
+  field_ccr_key:
+    disabled: false
+    fieldName: field_ccr_key
+    publicName: ccr_key
+    enhancer:
+      id: ''

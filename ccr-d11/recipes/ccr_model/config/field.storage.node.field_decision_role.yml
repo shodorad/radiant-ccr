@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_decision_role
+field_name: field_decision_role
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: economic_buyer
+      label: 'economic buyer'
+    -
+      value: technical_evaluator
+      label: 'technical evaluator'
+    -
+      value: end_user
+      label: 'end user'
+    -
+      value: influencer
+      label: influencer
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

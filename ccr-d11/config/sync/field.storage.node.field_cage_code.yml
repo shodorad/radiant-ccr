@@ -1,0 +1,23 @@
+uuid: 2681d0fa-08b0-4a38-9e91-9f35b1580d84
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 3_0S96ri-KxX_SaHlNqdpUyVMP0YKACZf4zX4kubEbk
+id: node.field_cage_code
+field_name: field_cage_code
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

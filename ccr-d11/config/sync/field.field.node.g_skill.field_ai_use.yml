@@ -1,0 +1,28 @@
+uuid: 263dec5b-163d-40b9-8422-26c23bc29fbb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ai_use
+    - node.type.g_skill
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: BQapG0vnC5A5uY7v-Uz1f4CwdxLqozdc3GIligABS_4
+id: node.g_skill.field_ai_use
+field_name: field_ai_use
+entity_type: node
+bundle: g_skill
+label: 'AI use'
+description: 'Whether the rendering service may use this record at all.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

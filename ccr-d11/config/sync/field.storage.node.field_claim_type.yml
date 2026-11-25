@@ -1,0 +1,41 @@
+uuid: 558da561-240a-4626-8e0d-d1b3b9175737
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: WJxR2mU17pyf7HyJWptDDxoal-ZO4OcFsLJPXkwW17U
+id: node.field_claim_type
+field_name: field_claim_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: performance
+      label: performance
+    -
+      value: scale
+      label: scale
+    -
+      value: capability
+      label: capability
+    -
+      value: recognition
+      label: recognition
+    -
+      value: positioning
+      label: positioning
+    -
+      value: comparative
+      label: comparative
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

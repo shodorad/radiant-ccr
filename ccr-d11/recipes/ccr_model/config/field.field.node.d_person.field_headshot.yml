@@ -1,0 +1,30 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_headshot
+    - media.type.image
+    - node.type.d_person
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: image
+    predicate: 'schema:image'
+id: node.d_person.field_headshot
+field_name: field_headshot
+entity_type: node
+bundle: d_person
+label: Headshot
+description: 'Only with public profile allowed. schema.org image.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    auto_create: false
+field_type: entity_reference

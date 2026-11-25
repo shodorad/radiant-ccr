@@ -1,0 +1,37 @@
+<?php
+
+/**
+ * @file
+ * Schema for the governance refusal log.
+ */
+
+declare(strict_types=1);
+
+/**
+ * Implements hook_schema().
+ */
+function ccr_governance_schema(): array {
+  return [
+    'ccr_governance_refusal' => [
+      'description' => 'Governance refusals and restricted-record reads (spec 14 step 6, spec 18 audit).',
+      'fields' => [
+        'id' => ['type' => 'serial', 'unsigned' => TRUE, 'not null' => TRUE],
+        'created' => ['type' => 'int', 'not null' => TRUE, 'default' => 0],
+        'uid' => ['type' => 'int', 'unsigned' => TRUE, 'not null' => TRUE, 'default' => 0],
+        'interface' => ['type' => 'varchar_ascii', 'length' => 32, 'not null' => TRUE, 'default' => ''],
+        'channel' => ['type' => 'varchar', 'length' => 128, 'not null' => TRUE, 'default' => ''],
+        'usage' => ['type' => 'varchar_ascii', 'length' => 32, 'not null' => TRUE, 'default' => ''],
+        'bundle' => ['type' => 'varchar_ascii', 'length' => 64, 'not null' => TRUE, 'default' => ''],
+        'record_key' => ['type' => 'varchar', 'length' => 128, 'not null' => TRUE, 'default' => ''],
+        'nid' => ['type' => 'int', 'unsigned' => TRUE, 'not null' => TRUE, 'default' => 0],
+        'vid' => ['type' => 'int', 'unsigned' => TRUE, 'not null' => TRUE, 'default' => 0],
+        'test' => ['type' => 'varchar_ascii', 'length' => 64, 'not null' => TRUE, 'default' => ''],
+      ],
+      'primary key' => ['id'],
+      'indexes' => [
+        'record_key' => ['record_key'],
+        'created' => ['created'],
+      ],
+    ],
+  ];
+}

@@ -1,0 +1,35 @@
+uuid: a1c42bb8-ecce-4ecc-a397-3bdec3438c04
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_parent_client
+    - node.type.d_client
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: parentOrganization
+    predicate: 'schema:parentOrganization'
+_core:
+  default_config_hash: k4lBz2LNuquwGpnZTrDgeAAIkp25K9d9Pfkt_LqXtgk
+id: node.d_client.field_ref_parent_client
+field_name: field_ref_parent_client
+entity_type: node
+bundle: d_client
+label: 'Parent client'
+description: 'Sub-agency to department. schema.org parentOrganization.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_client: d_client
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,33 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_industry
+    - node.type.d_client
+    - taxonomy.vocabulary.t_industry
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_values: 1
+    predicate: 'ccr:industry'
+id: node.d_client.field_ref_industry
+field_name: field_ref_industry
+entity_type: node
+bundle: d_client
+label: Industry
+description: Industry.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_industry: t_industry
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

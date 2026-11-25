@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_issuing_agency
+    - node.type.d_contract_vehicle
+id: node.d_contract_vehicle.field_issuing_agency
+field_name: field_issuing_agency
+entity_type: node
+bundle: d_contract_vehicle
+label: 'Issuing agency'
+description: 'Issuing agency.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

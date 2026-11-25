@@ -1,0 +1,28 @@
+uuid: 0c430eae-2593-4cf4-a88e-590d60149ece
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verified_on
+    - node.type.g_channel_spec
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:generatedAtTime'
+_core:
+  default_config_hash: XrADHM9Pbgqg2pmtB_U9ubiXcnvlR8XUCB-RP_5zkmI
+id: node.g_channel_spec.field_verified_on
+field_name: field_verified_on
+entity_type: node
+bundle: g_channel_spec
+label: 'Verified on'
+description: 'Date of verification. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

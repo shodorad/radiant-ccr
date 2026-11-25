@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_claim_statement
+    - node.type.f_claim
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 280
+id: node.f_claim.field_claim_statement
+field_name: field_claim_statement
+entity_type: node
+bundle: f_claim
+label: Statement
+description: 'Exact approved wording, for example "40% faster time to value".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,23 @@
+uuid: e077d6f1-2ac4-4ada-b6a8-951430848e58
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: UylN0Dk_beDVrn5QM9h_5Eld5TgifjN7G5xM2Fyr44M
+id: node.field_country
+field_name: field_country
+entity_type: node
+type: list_string
+settings:
+  allowed_values: {  }
+  allowed_values_function: ccr_governance_allowed_countries
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,27 @@
+uuid: fd7673b4-b578-4c2e-bf27-8981204b041a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.d_persona
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: gmi8Bd01AjtpOK1YxGmtuodwyfRBq_BfmwDjFmFhTy8
+id: node.d_persona.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: d_persona
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

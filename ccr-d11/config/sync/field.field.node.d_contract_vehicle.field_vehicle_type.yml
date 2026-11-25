@@ -1,0 +1,23 @@
+uuid: d6ac8280-bb76-4480-b9a5-8c24f10af54c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_vehicle_type
+    - node.type.d_contract_vehicle
+  module:
+    - options
+_core:
+  default_config_hash: 7xmENXnTX8pNMtZ2JtEIrHKERQ68I5PrtQm1WRJ1vRk
+id: node.d_contract_vehicle.field_vehicle_type
+field_name: field_vehicle_type
+entity_type: node
+bundle: d_contract_vehicle
+label: 'Vehicle type'
+description: 'Vehicle type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

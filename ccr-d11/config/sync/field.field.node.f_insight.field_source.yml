@@ -1,0 +1,30 @@
+uuid: 86e902b6-0b88-4727-93a9-0433e39aa0f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source
+    - node.type.f_insight
+  module:
+    - ccr_governance
+    - link
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:wasDerivedFrom'
+_core:
+  default_config_hash: XJTH6fECV97JipdHAJ5f1AtqZShT-lNxgvbUykr5keg
+id: node.f_insight.field_source
+field_name: field_source
+entity_type: node
+bundle: f_insight
+label: Source
+description: 'URL to the source document or record.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

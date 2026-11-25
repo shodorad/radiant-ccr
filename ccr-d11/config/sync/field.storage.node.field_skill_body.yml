@@ -1,0 +1,21 @@
+uuid: 8639205a-497e-4546-bdc8-c0a5f047cb46
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 4IOqz6G_PoE9_Foq-McvCDxB1I758GiFiAc_q9pANUc
+id: node.field_skill_body
+field_name: field_skill_body
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

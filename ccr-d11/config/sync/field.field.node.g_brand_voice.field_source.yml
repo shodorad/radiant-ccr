@@ -1,0 +1,30 @@
+uuid: 4af9ba2e-ddf6-4f32-ae24-8a811bc0264b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source
+    - node.type.g_brand_voice
+  module:
+    - ccr_governance
+    - link
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:wasDerivedFrom'
+_core:
+  default_config_hash: 0WQE1OPo2AMif3XWOH3L5FcHOrkXqQmh0W6jw_JagHk
+id: node.g_brand_voice.field_source
+field_name: field_source
+entity_type: node
+bundle: g_brand_voice
+label: Source
+description: 'URL to the source document or record.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

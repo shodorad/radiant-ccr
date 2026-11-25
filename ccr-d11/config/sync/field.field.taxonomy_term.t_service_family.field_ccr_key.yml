@@ -1,0 +1,21 @@
+uuid: 6cde84dd-b634-4127-92d3-236d7ba15bf3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_ccr_key
+    - taxonomy.vocabulary.t_service_family
+_core:
+  default_config_hash: Af3kCEcOADs8BUToWujPY1ELghtWgRrzpBwMrHbu-8o
+id: taxonomy_term.t_service_family.field_ccr_key
+field_name: field_ccr_key
+entity_type: taxonomy_term
+bundle: t_service_family
+label: 'Stable key'
+description: 'Same rule as nodes: <vocabulary without prefix>.<slug>, locked once set.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

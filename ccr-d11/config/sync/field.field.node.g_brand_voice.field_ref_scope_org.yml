@@ -1,0 +1,36 @@
+uuid: 3d54c110-6229-4e48-9a2a-88599a40dac4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_scope_org
+    - node.type.d_organization
+    - node.type.g_brand_voice
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_values: 1
+    predicate: 'ccr:scopeOrg'
+_core:
+  default_config_hash: gCXJuEtEpWlSge_Tw8HvdI-GztR9MIf-rOzdIV2ch6s
+id: node.g_brand_voice.field_ref_scope_org
+field_name: field_ref_scope_org
+entity_type: node
+bundle: g_brand_voice
+label: 'Applies to organization'
+description: 'Applies to organization.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_organization: d_organization
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

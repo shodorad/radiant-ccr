@@ -1,0 +1,21 @@
+uuid: b501ba44-3935-49aa-b72f-66c660d758be
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_skill_body
+    - node.type.g_skill
+_core:
+  default_config_hash: CCuoa1NGCJaObT15DqX8H-k9Dt2FHf1oagdjZUbv9GI
+id: node.g_skill.field_skill_body
+field_name: field_skill_body
+entity_type: node
+bundle: g_skill
+label: Instructions
+description: 'The skill body, in Markdown: ordered steps, including which ccr_ MCP tools to call and in what order.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

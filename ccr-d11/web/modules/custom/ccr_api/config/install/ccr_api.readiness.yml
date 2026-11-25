@@ -1,0 +1,89 @@
+# Spec section 17: generation target coverage. A target is ready when every
+# requirement counts at least `min` approved records. Conditions:
+#   value:   list field contains this value
+#   filled:  these fields are not empty
+#   ref_key: reference field points at the record with this key
+#   term_key: term reference field points at the term with this key
+targets:
+  - id: company_overview_deck
+    label: 'Company overview deck'
+    recipe: 'Company overview deck'
+    assembly: a_company_overview
+    requirements:
+      - { label: 'Organization with logos and HQ', bundle: d_organization, min: 1, filled: [field_logo, field_ref_hq], value: { field: field_org_type, value: parent } }
+      - { label: 'Positioning theme', bundle: f_message, min: 1, value: { field: field_message_type, value: positioning_theme } }
+      - { label: 'Headline', bundle: f_message, min: 1, value: { field: field_message_type, value: headline } }
+      - { label: 'Supporting statement', bundle: f_message, min: 1, value: { field: field_message_type, value: supporting_statement } }
+      - { label: 'Pillars (3 to 5)', bundle: f_message, min: 3, value: { field: field_message_type, value: pillar } }
+      - { label: 'Call to action', bundle: f_message, min: 1, value: { field: field_message_type, value: call_to_action } }
+      - { label: 'Product lines', bundle: d_product_line, min: 2 }
+      - { label: 'Services', bundle: d_service, min: 6 }
+      - { label: 'Markets', bundle: d_market, min: 4 }
+      - { label: 'Claims with metrics', bundle: f_claim, min: 3, filled: [field_ref_metrics] }
+      - { label: 'Case studies', bundle: a_case_study, min: 3 }
+      - { label: 'Client references with logo permission', bundle: f_client_reference, min: 8, value: { field: field_reference_permission, value: logo_display } }
+      - { label: 'Brand family (BeaconGov, Tracklynk, Radiant Digital Ventures)', bundle: d_organization, min: 3, value: { field: field_org_type, value: subsidiary } }
+      - { label: 'Contract vehicles', bundle: d_contract_vehicle, min: 1 }
+      - { label: 'Credentials', bundle: d_credential, min: 1 }
+      - { label: 'Radiant brand voice', bundle: g_brand_voice, min: 1, ref_key: { field: field_ref_scope_org, key: organization.radiant-digital } }
+      - { label: 'Deck channel spec with template', bundle: g_channel_spec, min: 1, filled: [field_template_file], value: { field: field_output_format, value: pptx } }
+      - { label: 'Company overview assembly', bundle: a_company_overview, min: 1 }
+      - { label: 'Render recipe', bundle: g_render_recipe, min: 1, value: { field: field_assembly_bundle, value: a_company_overview } }
+
+  - id: radiantdigital_ai_home
+    label: 'radiantdigital.ai home'
+    assembly: a_company_overview
+    requirements:
+      - { label: 'Positioning theme', bundle: f_message, min: 1, value: { field: field_message_type, value: positioning_theme } }
+      - { label: 'Messages scoped to Radiant AI', bundle: f_message, min: 2, value: { field: field_message_type, value: headline } }
+      - { label: 'AI service lines', bundle: d_service, min: 1, term_key: { field: field_ref_service_family, key: service_family.ai-service-line } }
+      - { label: 'Platform', bundle: d_platform, min: 1 }
+      - { label: 'Components flagged for marketing copy', bundle: d_platform_component, min: 1, value: { field: field_external_reference, value: marketing_copy } }
+      - { label: 'Claims', bundle: f_claim, min: 3 }
+      - { label: 'Case studies', bundle: a_case_study, min: 3 }
+      - { label: 'FAQs', bundle: f_faq, min: 6 }
+      - { label: 'Web channel spec', bundle: g_channel_spec, min: 1, value: { field: field_output_format, value: html } }
+
+  - id: service_line_pages
+    label: 'radiantdigital.ai service line pages (per service line)'
+    assembly: a_service_overview
+    requirements:
+      - { label: 'Service overview assembly', bundle: a_service_overview, min: 1 }
+      - { label: 'Messages', bundle: f_message, min: 2 }
+      - { label: 'Value propositions', bundle: f_value_prop, min: 3 }
+      - { label: 'Use cases', bundle: d_use_case, min: 2 }
+      - { label: 'Claim', bundle: f_claim, min: 1 }
+      - { label: 'Case study', bundle: a_case_study, min: 1 }
+
+  - id: tracklynk_product_line_page
+    label: 'Tracklynk.ai product line page'
+    assembly: a_product_line_overview
+    requirements:
+      - { label: 'Product line with logo', bundle: d_product_line, min: 1, filled: [field_logo], ref_key: { field: field_ccr_key, key: product_line.tracklynk-ai } }
+      - { label: 'Products', bundle: d_product, min: 1, ref_key: { field: field_ref_product_line, key: product_line.tracklynk-ai } }
+      - { label: 'Features', bundle: d_feature, min: 1 }
+      - { label: 'Tracklynk brand voice', bundle: g_brand_voice, min: 1, ref_key: { field: field_ref_scope_product_line, key: product_line.tracklynk-ai } }
+      - { label: 'Value propositions', bundle: f_value_prop, min: 3 }
+      - { label: 'Claims or testimonials', bundle: f_claim, min: 2 }
+      - { label: 'FAQs', bundle: f_faq, min: 5 }
+
+  - id: cockpit_product_line_page
+    label: 'Cockpit.ai product line page'
+    assembly: a_product_line_overview
+    requirements:
+      - { label: 'Product line linked to Radiant Ultra', bundle: d_product_line, min: 1, filled: [field_ref_platform], ref_key: { field: field_ccr_key, key: product_line.cockpit-ai } }
+      - { label: 'Features', bundle: d_feature, min: 1 }
+      - { label: 'Value propositions', bundle: f_value_prop, min: 3 }
+      - { label: 'Use cases', bundle: d_use_case, min: 2 }
+      - { label: 'Claims', bundle: f_claim, min: 2 }
+      - { label: 'FAQs', bundle: f_faq, min: 5 }
+
+  - id: product_pages
+    label: 'Product pages (per product)'
+    assembly: a_product_overview
+    requirements:
+      - { label: 'Features', bundle: d_feature, min: 4 }
+      - { label: 'Value propositions', bundle: f_value_prop, min: 3 }
+      - { label: 'Integrations', bundle: d_integration, min: 1 }
+      - { label: 'Claim', bundle: f_claim, min: 1 }
+      - { label: 'FAQs', bundle: f_faq, min: 3 }

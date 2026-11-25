@@ -1,0 +1,35 @@
+uuid: 9d821e64-61a8-4c93-a9b3-858e592949f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_product_line
+    - node.type.d_product_line
+    - node.type.d_solution
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:productLine'
+_core:
+  default_config_hash: 2_2oOJ55HLBaXEAvR8N2jJig_FGXkeuCdKPh0g2aKUE
+id: node.d_solution.field_ref_product_line
+field_name: field_ref_product_line
+entity_type: node
+bundle: d_solution
+label: 'Product line'
+description: 'Solutions described as Radiant.ai solutions attach to the Cockpit.ai product line.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_product_line: d_product_line
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

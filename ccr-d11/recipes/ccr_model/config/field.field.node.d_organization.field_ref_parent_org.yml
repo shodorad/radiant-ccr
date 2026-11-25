@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_parent_org
+    - node.type.d_organization
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: parentOrganization
+    predicate: 'schema:parentOrganization'
+id: node.d_organization.field_ref_parent_org
+field_name: field_ref_parent_org
+entity_type: node
+bundle: d_organization
+label: 'Parent organization'
+description: 'schema.org parentOrganization.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_organization: d_organization
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

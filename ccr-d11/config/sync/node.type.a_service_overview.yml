@@ -1,0 +1,21 @@
+uuid: 4687a6c1-c506-432e-9ec6-38326fbd8f00
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: assembly
+    group: ''
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: KVgiKQI6-poq2cQUCGuWcJXJjAnDdhSCV3UCxrDyikg
+name: 'Service overview'
+type: a_service_overview
+description: 'One service or AI service line. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

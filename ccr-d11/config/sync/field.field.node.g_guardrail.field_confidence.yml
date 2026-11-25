@@ -1,0 +1,27 @@
+uuid: 4011102a-1a9d-4016-b762-1a41929511bc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_confidence
+    - node.type.g_guardrail
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: hbYqZabl07TnoCCwmZT1pUSlxxyC4CocCoRpxUg6au8
+id: node.g_guardrail.field_confidence
+field_name: field_confidence
+entity_type: node
+bundle: g_guardrail
+label: Confidence
+description: 'How certain the content is. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

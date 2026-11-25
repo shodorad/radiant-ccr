@@ -1,0 +1,32 @@
+uuid: cf6ae3ed-b694-402a-b707-c595a714147e
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: q1Ut4p93fdYxT0lACDLTTK3UvLqlbNHGfMFu3bQIeG4
+id: node.field_logo_rights
+field_name: field_logo_rights
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: approved
+      label: approved
+    -
+      value: not_approved
+      label: 'not approved'
+    -
+      value: unknown
+      label: unknown
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

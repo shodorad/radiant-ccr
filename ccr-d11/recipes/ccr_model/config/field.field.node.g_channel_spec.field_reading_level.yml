@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_reading_level
+    - node.type.g_channel_spec
+  module:
+    - options
+id: node.g_channel_spec.field_reading_level
+field_name: field_reading_level
+entity_type: node
+bundle: g_channel_spec
+label: 'Reading level'
+description: 'Reading level.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,26 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: generation
+    group: ''
+    schema_org: ''
+    rules:
+      -
+        type: kebab_title
+        fields:
+          - title
+      -
+        type: skill_body_rules
+        fields:
+          - field_skill_body
+name: Skill
+type: g_skill
+description: 'A Claude-style skill stored in Drupal and served to Claude Desktop through the MCP server. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

@@ -1,0 +1,23 @@
+uuid: 614a9116-fd80-4ed8-8ffb-6bccd8cfc440
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_reference_permission
+    - node.type.f_client_reference
+  module:
+    - options
+_core:
+  default_config_hash: M2FQZhj_BF32CUog5CWXgr5CEySiXhgWiBRdA5LepyA
+id: node.f_client_reference.field_reference_permission
+field_name: field_reference_permission
+entity_type: node
+bundle: f_client_reference
+label: Permission
+description: Permission.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string
