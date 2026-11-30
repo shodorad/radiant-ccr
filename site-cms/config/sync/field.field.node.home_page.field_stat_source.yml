@@ -1,0 +1,19 @@
+uuid: a554a909-9214-4f86-813b-d2ac9f1de5a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_stat_source
+    - node.type.home_page
+id: node.home_page.field_stat_source
+field_name: field_stat_source
+entity_type: node
+bundle: home_page
+label: 'Statistic source link'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

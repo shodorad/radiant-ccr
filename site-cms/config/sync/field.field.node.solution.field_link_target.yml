@@ -1,0 +1,19 @@
+uuid: 16649b6a-7375-443d-9730-c9cb4474ab82
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_link_target
+    - node.type.solution
+id: node.solution.field_link_target
+field_name: field_link_target
+entity_type: node
+bundle: solution
+label: 'Link target'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

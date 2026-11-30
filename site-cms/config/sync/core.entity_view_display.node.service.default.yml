@@ -1,0 +1,40 @@
+uuid: 4a0ef433-d010-4fb4-99c3-85526862e11f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.service.field_ccr_key
+    - field.field.node.service.field_ccr_revision
+    - field.field.node.service.field_summary
+    - node.type.service
+  module:
+    - user
+id: node.service.default
+targetEntityType: node
+bundle: service
+mode: default
+content:
+  field_ccr_key:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_ccr_revision:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_summary:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

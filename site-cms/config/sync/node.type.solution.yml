@@ -1,0 +1,11 @@
+uuid: bbcc5750-0487-49e4-a0dd-c2cb361f3bc6
+langcode: en
+status: true
+dependencies: {  }
+name: Solution
+type: solution
+description: null
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

@@ -1,0 +1,19 @@
+uuid: 5d123d60-e3e4-4aa7-807e-3fe487a49c13
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_solutions_heading
+    - node.type.home_page
+id: node.home_page.field_solutions_heading
+field_name: field_solutions_heading
+entity_type: node
+bundle: home_page
+label: 'Solutions heading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

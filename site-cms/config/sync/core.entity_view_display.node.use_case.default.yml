@@ -1,0 +1,47 @@
+uuid: c24bf566-8207-42f9-bb01-843d69244c02
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.use_case.field_ccr_key
+    - field.field.node.use_case.field_ccr_revision
+    - field.field.node.use_case.field_market_name
+    - field.field.node.use_case.field_summary
+    - node.type.use_case
+  module:
+    - user
+id: node.use_case.default
+targetEntityType: node
+bundle: use_case
+mode: default
+content:
+  field_ccr_key:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_ccr_revision:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_market_name:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_summary:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

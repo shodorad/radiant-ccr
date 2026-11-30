@@ -1,0 +1,19 @@
+uuid: 2b6698a8-a74e-430a-94ec-4c8270b5ef8b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_omitted
+    - node.type.home_page
+id: node.home_page.field_omitted
+field_name: field_omitted
+entity_type: node
+bundle: home_page
+label: 'Sections left out'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

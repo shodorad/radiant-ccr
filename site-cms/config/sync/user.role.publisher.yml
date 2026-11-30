@@ -1,0 +1,37 @@
+uuid: 22b55f33-75b2-4778-8cb7-ec01ce8f1832
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.home_page
+    - node.type.leader
+    - node.type.market
+    - node.type.service
+    - node.type.solution
+    - node.type.use_case
+  module:
+    - node
+id: publisher
+label: Publisher
+weight: 2
+is_admin: false
+permissions:
+  - 'create home_page content'
+  - 'create leader content'
+  - 'create market content'
+  - 'create service content'
+  - 'create solution content'
+  - 'create use_case content'
+  - 'delete any home_page content'
+  - 'delete any leader content'
+  - 'delete any market content'
+  - 'delete any service content'
+  - 'delete any solution content'
+  - 'delete any use_case content'
+  - 'edit any home_page content'
+  - 'edit any leader content'
+  - 'edit any market content'
+  - 'edit any service content'
+  - 'edit any solution content'
+  - 'edit any use_case content'
+  - 'view own unpublished content'

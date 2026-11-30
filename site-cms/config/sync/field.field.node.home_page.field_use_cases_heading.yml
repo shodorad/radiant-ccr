@@ -1,0 +1,19 @@
+uuid: 652a6a8e-97f6-43ac-8563-7f18edee96fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_use_cases_heading
+    - node.type.home_page
+id: node.home_page.field_use_cases_heading
+field_name: field_use_cases_heading
+entity_type: node
+bundle: home_page
+label: 'Use cases heading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

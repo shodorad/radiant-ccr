@@ -1,0 +1,21 @@
+uuid: 073fc975-488e-45d6-9e63-0c4b4d228f78
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_markets_heading
+field_name: field_markets_heading
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

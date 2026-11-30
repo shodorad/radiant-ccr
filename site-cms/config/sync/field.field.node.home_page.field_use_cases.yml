@@ -1,0 +1,24 @@
+uuid: af890ce9-7f65-4095-a19a-ed5e909495e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_use_cases
+    - node.type.home_page
+    - node.type.use_case
+id: node.home_page.field_use_cases
+field_name: field_use_cases
+entity_type: node
+bundle: home_page
+label: 'Use cases'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      use_case: use_case
+field_type: entity_reference

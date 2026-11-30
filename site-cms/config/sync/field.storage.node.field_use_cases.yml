@@ -1,0 +1,19 @@
+uuid: c2af3747-8f73-4902-b956-9768825066a6
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_use_cases
+field_name: field_use_cases
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

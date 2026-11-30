@@ -1,0 +1,23 @@
+uuid: fc4629af-74f8-4384-9268-97ab8419ee20
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ccr_revision
+    - node.type.solution
+id: node.solution.field_ccr_revision
+field_name: field_ccr_revision
+entity_type: node
+bundle: solution
+label: 'CCR revision'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

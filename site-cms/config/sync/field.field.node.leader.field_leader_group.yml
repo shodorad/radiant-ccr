@@ -1,0 +1,21 @@
+uuid: 131461a9-46db-497b-b995-3c583fe6ca79
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_leader_group
+    - node.type.leader
+  module:
+    - options
+id: node.leader.field_leader_group
+field_name: field_leader_group
+entity_type: node
+bundle: leader
+label: Group
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

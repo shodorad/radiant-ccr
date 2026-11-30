@@ -1,0 +1,19 @@
+uuid: b64d672c-5a14-4e62-95fa-9778dc99356c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_closing
+    - node.type.home_page
+id: node.home_page.field_closing
+field_name: field_closing
+entity_type: node
+bundle: home_page
+label: 'Closing call to action'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

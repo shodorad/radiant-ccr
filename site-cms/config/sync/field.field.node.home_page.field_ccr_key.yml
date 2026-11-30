@@ -1,0 +1,19 @@
+uuid: 8dd65170-5128-4cbc-8216-d87582384c07
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ccr_key
+    - node.type.home_page
+id: node.home_page.field_ccr_key
+field_name: field_ccr_key
+entity_type: node
+bundle: home_page
+label: 'CCR key'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

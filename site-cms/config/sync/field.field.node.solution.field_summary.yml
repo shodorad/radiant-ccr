@@ -1,0 +1,19 @@
+uuid: 915c76a8-1381-4fac-a97c-bc3f89310039
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.solution
+id: node.solution.field_summary
+field_name: field_summary
+entity_type: node
+bundle: solution
+label: Summary
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,19 @@
+uuid: af7be5aa-2673-47bb-8315-4def4dcf48c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_description
+    - node.type.home_page
+id: node.home_page.field_meta_description
+field_name: field_meta_description
+entity_type: node
+bundle: home_page
+label: 'Meta description'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
