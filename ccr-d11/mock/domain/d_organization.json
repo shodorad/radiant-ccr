@@ -1,0 +1,55 @@
+[
+  {
+    "field_ccr_key": "organization.radiant-digital",
+    "title": "Radiant Digital",
+    "field_org_type": "parent",
+    "field_ref_hq": "location.vienna-va-headquarters",
+    "field_ref_locations": [
+      "location.vienna-va-headquarters"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_legal_name": "[MOCK] Radiant Digital, LLC",
+    "field_definition": "[MOCK] Technology services and product company that builds AI-enabled digital, data and cloud solutions for government and commercial clients.",
+    "field_mission": "[MOCK] Help public and private organizations turn AI ambition into measurable outcomes.",
+    "field_website": [
+      "https://radiant.digital",
+      "https://radiantdigital.ai"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "organization.tracklynk",
+    "title": "Tracklynk",
+    "field_org_type": "subsidiary",
+    "field_ref_parent_org": "organization.radiant-digital",
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_legal_name": "[MOCK] Tracklynk, Inc.",
+    "field_definition": "[MOCK] Radiant subsidiary that builds AI vehicle tracking and telematics products for consumers and small fleets.",
+    "field_mission": "[MOCK] Make every vehicle connected, safe and easy to manage.",
+    "field_ref_hq": "location.vienna-va-headquarters",
+    "field_website": [
+      "https://tracklynk.ai"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use. HQ assumed to be the parent's Vienna, VA headquarters."
+  }
+]

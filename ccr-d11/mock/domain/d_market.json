@@ -1,0 +1,70 @@
+[
+  {
+    "field_ccr_key": "market.federal",
+    "title": "Federal",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_definition": "[MOCK] US federal civilian and defense agencies.",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "market.state-and-local",
+    "title": "State and Local",
+    "field_ref_segment_term": "market_segment.state-and-local",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_definition": "[MOCK] State, county and city governments, including transportation and health agencies.",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "market.commercial",
+    "title": "Commercial",
+    "field_ref_segment_term": "market_segment.commercial",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_definition": "[MOCK] Private-sector enterprises and mid-size businesses, including small fleet operators.",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "market.consumer",
+    "title": "Consumer",
+    "field_ref_segment_term": "market_segment.consumer",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_definition": "[MOCK] Individual vehicle owners and families.",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  }
+]

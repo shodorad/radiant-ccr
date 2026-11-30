@@ -24,6 +24,7 @@ install:
   - workflows
   - content_moderation
   - serialization
+  - views
   - jsonapi
   - language
   - content_translation
@@ -58,6 +59,14 @@ install:
   - gin
 
 config:
+  # Editor lists: Content (filter by type, status, title) and Moderated
+  # content (filter by workflow state). Both are optional config in core, so
+  # a recipe does not install them unless asked.
+  import:
+    node:
+      - views.view.content
+    content_moderation:
+      - views.view.moderated_content
   actions:
     system.theme:
       simpleConfigUpdate:

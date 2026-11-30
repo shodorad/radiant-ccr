@@ -1,0 +1,101 @@
+[
+  {
+    "field_ccr_key": "company_overview.mock-radiant-digital",
+    "title": "Radiant Digital company overview (mock)",
+    "field_intent": "[MOCK] The reader understands what Radiant Digital does, its product lines, services and markets, and the proof behind it.",
+    "field_ref_org": "organization.radiant-digital",
+    "field_ref_theme": "message.mock-radiant-theme",
+    "field_ref_personas": [
+      "persona.mock-agency-cio"
+    ],
+    "field_ref_orgs_featured": [
+      "organization.tracklynk"
+    ],
+    "field_ref_messages": [
+      "message.mock-radiant-headline",
+      "message.mock-radiant-supporting",
+      "message.mock-radiant-differentiator-products",
+      "message.mock-radiant-differentiator-public-sector",
+      "message.mock-radiant-differentiator-semantic"
+    ],
+    "field_ref_product_lines": [
+      "product_line.cockpit-ai",
+      "product_line.tracklynk-ai"
+    ],
+    "field_ref_services": [
+      "service.digital-strategy-and-experience",
+      "service.cloud-transformation",
+      "service.analytics-data-science"
+    ],
+    "field_ref_markets_featured": [
+      "market.federal",
+      "market.state-and-local",
+      "market.commercial"
+    ],
+    "field_ref_claims": [
+      "claim.mock-radiant-time-to-value",
+      "claim.mock-radiant-markets",
+      "claim.mock-radiant-cockpit"
+    ],
+    "field_ref_locations": [
+      "location.vienna-va-headquarters"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "company_overview.mock-tracklynk",
+    "title": "Tracklynk company overview (mock)",
+    "field_intent": "[MOCK] The reader understands what Tracklynk does, who it is for and why it works.",
+    "field_ref_org": "organization.tracklynk",
+    "field_ref_theme": "message.mock-tracklynk-theme",
+    "field_ref_personas": [
+      "persona.mock-fleet-operations-manager"
+    ],
+    "field_ref_messages": [
+      "message.mock-tracklynk-headline",
+      "message.mock-tracklynk-differentiator-plug-in",
+      "message.mock-tracklynk-differentiator-ai-alerts"
+    ],
+    "field_ref_product_lines": [
+      "product_line.tracklynk-ai"
+    ],
+    "field_ref_services": [
+      "service.mock-tracklynk-fleet-onboarding"
+    ],
+    "field_ref_markets_featured": [
+      "market.consumer",
+      "market.commercial"
+    ],
+    "field_ref_claims": [
+      "claim.mock-tracklynk-fuel-spend",
+      "claim.mock-tracklynk-install",
+      "claim.mock-tracklynk-health"
+    ],
+    "field_ref_locations": [
+      "location.vienna-va-headquarters"
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  }
+]

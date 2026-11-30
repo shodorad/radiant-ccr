@@ -1,0 +1,148 @@
+[
+  {
+    "field_ccr_key": "claim.mock-radiant-time-to-value",
+    "title": "Radiant time to value (mock)",
+    "field_claim_statement": "[MOCK] 40% faster time to value on modernization programs",
+    "field_claim_type": "performance",
+    "field_ref_subject_org": "organization.radiant-digital",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://example.com/mock-source"
+    ],
+    "field_ref_metrics": [
+      "metric.mock-radiant-time-to-value"
+    ],
+    "field_claim_qualifier": "[MOCK] across 5 programs, 2025",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "claim.mock-radiant-markets",
+    "title": "Radiant markets served (mock)",
+    "field_claim_statement": "[MOCK] Radiant delivers AI, data and cloud programs for federal, state and commercial clients.",
+    "field_claim_type": "capability",
+    "field_ref_subject_org": "organization.radiant-digital",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://example.com/mock-source"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "claim.mock-radiant-cockpit",
+    "title": "Cockpit.ai semantic integration (mock)",
+    "field_claim_statement": "[MOCK] Cockpit.ai connects enterprise data sources through semantic integration.",
+    "field_claim_type": "capability",
+    "field_ref_subject_org": "organization.radiant-digital",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://example.com/mock-source"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "claim.mock-tracklynk-fuel-spend",
+    "title": "Tracklynk fuel spend (mock)",
+    "field_claim_statement": "[MOCK] 12% lower fuel spend for small fleets",
+    "field_claim_type": "performance",
+    "field_ref_subject_org": "organization.tracklynk",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://example.com/mock-source"
+    ],
+    "field_ref_metrics": [
+      "metric.mock-tracklynk-fuel-spend"
+    ],
+    "field_claim_qualifier": "[MOCK] small fleets, first 6 months, 2025",
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "claim.mock-tracklynk-install",
+    "title": "Tracklynk install (mock)",
+    "field_claim_statement": "[MOCK] Drivers install Tracklynk Lite themselves, without tools or a technician.",
+    "field_claim_type": "capability",
+    "field_ref_subject_org": "organization.tracklynk",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://example.com/mock-source"
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "claim.mock-tracklynk-health",
+    "title": "Tracklynk vehicle health (mock)",
+    "field_claim_statement": "[MOCK] Tracklynk reports vehicle location and engine health from one plug-in device.",
+    "field_claim_type": "capability",
+    "field_ref_subject_org": "organization.tracklynk",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://example.com/mock-source"
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "field_ccr_key": "persona.mock-agency-cio",
+    "title": "Agency CIO (mock)",
+    "field_ref_audience_term": "audience.technology-leadership",
+    "field_ref_markets": [
+      "market.federal",
+      "market.state-and-local"
+    ],
+    "field_decision_role": "economic_buyer",
+    "field_goals": [
+      "[MOCK] Modernize legacy systems without disrupting the mission",
+      "[MOCK] Show measurable value from AI investments"
+    ],
+    "field_pains": [
+      "[MOCK] Fragmented data across programs",
+      "[MOCK] Long procurement and approval cycles"
+    ],
+    "field_research_basis": "assumption",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "persona.mock-fleet-operations-manager",
+    "title": "Fleet operations manager (mock)",
+    "field_ref_audience_term": "audience.operations",
+    "field_ref_markets": [
+      "market.commercial",
+      "market.consumer"
+    ],
+    "field_decision_role": "economic_buyer",
+    "field_goals": [
+      "[MOCK] Know where every vehicle is",
+      "[MOCK] Cut fuel and maintenance costs"
+    ],
+    "field_pains": [
+      "[MOCK] Manual trip logs",
+      "[MOCK] Surprise breakdowns"
+    ],
+    "field_research_basis": "assumption",
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  }
+]
