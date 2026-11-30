@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: assembly
+    group: ''
+    schema_org: ''
+    rules: {  }
+name: 'Home page'
+type: a_home_page
+description: 'Source for a corporate website home page: positioning, offerings, markets, proof and leadership, in page order. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

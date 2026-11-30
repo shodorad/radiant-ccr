@@ -192,14 +192,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_owning_org:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 6
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_ref_integration_category:
     type: options_select

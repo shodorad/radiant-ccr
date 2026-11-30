@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_messages
+    - node.type.a_home_page
+    - node.type.f_message
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:messages'
+id: node.a_home_page.field_ref_messages
+field_name: field_ref_messages
+entity_type: node
+bundle: a_home_page
+label: Messages
+description: 'Headline, supporting statement, section statements, call to action.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_message: f_message
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

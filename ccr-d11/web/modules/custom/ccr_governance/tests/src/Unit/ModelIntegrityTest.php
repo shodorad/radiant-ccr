@@ -40,7 +40,9 @@ final class ModelIntegrityTest extends UnitTestCase {
       $counts[$type['type'][0]]++;
       $this->assertSame(['d' => 'domain', 'f' => 'fragment', 'a' => 'assembly', 'g' => 'generation'][$type['type'][0]], $type['third_party_settings']['ccr_governance']['layer']);
     }
-    $this->assertSame(['d' => 18, 'f' => 11, 'a' => 6, 'g' => 5], $counts, 'Spec 20: 18 domain, 11 fragment, 6 assembly and 5 generation bundles');
+    // Spec 20 lists 6 assembly bundles. a_home_page is the seventh, added
+    // 30 Nov 2026 (docs/build-notes.md, departure 15).
+    $this->assertSame(['d' => 18, 'f' => 11, 'a' => 7, 'g' => 5], $counts, 'Spec 20 (18 domain, 11 fragment, 6 assembly, 5 generation bundles) plus a_home_page');
   }
 
   public function testEveryBundleCarriesTheFullGovernanceFieldSet(): void {
@@ -93,7 +95,7 @@ final class ModelIntegrityTest extends UnitTestCase {
     sort($ids);
     $this->assertSame(['approved', 'draft', 'in_review', 'needs_refresh', 'retired'], $ids);
     $this->assertTrue($states['approved']['published']);
-    $this->assertCount(40, $workflow['type_settings']['entity_types']['node']);
+    $this->assertCount(41, $workflow['type_settings']['entity_types']['node']);
   }
 
   public function testNoPageLayerModulesAreInstalled(): void {

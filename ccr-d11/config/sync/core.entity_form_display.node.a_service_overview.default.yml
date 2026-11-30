@@ -211,14 +211,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_owning_org:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 14
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_ref_case_studies:
     type: entity_reference_autocomplete
@@ -297,14 +293,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_ref_service:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 5
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_ref_solutions:
     type: entity_reference_autocomplete

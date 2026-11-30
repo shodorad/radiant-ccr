@@ -274,14 +274,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_owning_org:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 17
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_ref_credentials:
     type: entity_reference_autocomplete
@@ -294,14 +290,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_ref_hq:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 7
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_ref_locations:
     type: entity_reference_autocomplete
@@ -314,14 +306,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_ref_parent_org:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 3
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_review_by:
     type: datetime_default

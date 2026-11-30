@@ -4,6 +4,7 @@ dependencies:
   config:
     - node.type.a_case_study
     - node.type.a_company_overview
+    - node.type.a_home_page
     - node.type.a_product_line_overview
     - node.type.a_product_overview
     - node.type.a_service_overview
@@ -165,6 +166,7 @@ type_settings:
       - f_client_reference
       - f_faq
       - a_company_overview
+      - a_home_page
       - a_product_line_overview
       - a_product_overview
       - a_service_overview

@@ -93,6 +93,26 @@ Each item needs either Lam's sign-off or a spec update in the same pull request.
     and the recipe and the sync export are rebuilt from it. Config Split
     per environment waits on hosting.
 
+15. **A seventh assembly bundle, `a_home_page`, was added on 30 Nov 2026.**
+    Spec 10.1 lists six. Lam asked on 25 Nov for the new radiant.digital
+    home page to be generated from the CCR, and `a_company_overview` cannot
+    carry that page:
+    - it has no leadership fields, and the page shows 13 leaders in three
+      groups;
+    - it needs three approved claims, and the page has one statistic;
+    - its offerings field takes product lines only, and the page lists
+      product lines, a product and solutions together.
+
+    `a_home_page` references the organization, messages, one featured claim,
+    solutions (product lines, products and solutions in one ordered field),
+    services, markets, three leader groups, client references, use cases and
+    locations. The leader groups are three fields because `d_person` has no
+    group field and the page orders each group separately. The alternative is
+    to extend `a_company_overview` with the same fields and drop its
+    three-claim minimum. **Lam to decide.** *Spec update needed: section 10.1
+    (a seventh bundle), section 17 (a `radiant.digital home` target) and the
+    section 20 count ("6 assembly bundles").*
+
 ## Not done yet (needs a decision or input)
 
 | Item | Blocked on |
@@ -149,6 +169,7 @@ They are in draft for the brand and channel owners to complete and approve.
 | Approval of an f_ record fails without verification fields | Met | `testFragmentApprovalNeedsVerificationFields` |
 | Past review date moves to needs refresh within 24 hours and leaves retrieval | Met (cron) | `testPastReviewDateMovesToNeedsRefresh`; schedule cron at least daily |
 | Role permissions match section 13, including field level | Met | built from `model/workflow.yml` |
+| 18 / 11 / 6 / 5 bundles: now 18 / 11 / 7 / 5 | Departure 15 | `a_home_page` added 30 Nov; `ModelIntegrityTest` asserts 7 |
 | Rendering service authenticates with client credentials and calls every tool | Met locally | HTTP smoke test of all 8 tools on 24 Nov |
 | Context bundle for a_company_overview in under 3 seconds | Met locally (188 ms) | `testContextBundleResolvesGovernedRecordsQuickly` |
 | 10+ automated governance tests | Met (16) | `GovernanceFilterTest` |

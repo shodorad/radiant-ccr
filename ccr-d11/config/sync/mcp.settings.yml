@@ -10,12 +10,22 @@ plugins:
       - ccr_generator
     config: {  }
     tools: {  }
-  general:
+  aif:
     enabled: false
     roles: {  }
     config: {  }
     tools: {  }
   content:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  tools:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  general:
     enabled: false
     roles: {  }
     config: {  }
@@ -26,16 +36,6 @@ plugins:
     config: {  }
     tools: {  }
   drush:
-    enabled: false
-    roles: {  }
-    config: {  }
-    tools: {  }
-  tools:
-    enabled: false
-    roles: {  }
-    config: {  }
-    tools: {  }
-  aif:
     enabled: false
     roles: {  }
     config: {  }

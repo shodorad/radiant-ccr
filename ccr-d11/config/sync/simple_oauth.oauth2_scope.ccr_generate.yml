@@ -1,9 +1,7 @@
-uuid: 4b683da6-631a-43c2-b3c1-e60b97991932
+uuid: 7c569e2a-e4bb-48e4-bbca-45bfea1a56aa
 langcode: en
 status: true
 dependencies: {  }
-_core:
-  default_config_hash: EDuyCUrfiE5aIt3ssxhRubf-IWa_yz-2v0ZqC33U1fw
 id: ccr_generate
 name: 'ccr:generate'
 description: 'Generate deliverables in Claude Desktop: read approved content and skills, write renditions.'

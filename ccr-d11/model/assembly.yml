@@ -33,6 +33,27 @@ bundles:
     rules:
       - { type: min_count, fields: [field_ref_claims], count: 3 }
 
+  # Not in spec 10.1. Added 30 Nov 2026 for the radiant.digital home page
+  # (docs/build-notes.md, departure 15). a_company_overview cannot carry the
+  # page: it has no leadership fields, it needs three claims, and its
+  # offerings field takes product lines only.
+  a_home_page:
+    label: Home page
+    description: 'Source for a corporate website home page: positioning, offerings, markets, proof and leadership, in page order.'
+    fields:
+      field_ref_org: { label: Organization, type: ref, target: [d_organization], req: true }
+      field_ref_messages: { label: Messages, type: ref, target: [f_message], card: unlimited, req: true, help: 'Headline, supporting statement, section statements, call to action.' }
+      field_ref_featured_claim: { label: Featured claim, type: ref, target: [f_claim], help: 'The one proof statistic the page leads with.' }
+      field_ref_solutions: { label: Solutions, type: ref, target: [d_product_line, d_product, d_solution], card: unlimited, req: true, help: 'Product lines, products and solutions, in page order.' }
+      field_ref_services: { label: Services, type: ref, target: [d_service], card: unlimited, req: true, help: 'In page order.' }
+      field_ref_markets_featured: { label: Markets, type: ref, target: [d_market], card: unlimited, req: true, help: 'In page order.' }
+      field_ref_executives: { label: Executive leaders, type: ref, target: [d_person], card: unlimited, help: 'In page order.' }
+      field_ref_senior_leaders: { label: Senior and business leaders, type: ref, target: [d_person], card: unlimited, help: 'In page order.' }
+      field_ref_practice_leaders: { label: Practice leaders, type: ref, target: [d_person], card: unlimited, help: 'In page order.' }
+      field_ref_client_refs: { label: Client references, type: ref, target: [f_client_reference], card: unlimited, ref_filter: { field: field_reference_permission, values: [logo_display] }, help: 'Client references with logo display permission.' }
+      field_ref_use_cases: { label: Use cases, type: ref, target: [d_use_case], card: unlimited }
+      field_ref_locations: { label: Locations, type: ref, target: [d_location], card: unlimited }
+
   a_product_line_overview:
     label: Product line overview
     description: 'Source for the Tracklynk.ai and Cockpit.ai product line pages and deck sections.'

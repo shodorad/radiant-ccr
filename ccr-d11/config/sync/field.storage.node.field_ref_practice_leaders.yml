@@ -1,0 +1,19 @@
+uuid: cd6b2d45-5149-482c-860c-6e0758cf44c7
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_ref_practice_leaders
+field_name: field_ref_practice_leaders
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

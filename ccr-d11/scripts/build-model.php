@@ -398,7 +398,9 @@ $log("$fieldCount field instances on " . count($instances) . ' storages');
 
 // ------------------------------------------------------------ form display
 print "Form displays\n";
-$widgetFor = function (array $f, string $bundle, bool $unlimited) use ($bundles): array {
+// Bundles that hold few records by design (tens, not hundreds).
+$selectTargets = ['d_organization', 'd_location', 'd_market', 'd_platform', 'd_product_line', 'd_product', 'd_service', 'd_solution'];
+$widgetFor = function (array $f, string $bundle, bool $unlimited) use ($bundles, $selectTargets): array {
   return match ($f['type']) {
     'string', 'integer', 'decimal' => ['type' => $f['type'] === 'string' ? 'string_textfield' : 'number', 'settings' => []],
     'text', 'long' => ['type' => 'string_textarea', 'settings' => ['rows' => $f['type'] === 'long' ? 5 : 3, 'placeholder' => '']],
@@ -419,7 +421,14 @@ $widgetFor = function (array $f, string $bundle, bool $unlimited) use ($bundles)
         'allow_duplicate' => FALSE, 'collapsible' => FALSE, 'collapsed' => FALSE, 'revision' => TRUE,
         'removed_reference' => 'keep',
       ]]
-      : ['type' => 'entity_reference_autocomplete', 'settings' => ['match_operator' => 'CONTAINS', 'match_limit' => 10, 'size' => 60, 'placeholder' => '']],
+      // A single reference to a bundle with few records is a select list,
+      // so editors see "Radiant Digital", not the autocomplete's
+      // "Radiant Digital (12)" (the number is the node ID). Multi-value
+      // references stay on autocomplete: it is the only core widget that
+      // keeps their order, and assemblies store order.
+      : ((!$unlimited && !array_diff($f['target'], $selectTargets))
+        ? ['type' => 'options_select', 'settings' => []]
+        : ['type' => 'entity_reference_autocomplete', 'settings' => ['match_operator' => 'CONTAINS', 'match_limit' => 10, 'size' => 60, 'placeholder' => '']]),
   };
 };
 

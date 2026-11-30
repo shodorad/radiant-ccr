@@ -5,6 +5,7 @@ dependencies:
   config:
     - node.type.a_case_study
     - node.type.a_company_overview
+    - node.type.a_home_page
     - node.type.a_product_line_overview
     - node.type.a_product_overview
     - node.type.a_service_overview
@@ -79,6 +80,7 @@ permissions:
   - 'access toolbar'
   - 'create a_case_study content'
   - 'create a_company_overview content'
+  - 'create a_home_page content'
   - 'create a_product_line_overview content'
   - 'create a_product_overview content'
   - 'create a_service_overview content'
@@ -133,6 +135,7 @@ permissions:
   - 'create terms in t_use_case_group'
   - 'edit any a_case_study content'
   - 'edit any a_company_overview content'
+  - 'edit any a_home_page content'
   - 'edit any a_product_line_overview content'
   - 'edit any a_product_overview content'
   - 'edit any a_service_overview content'
@@ -185,6 +188,7 @@ permissions:
   - 'edit terms in t_use_case_group'
   - 'revert a_case_study revisions'
   - 'revert a_company_overview revisions'
+  - 'revert a_home_page revisions'
   - 'revert a_product_line_overview revisions'
   - 'revert a_product_overview revisions'
   - 'revert a_service_overview revisions'
@@ -229,6 +233,7 @@ permissions:
   - 'use ccr_editorial transition submit'
   - 'view a_case_study revisions'
   - 'view a_company_overview revisions'
+  - 'view a_home_page revisions'
   - 'view a_product_line_overview revisions'
   - 'view a_product_overview revisions'
   - 'view a_service_overview revisions'
