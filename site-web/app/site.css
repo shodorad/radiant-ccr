@@ -1,0 +1,25 @@
+/* Additions to the designer's stylesheet (globals.css) for this build. */
+
+/* Enabler summaries under the strip of names. */
+.sol-team li{display:grid;gap:2px}
+.sol-team li small{font-size:12px;color:var(--muted)}
+
+/* A solution the CCR marks as a placeholder has no summary yet. */
+.card.sol .out.tbd{font-style:italic}
+
+/* The static index shows every line's description. */
+.idx .ds{display:block}
+
+/* Leadership: the roster for the group on show. */
+.lead-fig > img{object-fit:contain}
+
+/* Review notes (?notes=1): what the CCR left out and where each item came
+   from. Not part of the public page. */
+.ccr-notes{margin:0;padding:28px clamp(20px,4vw,56px) 40px;background:#0C1B1E;color:#E7F2DA;font:400 14px/1.5 var(--sans)}
+.ccr-notes h2{font:600 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#91C46B;margin:0 0 12px}
+.ccr-notes h3{font:600 14px var(--sans);margin:20px 0 6px;color:#FFFFFF}
+.ccr-notes ul{margin:0;padding-left:18px}
+.ccr-notes code{font:400 13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:#B9D3DB}
+.ccr-notes table{border-collapse:collapse;width:100%;max-width:980px}
+.ccr-notes td,.ccr-notes th{text-align:left;padding:4px 16px 4px 0;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:top}
+.ccr-empty{max-width:60ch;margin:96px auto;padding:32px;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--edge)}

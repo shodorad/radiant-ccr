@@ -25,3 +25,15 @@ Checks: `cd mcp && npm test` (17), `cd renderer && npm test` (50).
 - **Seed only what a source states.** Unsupplied records are `PLACEHOLDER` with AI use prohibited; nothing seeds as approved.
 
 Checks: `cd ccr-d11 && ddev exec ./vendor/bin/phpunit -c phpunit.ccr.xml` (40). Fresh build: `./scripts/rebuild.sh`.
+
+## Home page chain (built 30 Nov 2026 for the 1 Dec demo)
+
+CCR to website, home page only: `ccr-d11` (content and page spec) → `demo-bridge/` (two local MCP servers for Claude Desktop) → `site-cms/` (a second, plain headless Drupal 11, DDEV project `radiant-site`) → `site-web/` (Next.js, http://localhost:3010). Start with `demo-bridge/README.md`.
+
+- **The front end reads the website CMS only, never the CCR.** The CCR is the generation layer and the raw data.
+- **Home page content is local and unapproved by any owner.** It lives in `ccr-d11/homepage/` (from the design preview), loaded and approved by `./scripts/load-homepage.sh`. It never goes into `seed/`. Read `ccr-d11/homepage/README.md` before changing it.
+- **Every published item carries its CCR key and revision.** `demo-bridge/site-cms.mjs` refuses anything without them, and anything that starts with `PLACEHOLDER`, `[MOCK]` or `[ASSUMED]`.
+- **Site chrome is not CCR content.** Navigation, button labels and images live in `site-web/lib/chrome.ts`.
+- `site-web/app/globals.css` is the designer's stylesheet, unchanged. Additions go in `app/site.css`.
+
+Checks: `cd demo-bridge && npm test` (8), then `node rehearse.mjs --dry-run` with both DDEV projects running.
