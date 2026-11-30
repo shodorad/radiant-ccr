@@ -1,0 +1,40 @@
+[
+  {
+    "field_ccr_key": "solution.ai-governance",
+    "title": "AI Governance",
+    "field_solution_type": "platform_solution",
+    "field_definition": "Every AI request routed, checked against guardrails, audited and costed in one place.",
+    "field_lifecycle_stage": "pilot",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Not in the spec. Solution type and lifecycle stage are assumed; both are required and the preview states neither. The preview marks its screen as a placeholder."
+  },
+  {
+    "field_ccr_key": "solution.rain",
+    "title": "RAIN",
+    "field_solution_type": "platform_solution",
+    "field_definition": "PLACEHOLDER. One-line description to come.",
+    "field_lifecycle_stage": "pilot",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Not in the spec. Solution type and lifecycle stage are assumed; both are required and the preview states neither. PLACEHOLDER: the preview says \"One-line description to come\" and marks its screen as a placeholder."
+  }
+]

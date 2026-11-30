@@ -1,0 +1,128 @@
+[
+  {
+    "field_ccr_key": "client.consumer-financial-protection-bureau",
+    "title": "Consumer Financial Protection Bureau",
+    "field_client_type": "federal_agency",
+    "field_ref_market": "market.federal",
+    "field_ref_industry": "industry.public-sector",
+    "field_logo_rights": "unknown",
+    "field_client_naming": "prohibited",
+    "_approve": false,
+    "_reason": "The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name."
+  },
+  {
+    "field_ccr_key": "client.u-s-government-publishing-office",
+    "title": "U.S. Government Publishing Office",
+    "field_client_type": "federal_agency",
+    "field_ref_market": "market.federal",
+    "field_ref_industry": "industry.public-sector",
+    "field_logo_rights": "unknown",
+    "field_client_naming": "prohibited",
+    "_approve": false,
+    "_reason": "The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name."
+  },
+  {
+    "field_ccr_key": "client.navy-federal-credit-union",
+    "title": "Navy Federal Credit Union",
+    "field_client_type": "commercial_enterprise",
+    "field_ref_market": "market.commercial",
+    "field_ref_industry": "industry.financial-services",
+    "field_logo_rights": "unknown",
+    "field_client_naming": "prohibited",
+    "_approve": false,
+    "_reason": "The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name."
+  },
+  {
+    "field_ccr_key": "client.the-university-of-chicago",
+    "title": "The University of Chicago",
+    "field_client_type": "education",
+    "field_ref_market": "market.education",
+    "field_ref_industry": "industry.education",
+    "field_logo_rights": "unknown",
+    "field_client_naming": "prohibited",
+    "_approve": false,
+    "_reason": "The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name."
+  },
+  {
+    "field_ccr_key": "client.baylor-college-of-medicine",
+    "title": "Baylor College of Medicine",
+    "field_client_type": "education",
+    "field_ref_market": "market.education",
+    "field_ref_industry": "industry.education",
+    "field_logo_rights": "unknown",
+    "field_client_naming": "prohibited",
+    "_approve": false,
+    "_reason": "The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name."
+  },
+  {
+    "field_ccr_key": "client.noble-corporation",
+    "title": "Noble Corporation",
+    "field_client_type": "commercial_enterprise",
+    "field_ref_market": "market.commercial",
+    "field_ref_industry": "industry.energy-oil-and-gas",
+    "field_logo_rights": "unknown",
+    "field_client_naming": "prohibited",
+    "_approve": false,
+    "_reason": "The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name."
+  },
+  {
+    "field_ccr_key": "client.webcom",
+    "title": "Webcom",
+    "field_client_type": "commercial_enterprise",
+    "field_ref_market": "market.commercial",
+    "field_ref_industry": "industry.technology-media-and-telecom",
+    "field_logo_rights": "unknown",
+    "field_client_naming": "prohibited",
+    "_approve": false,
+    "_reason": "The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows this client's logo under \"Trusted by\". No record of logo or naming permission has been supplied, so naming stays prohibited and there is no client reference. Client type, market and industry are inferred from the name."
+  }
+]

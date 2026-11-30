@@ -32,6 +32,7 @@ configuration (spec 20, "Platform"). Admin UI: https://ccr-d11.ddev.site/user/lo
 | `config/sync/` | Full site configuration exported by `rebuild.sh` (spec 18). Generated; never edit by hand |
 | `seed/<layer>/<bundle>.json` | Seed records keyed by stable key, loaded with `drush ccr:seed` (Migrate API) |
 | `mock/` | Invented, approved demo content for Radiant Digital and Tracklynk. Local only; `./scripts/load-mock.sh`. See `mock/README.md` |
+| `homepage/` | Content of the new radiant.digital home page, from the design preview, with its page spec. Local only; `./scripts/load-homepage.sh`. See `homepage/README.md` |
 | `web/modules/custom/ccr_governance` | Section 7 retrievability rule, governance filter (query and entity access), stable keys, approval gate, review automation, refusal log |
 | `web/modules/custom/ccr_api` | Record normaliser, context bundle, claims, search, generation rules, rendition log entity, readiness, JSON-LD, seed loader, Drush commands |
 | `web/modules/custom/ccr_mcp` | The `ccr_*` MCP tools, skill prompts and resources |

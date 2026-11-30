@@ -1,0 +1,82 @@
+[
+  {
+    "field_ccr_key": "market.federal",
+    "title": "Federal",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "Defense, health and human services, homeland security, and treasury, commerce and interior.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Definition is the preview's list of segments for this market. The preview also gives one line per segment; those are not seeded (they would be child d_market records)."
+  },
+  {
+    "field_ccr_key": "market.state-and-local",
+    "title": "State and Local",
+    "field_ref_segment_term": "market_segment.state-and-local",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "Transportation, children and families, and commerce.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Definition is the preview's list of segments for this market. The preview also gives one line per segment; those are not seeded (they would be child d_market records)."
+  },
+  {
+    "field_ccr_key": "market.education",
+    "title": "Education",
+    "field_ref_segment_term": "market_segment.education",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "School systems and universities.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Definition is the preview's list of segments for this market. The preview also gives one line per segment; those are not seeded (they would be child d_market records)."
+  },
+  {
+    "field_ccr_key": "market.commercial",
+    "title": "Commercial",
+    "field_ref_segment_term": "market_segment.commercial",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "ICT and telecom, financial and health, oil and gas, and entertainment.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Definition is the preview's list of segments for this market. The preview also gives one line per segment; those are not seeded (they would be child d_market records)."
+  }
+]

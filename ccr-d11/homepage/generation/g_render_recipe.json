@@ -1,0 +1,49 @@
+[
+  {
+    "field_ccr_key": "render_recipe.radiant-digital-home",
+    "title": "radiant.digital home page",
+    "field_assembly_bundle": "a_home_page",
+    "field_ref_channel_spec": "channel_spec.radiant-digital-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity",
+      "guardrail.web-statistics-link-to-source"
+    ],
+    "field_sections": [
+      "hero | eyebrow (the positioning theme) and the H1 (the headline message) | field_ref_theme, field_ref_messages: message.home-headline",
+      "everything | the one-line summary of markets, enablers and solutions | field_ref_messages: message.home-everything-we-do",
+      "stat | one statistic with its qualifier and source link; left out when the featured claim is excluded | field_ref_featured_claim",
+      "clients | client names with logo display permission; left out when there are none | field_ref_client_refs",
+      "solutions | heading, paragraph, then each solution with its name and one-line summary, in order | field_ref_messages: message.home-solutions, message.home-solutions-detail; field_ref_solutions",
+      "enablers | lead-in line, then each service with its name and one-line summary, in order | field_ref_messages: message.home-enablers; field_ref_services",
+      "markets | heading, paragraph, then each market with its name and segments, in order | field_ref_messages: message.home-markets, message.home-markets-detail; field_ref_markets_featured",
+      "use_cases | heading, paragraph, then each use case; when none pass, the heading and paragraph only | field_ref_messages: message.home-use-cases, message.home-use-cases-detail; field_ref_use_cases",
+      "leadership | heading, paragraph, then three groups of leaders with name and job title, in order | field_ref_messages: message.home-leadership, message.home-leadership-detail; field_ref_executives, field_ref_senior_leaders, field_ref_practice_leaders",
+      "careers | heading and paragraph | field_ref_messages: message.home-careers, message.home-careers-detail",
+      "closing | the closing call to action | field_ref_messages: message.home-closing",
+      "footer | headquarters address and the market names | field_ref_locations, field_ref_markets_featured"
+    ],
+    "field_instructions": "Build the page section by section, in order, from the context bundle only. Message text is approved wording: use it verbatim, including its counts. Names and job titles are used exactly as the records give them. A solution, service or market summary is the record's definition, shortened only when it is over the length limit. A value that starts with PLACEHOLDER, [MOCK] or [ASSUMED] is never published: for a solution, set its placeholder flag and leave the summary empty; anywhere else, leave the field empty. Leave out any section whose records are missing or listed in excluded, and report each omission with the reason the bundle gives. If a message states a count (for example \"Five solutions\") that the bundle does not bear out, keep the wording and report the mismatch. Every published item carries the CCR key and revision of its record.",
+    "field_review_required": true,
+    "field_recipe_version": "0.1.0",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Approved locally for the 1 Dec 2026 demo only (homepage/README.md). Drafted from the spec; the brand and channel owners have not approved it. This is the page spec Lam asked for on 25 Nov: with a headless front end it replaces a Twig template."
+  }
+]

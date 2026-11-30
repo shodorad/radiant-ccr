@@ -1,0 +1,104 @@
+[
+  {
+    "field_ccr_key": "home_page.radiant-digital",
+    "title": "Radiant Digital home page",
+    "field_intent": "The reader understands what Radiant Digital does, sees its solutions, enablers, markets and leaders, and knows how to start a conversation.",
+    "field_ref_personas": [
+      "persona.assumed-enterprise-and-agency-leader"
+    ],
+    "field_ref_markets": [
+      "market.federal",
+      "market.state-and-local",
+      "market.education",
+      "market.commercial"
+    ],
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_ref_org": "organization.radiant-digital",
+    "field_ref_messages": [
+      "message.home-headline",
+      "message.home-everything-we-do",
+      "message.home-solutions",
+      "message.home-solutions-detail",
+      "message.home-enablers",
+      "message.home-markets",
+      "message.home-markets-detail",
+      "message.home-use-cases",
+      "message.home-use-cases-detail",
+      "message.home-leadership",
+      "message.home-leadership-detail",
+      "message.home-careers",
+      "message.home-careers-detail",
+      "message.home-closing"
+    ],
+    "field_ref_featured_claim": "claim.telecom-service-capacity",
+    "field_ref_solutions": [
+      "product_line.tracklynk-ai",
+      "product_line.cockpit-ai",
+      "solution.ai-governance",
+      "product.tracklynk-lite",
+      "solution.rain"
+    ],
+    "field_ref_services": [
+      "service.digital-strategy-and-experience",
+      "service.product-development-and-integration",
+      "service.cloud-transformation",
+      "service.analytics-data-science",
+      "service.organizational-transformation",
+      "service.skilled-workforce-solutions"
+    ],
+    "field_ref_markets_featured": [
+      "market.federal",
+      "market.state-and-local",
+      "market.education",
+      "market.commercial"
+    ],
+    "field_ref_executives": [
+      "person.shankar-rachakonda",
+      "person.sandeep-sawhney"
+    ],
+    "field_ref_senior_leaders": [
+      "person.balaram-dandu",
+      "person.srinivas-chamarthi",
+      "person.nari-vemuru",
+      "person.gil-tadmor",
+      "person.srinivas-punnamaraju",
+      "person.arun-srinivasan-thiruvengadam"
+    ],
+    "field_ref_practice_leaders": [
+      "person.praful-khare",
+      "person.lam-huynh",
+      "person.rama-kandarpa",
+      "person.elizabeth-a-holland",
+      "person.alek-nedelkovski"
+    ],
+    "field_ref_use_cases": [
+      "use_case.document-ai-that-sorts-incoming-case-files",
+      "use_case.grantee-portal-that-answers-in-plain-language",
+      "use_case.moving-a-benefits-platform-to-cloud-without-downtime",
+      "use_case.readiness-reports-from-existing-mission-data",
+      "use_case.case-modules-integrated-into-a-legacy-system",
+      "use_case.intelligent-automation-for-telecom-service-work",
+      "use_case.licence-renewal-people-finish-in-one-visit",
+      "use_case.caseload-triage-that-gives-caseworkers-time-back",
+      "use_case.student-success-signals-from-campus-data",
+      "use_case.one-front-door-for-school-system-services",
+      "use_case.real-time-field-asset-tracking-with-tracklynk",
+      "use_case.member-data-platform-for-a-financial-institution"
+    ],
+    "field_ref_locations": [
+      "location.vienna-va-headquarters"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. References follow the preview's order. The intent statement is drafted for the demo; the preview states none."
+  }
+]

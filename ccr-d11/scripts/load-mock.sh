@@ -6,4 +6,4 @@ cd "$(dirname "$0")/.."
 
 ddev snapshot --name "pre-mock-$(date +%Y%m%d-%H%M)"
 ddev exec "CCR_SEED_PATH=/var/www/html/mock drush ccr:seed"
-ddev drush php:script scripts/approve-mock.php
+ddev drush php:script scripts/approve-local.php

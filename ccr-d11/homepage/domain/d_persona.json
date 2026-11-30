@@ -1,0 +1,33 @@
+[
+  {
+    "field_ccr_key": "persona.assumed-enterprise-and-agency-leader",
+    "title": "Enterprise and agency leader (assumed)",
+    "field_ref_audience_term": "audience.executive-leadership",
+    "field_ref_markets": [
+      "market.federal",
+      "market.state-and-local",
+      "market.education",
+      "market.commercial"
+    ],
+    "field_decision_role": "economic_buyer",
+    "field_goals": [
+      "[ASSUMED] Start from a working product instead of a project plan"
+    ],
+    "field_pains": [
+      "[ASSUMED] AI and automation projects that stay in planning"
+    ],
+    "field_research_basis": "assumption",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "ASSUMED RECORD for the 1 Dec 2026 demo (homepage/README.md). Every assembly needs a primary audience and the preview states none. Text marked [ASSUMED] is inferred from the preview copy, not researched."
+  }
+]

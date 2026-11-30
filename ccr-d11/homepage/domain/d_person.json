@@ -1,0 +1,301 @@
+[
+  {
+    "field_ccr_key": "person.shankar-rachakonda",
+    "title": "Shankar Rachakonda",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "CEO",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Executive Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.sandeep-sawhney",
+    "title": "Sandeep Sawhney",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Chief Growth Officer",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Executive Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.balaram-dandu",
+    "title": "Balaram Dandu",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Senior Vice President, Corporate Operations",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Senior & Business Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.srinivas-chamarthi",
+    "title": "Srinivas Chamarthi",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "SVP & Business Head, Commercial Markets",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Senior & Business Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.nari-vemuru",
+    "title": "Nari Vemuru",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Senior Vice President, Client Operations and Federal Market",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Senior & Business Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.gil-tadmor",
+    "title": "Gil Tadmor",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Senior Vice President, TrackLynk",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Senior & Business Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm. Organization is set to Radiant Digital because the preview lists him among Radiant's leaders; it may belong under Tracklynk."
+  },
+  {
+    "field_ccr_key": "person.srinivas-punnamaraju",
+    "title": "Srinivas Punnamaraju",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Senior Vice President, State, Local and Education Markets",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Senior & Business Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.arun-srinivasan-thiruvengadam",
+    "title": "Arun Srinivasan Thiruvengadam",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Executive Director, Solutions and Business Development",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Senior & Business Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.praful-khare",
+    "title": "Praful Khare",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Vice President, Global Head of AI & Digital Transformation",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Practice Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.lam-huynh",
+    "title": "Lam Huynh",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Practice Director, Digital Experience",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Practice Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.rama-kandarpa",
+    "title": "Rama Kandarpa",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Practice Director, Data Engineering",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Practice Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.elizabeth-a-holland",
+    "title": "Elizabeth A. Holland",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "UX Research Manager, Digital Experience",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Practice Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  },
+  {
+    "field_ccr_key": "person.alek-nedelkovski",
+    "title": "Alek Nedelkovski",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Manager, Learning and Development",
+    "field_person_status": "active",
+    "field_public_profile": true,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Listed under \"Practice Leaders\" in the preview. Public profile is assumed allowed; Lam to confirm."
+  }
+]

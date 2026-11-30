@@ -17,7 +17,7 @@ only on request.
 - Fragments are "verified" by admin with confidence `estimate`; claims and
   metrics cite `https://example.com/mock-source`.
 - The organization logos are generated grey "MOCK LOGO" placeholders.
-- Every approval revision is logged as "MOCK: approved by scripts/approve-mock.php".
+- Every approval revision is logged as "MOCK: approved by scripts/approve-local.php".
 
 Values that cannot carry a marker and are invented: the product lines'
 lifecycle stage (`pilot`), metric values (40%, 12%) and Tracklynk's

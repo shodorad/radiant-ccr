@@ -1,0 +1,122 @@
+[
+  {
+    "field_ccr_key": "service.digital-strategy-and-experience",
+    "title": "Digital Strategy and Experience",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "Better customer experience, productivity and return.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "service.product-development-and-integration",
+    "title": "Product Development and Integration",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "Products delivered at the speed of change.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "service.cloud-transformation",
+    "title": "Cloud Transformation",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "Scalable, secure and agile cloud infrastructure.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "service.analytics-data-science",
+    "title": "Analytics, Data Science",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "A steady stream of insight from transparent, accessible data.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "service.organizational-transformation",
+    "title": "Organizational Transformation",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "Upskill, motivate and inspire your workforce.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "service.skilled-workforce-solutions",
+    "title": "Skilled Workforce Solutions",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_definition": "A skilled, scalable workforce, locally and globally.",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed"
+  }
+]

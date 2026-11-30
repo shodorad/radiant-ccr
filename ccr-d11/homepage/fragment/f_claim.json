@@ -1,0 +1,22 @@
+[
+  {
+    "field_ccr_key": "claim.telecom-service-capacity",
+    "title": "Telecom service capacity, 5x",
+    "field_claim_statement": "5× service capacity, through intelligent automation.",
+    "field_claim_type": "performance",
+    "field_ref_subject_org": "organization.radiant-digital",
+    "field_ref_metrics": [
+      "metric.telecom-service-capacity"
+    ],
+    "field_claim_qualifier": "Fortune 15 telecom",
+    "_approve": false,
+    "_reason": "The preview shows \"5×\" service capacity for a Fortune 15 telecom and cites a \"published case study\" with no link. A metric needs a source link and a method before it can be approved, so the statistic stays in draft. Supporting line in the preview: \"Repetitive service work came off the queue, so the same team could handle five times the volume.\"",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows \"5×\" service capacity for a Fortune 15 telecom and cites a \"published case study\" with no link. A metric needs a source link and a method before it can be approved, so the statistic stays in draft. Supporting line in the preview: \"Repetitive service work came off the queue, so the same team could handle five times the volume.\""
+  }
+]

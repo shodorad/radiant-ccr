@@ -1,0 +1,26 @@
+[
+  {
+    "field_ccr_key": "location.vienna-va-headquarters",
+    "title": "Vienna, VA headquarters",
+    "field_location_type": "headquarters",
+    "field_city": "Vienna",
+    "field_region": "VA",
+    "field_country": "US",
+    "field_ref_region": "region.americas",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_street_address": "8229 Boone Blvd, Suite 325",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Street address from the preview footer; the model has no postal code field (22182)."
+  }
+]

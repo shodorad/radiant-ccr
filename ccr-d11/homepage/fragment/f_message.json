@@ -1,0 +1,392 @@
+[
+  {
+    "field_ccr_key": "message.ai-first-digital-transformation",
+    "title": "Home theme: AI-first digital transformation",
+    "field_message_type": "positioning_theme",
+    "field_message_text": "AI-first digital transformation",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": null,
+    "field_priority": 1,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: hero eyebrow. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-headline",
+    "title": "Home headline",
+    "field_message_type": "headline",
+    "field_message_text": "Intelligence for enterprises, and the automation that carries it.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 2,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: hero H1. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-everything-we-do",
+    "title": "Home: everything we do",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Four markets. Six enablers. Five solutions.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 3,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Everything we do\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-solutions",
+    "title": "Home: solutions heading",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Solutions that arrive ready. Bring your data.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 4,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Solutions\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-solutions-detail",
+    "title": "Home: solutions detail",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Each one is already built. Our teams connect it to your systems, set it up on your data and keep it running, so you start with a working product, not a project plan.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 5,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Solutions\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-enablers",
+    "title": "Home: enablers line",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Our teams build, integrate and run each one",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 6,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: line above the enabler list. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-markets",
+    "title": "Home: markets heading",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Four markets.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 7,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Where we work\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-markets-detail",
+    "title": "Home: markets detail",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Pick your world and jump straight to the work we've already run there.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 8,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Where we work\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-use-cases",
+    "title": "Home: use-case library heading",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Proof, filed by who you are and what you need.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 9,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Use-case library\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-use-cases-detail",
+    "title": "Home: use-case library detail",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Every card is a working asset. Request access to see it run.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 10,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Use-case library\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-leadership",
+    "title": "Home: leadership heading",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "The people accountable for delivery.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 11,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Leadership\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-leadership-detail",
+    "title": "Home: leadership detail",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "The leaders who answer for every engagement, from the first conversation to go-live.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 12,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Leadership\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-careers",
+    "title": "Home: careers heading",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Build the assets other teams reuse.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 13,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Careers\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-careers-detail",
+    "title": "Home: careers detail",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "Work on assets that ship into government and industry programs.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 14,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Careers\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  },
+  {
+    "field_ccr_key": "message.home-closing",
+    "title": "Home: closing call to action",
+    "field_message_type": "call_to_action",
+    "field_message_text": "Bring us the problem. We'll bring something that already runs.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_ref_theme": "message.ai-first-digital-transformation",
+    "field_priority": 15,
+    "field_effective_from": "2026-11-30",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://radiant-site-two.vercel.app/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: footer statement. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+  }
+]

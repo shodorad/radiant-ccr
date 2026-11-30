@@ -1,0 +1,19 @@
+[
+  {
+    "field_ccr_key": "metric.telecom-service-capacity",
+    "title": "Telecom service capacity",
+    "field_measure": "service capacity",
+    "field_value": 5,
+    "field_unit": "multiplier",
+    "field_direction": "increase",
+    "_approve": false,
+    "_reason": "The preview shows \"5×\" service capacity for a Fortune 15 telecom and cites a \"published case study\" with no link. A metric needs a source link and a method before it can be approved, so the statistic stays in draft.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows \"5×\" service capacity for a Fortune 15 telecom and cites a \"published case study\" with no link. A metric needs a source link and a method before it can be approved, so the statistic stays in draft."
+  }
+]
