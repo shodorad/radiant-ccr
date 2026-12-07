@@ -35,8 +35,10 @@ hard rule: every factual claim traces to a CCR record.
 
 **3. Hit the button (6 min).** Two ways; both pass the same gate in the site MCP.
 
-- *Claude Desktop (what Lam asked to see on 2 Dec).* New chat, only `ccr-d11` and `radiant-site`
-  on. Click +, choose `ccr-d11`, pick the `radiant-digital-home` prompt, and send. Lam watches
+- *Claude Desktop (what Lam asked to see on 2 Dec).* New chat. Under + → Plugins → Connectors,
+  turn on `ccr-d11` and `radiant-site` and turn off `radiant-ccr` (the old D10 CCR) and the rest.
+  That menu only toggles connectors; it does not list their prompts. Paste the prompt text
+  (print it with `node call.mjs ccr --prompt radiant-digital-home` in `demo-bridge/`) and send. Lam watches
   Claude read the spec and the facts, write the page with its trace, and get refused and fix it
   if a sentence is not supported. It then publishes and logs the rendition. Allow each tool call.
   The traceability map path is in Claude's last message.
