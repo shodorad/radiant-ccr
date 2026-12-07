@@ -246,3 +246,14 @@ test('a guardrail the CCR does not return for the channel is not applied', () =>
   assert.equal(result.guardrail_results['guardrail.pricing-visibility'], undefined);
   assert.deepEqual(result.errors, []);
 });
+
+test('approved messages are copied word for word and cite their record', () => {
+  const t = truth();
+  t.bundle.records['message.headline'] = { key: 'message.headline', bundle: 'f_message', revision_id: 81, title: 'Headline', fields: { message_type: 'headline', message_text: 'Where we take our customers.' }, references: {}, governance: { sensitivity: 'public' } };
+  t.bundle.assembly.references.ref_messages = ['message.headline'];
+  t.bundle.meta.records_used.push('f_message:message.headline:81');
+  const p = page();
+  refused(run(p, t), /headline is ".*"; the assembly's approved headline \(message\.headline\) is "Where we take our customers\."/);
+  p.headline = { text: 'Where we take our customers.', sources: [{ ccr_key: 'organization.acme', ccr_revision: 11 }] };
+  refused(run(p, t), /headline copies the approved message; it must cite message\.headline/);
+});

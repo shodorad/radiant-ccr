@@ -1,0 +1,254 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.a_case_study
+    - node.type.a_company_overview
+    - node.type.a_home_page
+    - node.type.a_product_line_overview
+    - node.type.a_product_overview
+    - node.type.a_service_overview
+    - node.type.a_solution_brief
+    - node.type.d_client
+    - node.type.d_contract_vehicle
+    - node.type.d_credential
+    - node.type.d_feature
+    - node.type.d_integration
+    - node.type.d_location
+    - node.type.d_market
+    - node.type.d_organization
+    - node.type.d_package
+    - node.type.d_person
+    - node.type.d_persona
+    - node.type.d_platform
+    - node.type.d_platform_component
+    - node.type.d_product
+    - node.type.d_product_line
+    - node.type.d_service
+    - node.type.d_solution
+    - node.type.d_sub_market
+    - node.type.d_use_case
+    - node.type.f_claim
+    - node.type.f_client_reference
+    - node.type.f_engagement
+    - node.type.f_faq
+    - node.type.f_insight
+    - node.type.f_message
+    - node.type.f_metric
+    - node.type.f_recognition
+    - node.type.f_team_role
+    - node.type.f_testimonial
+    - node.type.f_value_prop
+    - node.type.g_brand_voice
+    - node.type.g_channel_spec
+    - node.type.g_guardrail
+    - node.type.g_render_recipe
+    - node.type.g_skill
+    - workflows.workflow.ccr_editorial
+  module:
+    - ccr_api
+    - ccr_governance
+    - content_moderation
+    - field_permissions
+    - mcp
+    - media
+    - node
+    - system
+id: ccr_fact_editor
+label: 'Fact editor (agent)'
+weight: 11
+is_admin: false
+permissions:
+  - 'access ccr content'
+  - 'access content'
+  - 'apply ccr fact updates'
+  - 'create a_case_study content'
+  - 'create a_company_overview content'
+  - 'create a_home_page content'
+  - 'create a_product_line_overview content'
+  - 'create a_product_overview content'
+  - 'create a_service_overview content'
+  - 'create a_solution_brief content'
+  - 'create d_client content'
+  - 'create d_contract_vehicle content'
+  - 'create d_credential content'
+  - 'create d_feature content'
+  - 'create d_integration content'
+  - 'create d_location content'
+  - 'create d_market content'
+  - 'create d_organization content'
+  - 'create d_package content'
+  - 'create d_person content'
+  - 'create d_persona content'
+  - 'create d_platform content'
+  - 'create d_platform_component content'
+  - 'create d_product content'
+  - 'create d_product_line content'
+  - 'create d_service content'
+  - 'create d_solution content'
+  - 'create d_sub_market content'
+  - 'create d_use_case content'
+  - 'create f_claim content'
+  - 'create f_client_reference content'
+  - 'create f_engagement content'
+  - 'create f_faq content'
+  - 'create f_insight content'
+  - 'create f_message content'
+  - 'create f_metric content'
+  - 'create f_recognition content'
+  - 'create f_team_role content'
+  - 'create f_testimonial content'
+  - 'create f_value_prop content'
+  - 'create g_brand_voice content'
+  - 'create g_channel_spec content'
+  - 'create g_guardrail content'
+  - 'create g_render_recipe content'
+  - 'create g_skill content'
+  - 'create media'
+  - 'edit any a_case_study content'
+  - 'edit any a_company_overview content'
+  - 'edit any a_home_page content'
+  - 'edit any a_product_line_overview content'
+  - 'edit any a_product_overview content'
+  - 'edit any a_service_overview content'
+  - 'edit any a_solution_brief content'
+  - 'edit any d_client content'
+  - 'edit any d_contract_vehicle content'
+  - 'edit any d_credential content'
+  - 'edit any d_feature content'
+  - 'edit any d_integration content'
+  - 'edit any d_location content'
+  - 'edit any d_market content'
+  - 'edit any d_organization content'
+  - 'edit any d_package content'
+  - 'edit any d_person content'
+  - 'edit any d_persona content'
+  - 'edit any d_platform content'
+  - 'edit any d_platform_component content'
+  - 'edit any d_product content'
+  - 'edit any d_product_line content'
+  - 'edit any d_service content'
+  - 'edit any d_solution content'
+  - 'edit any d_sub_market content'
+  - 'edit any d_use_case content'
+  - 'edit any f_claim content'
+  - 'edit any f_client_reference content'
+  - 'edit any f_engagement content'
+  - 'edit any f_faq content'
+  - 'edit any f_insight content'
+  - 'edit any f_message content'
+  - 'edit any f_metric content'
+  - 'edit any f_recognition content'
+  - 'edit any f_team_role content'
+  - 'edit any f_testimonial content'
+  - 'edit any f_value_prop content'
+  - 'edit any g_brand_voice content'
+  - 'edit any g_channel_spec content'
+  - 'edit any g_guardrail content'
+  - 'edit any g_render_recipe content'
+  - 'edit any g_skill content'
+  - 'revert a_case_study revisions'
+  - 'revert a_company_overview revisions'
+  - 'revert a_home_page revisions'
+  - 'revert a_product_line_overview revisions'
+  - 'revert a_product_overview revisions'
+  - 'revert a_service_overview revisions'
+  - 'revert a_solution_brief revisions'
+  - 'revert d_client revisions'
+  - 'revert d_contract_vehicle revisions'
+  - 'revert d_credential revisions'
+  - 'revert d_feature revisions'
+  - 'revert d_integration revisions'
+  - 'revert d_location revisions'
+  - 'revert d_market revisions'
+  - 'revert d_organization revisions'
+  - 'revert d_package revisions'
+  - 'revert d_person revisions'
+  - 'revert d_persona revisions'
+  - 'revert d_platform revisions'
+  - 'revert d_platform_component revisions'
+  - 'revert d_product revisions'
+  - 'revert d_product_line revisions'
+  - 'revert d_service revisions'
+  - 'revert d_solution revisions'
+  - 'revert d_sub_market revisions'
+  - 'revert d_use_case revisions'
+  - 'revert f_claim revisions'
+  - 'revert f_client_reference revisions'
+  - 'revert f_engagement revisions'
+  - 'revert f_faq revisions'
+  - 'revert f_insight revisions'
+  - 'revert f_message revisions'
+  - 'revert f_metric revisions'
+  - 'revert f_recognition revisions'
+  - 'revert f_team_role revisions'
+  - 'revert f_testimonial revisions'
+  - 'revert f_value_prop revisions'
+  - 'revert g_brand_voice revisions'
+  - 'revert g_channel_spec revisions'
+  - 'revert g_guardrail revisions'
+  - 'revert g_render_recipe revisions'
+  - 'revert g_skill revisions'
+  - 'update any media'
+  - 'use ccr_editorial transition approve'
+  - 'use ccr_editorial transition revise'
+  - 'use ccr_editorial transition save_draft'
+  - 'use ccr_editorial transition submit'
+  - 'use ccr_editorial transition update_review'
+  - 'use mcp server'
+  - 'view a_case_study revisions'
+  - 'view a_company_overview revisions'
+  - 'view a_home_page revisions'
+  - 'view a_product_line_overview revisions'
+  - 'view a_product_overview revisions'
+  - 'view a_service_overview revisions'
+  - 'view a_solution_brief revisions'
+  - 'view all media revisions'
+  - 'view d_client revisions'
+  - 'view d_contract_vehicle revisions'
+  - 'view d_credential revisions'
+  - 'view d_feature revisions'
+  - 'view d_integration revisions'
+  - 'view d_location revisions'
+  - 'view d_market revisions'
+  - 'view d_organization revisions'
+  - 'view d_package revisions'
+  - 'view d_person revisions'
+  - 'view d_persona revisions'
+  - 'view d_platform revisions'
+  - 'view d_platform_component revisions'
+  - 'view d_product revisions'
+  - 'view d_product_line revisions'
+  - 'view d_service revisions'
+  - 'view d_solution revisions'
+  - 'view d_sub_market revisions'
+  - 'view d_use_case revisions'
+  - 'view f_claim revisions'
+  - 'view f_client_reference revisions'
+  - 'view f_engagement revisions'
+  - 'view f_faq revisions'
+  - 'view f_insight revisions'
+  - 'view f_message revisions'
+  - 'view f_metric revisions'
+  - 'view f_recognition revisions'
+  - 'view f_team_role revisions'
+  - 'view f_testimonial revisions'
+  - 'view f_value_prop revisions'
+  - 'view field_ai_use'
+  - 'view field_allowed_channels'
+  - 'view field_ccr_key'
+  - 'view field_client_naming'
+  - 'view field_confidence'
+  - 'view field_effective_from'
+  - 'view field_effective_until'
+  - 'view field_governance_notes'
+  - 'view field_review_by'
+  - 'view field_sensitivity'
+  - 'view field_usage_rights'
+  - 'view field_verified_by'
+  - 'view field_verified_on'
+  - 'view g_brand_voice revisions'
+  - 'view g_channel_spec revisions'
+  - 'view g_guardrail revisions'
+  - 'view g_render_recipe revisions'
+  - 'view g_skill revisions'

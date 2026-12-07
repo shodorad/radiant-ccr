@@ -14,15 +14,15 @@ workflow:
     # Not in the spec table, but Content Moderation needs them for ordinary
     # editing: saving a draft again, and recording verification while a
     # record waits in review. Neither changes state.
-    save_draft: { label: Save draft, from: [draft], to: draft, roles: [content_editor, content_architect, generation_editor, approver] }
-    update_review: { label: Update in review, from: [in_review], to: in_review, roles: [sme_verifier, approver] }
+    save_draft: { label: Save draft, from: [draft], to: draft, roles: [content_editor, content_architect, generation_editor, approver, ccr_fact_editor] }
+    update_review: { label: Update in review, from: [in_review], to: in_review, roles: [sme_verifier, approver, ccr_fact_editor] }
     # Spec 13 transitions.
-    submit: { label: Submit, from: [draft], to: in_review, roles: [content_editor, content_architect, generation_editor] }
+    submit: { label: Submit, from: [draft], to: in_review, roles: [content_editor, content_architect, generation_editor, ccr_fact_editor] }
     send_back: { label: Send back, from: [in_review], to: draft, roles: [sme_verifier, approver] }
-    approve: { label: Approve, from: [in_review], to: approved, roles: [approver] }
+    approve: { label: Approve, from: [in_review], to: approved, roles: [approver, ccr_fact_editor] }
     flag_for_refresh: { label: Flag for refresh, from: [approved], to: needs_refresh, roles: [approver] }
     re_approve: { label: Re-approve, from: [needs_refresh], to: approved, roles: [approver] }
-    revise: { label: Revise, from: [approved, needs_refresh], to: draft, roles: [content_editor, content_architect, generation_editor] }
+    revise: { label: Revise, from: [approved, needs_refresh], to: draft, roles: [content_editor, content_architect, generation_editor, ccr_fact_editor] }
     retire: { label: Retire, from: [draft, in_review, approved, needs_refresh], to: retired, roles: [approver] }
 
 # Node bundle access by layer. `edit` = create + edit any + revisions.
@@ -60,3 +60,13 @@ roles:
     label: Generator
     service: true
     permissions: [use mcp server, access ccr content, create ccr_rendition, view ccr_rendition]
+  # Added 7 Dec 2026 for the home page demo: agents change facts through
+  # ccr_propose_fact_update and ccr_apply_fact_update (scope ccr:facts:write).
+  # It edits and approves domain, fragment, assembly and generation records,
+  # only through those tools' rules (FactWriter). Not in spec 13: Lam to confirm.
+  ccr_fact_editor:
+    label: Fact editor (agent)
+    service: true
+    edit_layers: [domain, fragment, assembly, generation]
+    no_create: false
+    permissions: [use mcp server, access ccr content, apply ccr fact updates]

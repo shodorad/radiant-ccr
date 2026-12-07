@@ -1,0 +1,19 @@
+[  0s] 1. Spec loaded: specs/home.md v1.0, 25 sections, 6 messaging rules, 6 banned phrases.
+[  1s] 2. Facts pulled through the CCR MCP: home_page.radiant-digital rev 1017, 66 records resolved, 7 withheld by governance, recipe render_recipe.radiant-digital-home v0.3.0. Page model from the site MCP.
+[  1s]    gap: stat: no approved record: claim.telecom-service-capacity is withheld (failed test: state)
+[  1s]    gap: clients: the CCR holds no approved f_client_reference or d_client for this page
+[  1s] 3. Writing (attempt 1 of 3)...
+[329s]    written by claude-opus-5-5 in 328s.
+[329s] 4. Trace and spec checks: 47 factual sentences, 0 problems.
+[359s]    fact judge (claude-opus-5-5): 45 of 47 factual sentences supported by the values they cite.
+[359s]    - closing: "Tell us where you want to take your organization, from legacy systems to the autonomous enterprise." is not supported by the values it cites ("from legacy systems to the autonomous enterprise"). Say only what they state, or cite the record that states it.
+[359s]    - solutions.text: "The list includes product lines, a hardware bundle and platform solutions." is not supported by the values it cites ("product lines"). Say only what they state, or cite the record that states it.
+[359s] 3. Writing (attempt 2 of 3), with 2 problems from the last attempt...
+[475s]    written by claude-opus-5-5 in 115s.
+[475s] 4. Trace and spec checks: 47 factual sentences, 0 problems.
+[493s]    fact judge (claude-opus-5-5): 47 of 47 factual sentences supported by the values they cite.
+[493s] 5. site_check_home_page: would_publish (11 checks passed, 1 not applicable or for review).
+[493s]    traceability: 47 of 47 factual sentences traced to CCR records, 57 copied values, 1 non-factual sentences, 0 unsourced claims.
+[504s] 6. Published to the preview site: http://localhost:3010/ (review notes: http://localhost:3010/?notes=1).
+[504s]    rendition logged in the CCR: #11
+[504s] Done. Page, traceability map and gaps: /Users/shobhit/Downloads/Assets/Radiant-CCR-MCP/Radiant-CCR-MCP/demo-bridge/generated/home/2026-12-07T13-15-45-533Z

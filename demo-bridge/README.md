@@ -17,12 +17,51 @@ is no browser automation and no shared database.
 
 | File | What it does |
 |---|---|
-| `ccr.mjs` | Passes `tools`, `prompts` and `resources` calls through to the ccr-d11 MCP (`POST /mcp/post`). Signs in as the `rendering-service` client. Adds no tools and reads no content itself |
+| `ccr.mjs` | Passes `tools`, `prompts` and `resources` calls through to the ccr-d11 MCP (`POST /mcp/post`). Signs in as the `rendering-service` client, and as the `fact-editor` client for the two fact tools only. Adds no tools and reads no content itself |
 | `site.mjs` | Four tools for the website CMS: `site_get_home_page_model`, `site_check_home_page`, `site_publish_home_page`, `site_get_home_page` |
 | `site-cms.mjs` | The page shape, the character limits, the structural checks and the JSON:API calls |
 | `checks.mjs` | The checks that need the CCR: are the cited records real, are the figures approved, was the recipe followed |
 | `ccr-client.mjs`, `local.mjs` | Sign-in to the CCR; local settings, the call log and the run archive |
 | `preview-copy.json` | The design preview's wording. Never sent to the model; used only to refuse a line that repeats it |
+| `generate-page.mjs` | **The one action (7 Dec 2026)**: spec plus CCR facts to a checked, published page. See below |
+| `spec.mjs`, `trace-check.mjs`, `writer.mjs` | The spec parser, the sentence-level traceability checks, and the writer and fact-judge model calls |
+| `facts.mjs` | Changes CCR facts through `ccr_propose_fact_update` and `ccr_apply_fact_update`; `fact-changes/` holds the change sets applied on 7 Dec |
+| `reset-site.mjs`, `preview.mjs` | Clears the home page from the preview site (local only); the preview-only guard |
+
+## One action: `generate-page` (7 Dec 2026)
+
+```
+npm run generate-page -- home        # about 6 minutes; publishes to the preview site only
+node generate-page.mjs home --no-publish
+```
+
+It reads `specs/home.md`, pulls the facts through the CCR MCP and the page
+model through the site MCP, has `claude-opus-5-5` write the page (Claude Code
+headless, every tool and MCP server off, so the model sees only the spec, the
+model and the facts), and then checks it three ways before anything is
+published:
+
+1. `trace-check.mjs`: every sentence traced to a CCR record and field that
+   the spec lets that slot draw on; every name and number in the sentence
+   present in the values it cites; counts equal to what the page lists; a
+   sentence with no fact may not name, count or say what Radiant does; the
+   spec's limits, banned phrases and required sections.
+2. A second model call (the fact judge) reads each factual sentence beside the
+   exact values it cites and says whether they support it.
+3. `site_check_home_page`, the publish server's checks against the CCR.
+
+A failed check goes back to the writer with the problems, up to three
+attempts. If it still fails, nothing is published. Output, per run, in
+`generated/home/<time>/`: `page.json`, `traceability.md` and `.json` (every
+claim to its record, field, revision and value), `run.json` and `report.md`.
+The run also logs a rendition in the CCR.
+
+Needs: both DDEV projects running, `site-web` on port 3010, and the
+`fact-editor` secret in `.env` (`CCR_WRITE_CLIENT_SECRET`) for `facts.mjs`.
+`GENERATE_MODEL` and `JUDGE_MODEL` override the model.
+
+The demo script, the proof run and the traceability map are in
+`docs/home-page-demo.md` and `docs/demo/`.
 
 ## What changed on 2 Dec 2026
 

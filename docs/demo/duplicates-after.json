@@ -1,0 +1,16 @@
+{
+    "checked_at": "2026-12-07T19:00:42+05:30",
+    "records_checked": 142,
+    "values_checked": 272,
+    "scope": "home_page.radiant-digital",
+    "records_in_scope": 74,
+    "result": "pass",
+    "counts": {
+        "in_scope": 0,
+        "outside_scope": 0,
+        "mock": 0
+    },
+    "in_scope": [],
+    "outside_scope": [],
+    "mock": []
+}

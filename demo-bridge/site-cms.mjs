@@ -519,6 +519,24 @@ export class SiteCms {
   }
 
   /** What is published now, as the front end reads it (anonymous). */
+  /**
+   * Deletes the home page and every item it lists (solutions, services,
+   * markets, use cases, leaders): the clean state a generation demo starts
+   * from. Used only by reset-site.mjs, which refuses a site that is not a
+   * local preview. Not exposed as an MCP tool.
+   */
+  async clearHomePage() {
+    const deleted = {};
+    for (const type of ['home_page', 'solution', 'service', 'market', 'use_case', 'leader']) {
+      const nodes = await this.all(type);
+      for (const node of nodes) {
+        await this.request('DELETE', `/jsonapi/node/${type}/${node.id}`);
+      }
+      deleted[type] = nodes.length;
+    }
+    return deleted;
+  }
+
   async readHomePage() {
     const include = 'field_solutions,field_services,field_markets,field_use_cases,field_leaders';
     const json = await this.request('GET', `/jsonapi/node/home_page?include=${include}&page[limit]=1`, undefined, false);

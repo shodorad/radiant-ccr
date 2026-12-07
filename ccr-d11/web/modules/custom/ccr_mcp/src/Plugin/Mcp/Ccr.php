@@ -7,6 +7,7 @@ namespace Drupal\ccr_mcp\Plugin\Mcp;
 use Drupal\ccr_api\ClaimList;
 use Drupal\ccr_api\CcrSearch;
 use Drupal\ccr_api\ContextBundle;
+use Drupal\ccr_api\FactWriter;
 use Drupal\ccr_api\GenerationRules;
 use Drupal\ccr_api\RecordLookup;
 use Drupal\ccr_api\RecordNormalizer;
@@ -29,8 +30,11 @@ use Symfony\Component\DependencyInjection\ContainerInterface;
  *
  * Tool IDs are "<plugin>_<tool>", so this plugin's tools are exposed as
  * ccr_get_context_bundle, ccr_get_record, ccr_search, ccr_list_claims,
- * ccr_get_generation_rules, ccr_log_rendition, ccr_list_skills and
- * ccr_get_skill. Every content tool opens a governed context from its
+ * ccr_get_generation_rules, ccr_log_rendition, ccr_list_skills,
+ * ccr_get_skill, ccr_propose_fact_update and ccr_apply_fact_update. The two
+ * fact tools need the "apply ccr fact updates" permission (scope
+ * ccr:facts:write) and read across states, because a draft holding a fact
+ * is still a second home for it. Every content tool opens a governed context from its
  * channel and use arguments before reading, so the governance filter
  * applies to the signed-in user.
  */
@@ -61,6 +65,8 @@ final class Ccr extends McpPluginBase {
 
   private SkillCatalog $skills;
 
+  private FactWriter $facts;
+
   public static function create(ContainerInterface $container, array $configuration, $plugin_id, $plugin_definition) {
     $instance = parent::create($container, $configuration, $plugin_id, $plugin_definition);
     $instance->context = $container->get('ccr_governance.context');
@@ -73,6 +79,7 @@ final class Ccr extends McpPluginBase {
     $instance->rules = $container->get('ccr_api.generation_rules');
     $instance->renditions = $container->get('ccr_api.rendition_writer');
     $instance->skills = $container->get('ccr_mcp.skills');
+    $instance->facts = $container->get('ccr_api.fact_writer');
     return $instance;
   }
 
@@ -81,6 +88,17 @@ final class Ccr extends McpPluginBase {
       'channel' => ['type' => 'string', 'description' => 'The t_channel the output is for, by key or slug, for example "sales-deck", "ai-website", "product-website", "answer-engine".'],
       'use' => ['type' => 'string', 'enum' => GovernanceContext::USES, 'description' => 'What the output will be used for. Records whose usage rights do not include it are withheld.'],
     ];
+    $factChange = ['type' => 'object', 'properties' => [
+      'key' => ['type' => 'string', 'description' => 'Stable key of the record, for example message.autonomous-enterprise-headline.'],
+      'bundle' => ['type' => 'string', 'description' => 'Bundle machine name. Required with create.'],
+      'create' => ['type' => 'boolean', 'description' => 'true to add a new record. Fails if the key exists.'],
+      'changes' => ['type' => 'object', 'description' => 'Field name (as ccr_get_record returns it, without field_) to new value. References are stable keys. A new record needs title.'],
+      'source' => ['type' => 'object', 'description' => 'Where the fact comes from. url, or document with location (page, slide, section or line); quote is the supporting words.', 'properties' => [
+        'url' => ['type' => 'string'], 'document' => ['type' => 'string'], 'location' => ['type' => 'string'], 'quote' => ['type' => 'string'],
+      ]],
+      'reason' => ['type' => 'string', 'description' => 'Why the fact changes. Kept in the audit trail.'],
+      'requested_by' => ['type' => 'string', 'description' => 'The person who asked for the change.'],
+    ], 'required' => ['key', 'changes', 'source', 'reason']];
     $readOnly = new ToolAnnotations(readOnlyHint: TRUE, idempotentHint: TRUE, destructiveHint: FALSE, openWorldHint: FALSE);
     return [
       new Tool(
@@ -159,6 +177,18 @@ final class Ccr extends McpPluginBase {
         inputSchema: ['type' => 'object', 'properties' => ['name' => ['type' => 'string']], 'required' => ['name']],
         annotations: $readOnly,
       ),
+      new Tool(
+        name: 'propose_fact_update',
+        description: 'Shows what a fact change would do and writes nothing: each field before and after, the records that reference this one (what a change affects), and any other record that already holds the value. Call before ccr_apply_fact_update. One fact lives in one record: if a duplicate is reported, reference that record instead.',
+        inputSchema: $factChange,
+        annotations: $readOnly,
+      ),
+      new Tool(
+        name: 'apply_fact_update',
+        description: 'Changes facts on one CCR record, or creates the record, with its source, and approves the change. Refused if the value already lives in another record. The change is a new revision whose log holds the source, the reason and who asked; the approved revision stays live until the new one passes validation. Pages pick the change up the next time they are generated.',
+        inputSchema: $factChange,
+        annotations: new ToolAnnotations(readOnlyHint: FALSE, idempotentHint: FALSE, destructiveHint: FALSE, openWorldHint: FALSE),
+      ),
     ];
   }
 
@@ -168,6 +198,8 @@ final class Ccr extends McpPluginBase {
       $result = match ($toolId) {
         'list_skills' => ['status' => 'ok', 'skills' => $this->skills->listing()],
         'get_skill' => $this->getSkill((string) ($args['name'] ?? '')),
+        'propose_fact_update' => $this->facts->propose($args),
+        'apply_fact_update' => $this->facts->apply($args),
         default => $this->governed($toolId, $args),
       };
     }

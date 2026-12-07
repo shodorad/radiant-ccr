@@ -1,0 +1,14 @@
+uuid: 3c3b7314-0783-4528-bbb4-11f601786ade
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_fact_editor
+  module:
+    - user
+id: user_add_role_action.ccr_fact_editor
+label: 'Add the Fact editor (agent) role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: ccr_fact_editor

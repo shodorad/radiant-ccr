@@ -1,0 +1,13 @@
+Proposing 1 change through ccr_propose_fact_update:
+  would change message.autonomous-enterprise-headline (f_message)
+    message_text
+      was: "The autonomous enterprise is where we take our customers."
+      now: "The autonomous enterprise is where we take every customer."
+    used by 1 records: home_page.radiant-digital
+
+Applying through ccr_apply_fact_update:
+  applied message.autonomous-enterprise-headline (f_message): revision 993 -> 1020, approved
+    message_text
+      was: "The autonomous enterprise is where we take our customers."
+      now: "The autonomous enterprise is where we take every customer."
+    used by 1 records: home_page.radiant-digital

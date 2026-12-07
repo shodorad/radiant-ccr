@@ -1,0 +1,8 @@
+Duplicate check: 142 records, 272 fact values, in every state except retired.
+Scope: home_page.radiant-digital and the 73 records it reaches. Result: PASS.
+
+## In scope (fails the check) (0)
+
+## Outside scope (reported) (0)
+
+## Mock records (reported) (0)

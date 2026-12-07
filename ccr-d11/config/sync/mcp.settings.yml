@@ -8,6 +8,7 @@ plugins:
     roles:
       - ccr_rendering_service
       - ccr_generator
+      - ccr_fact_editor
     config: {  }
     tools: {  }
   aif:

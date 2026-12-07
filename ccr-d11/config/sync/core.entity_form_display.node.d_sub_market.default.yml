@@ -29,6 +29,7 @@ dependencies:
     - field.field.node.d_sub_market.field_verified_by
     - field.field.node.d_sub_market.field_verified_on
     - node.type.d_sub_market
+    - workflows.workflow.ccr_editorial
   module:
     - content_moderation
     - datetime

@@ -351,6 +351,22 @@ export function checkPage(page, truth, options = {}) {
         same('stat.qualifier', page.stat.qualifier || '', claim.fields?.claim_qualifier || '', 'qualifier');
       }
     }
+    // Approved messages the assembly references are copied word for word:
+    // headline from the headline message, summary_line from the supporting
+    // statement, each citing its message record.
+    const messages = list(refs.ref_messages).map((key) => record(key)).filter(Boolean);
+    for (const [path, type] of [['headline', 'headline'], ['summary_line', 'supporting_statement']]) {
+      const message = messages.find((m) => m.bundle === 'f_message' && m.fields?.message_type === type);
+      if (!message) {
+        continue;
+      }
+      if ((page[path]?.text ?? '') !== message.fields.message_text) {
+        problems.push(`${path} is "${page[path]?.text ?? ''}"; the assembly's approved ${type.replace('_', ' ')} (${message.key}) is "${message.fields.message_text}". Copy it word for word.`);
+      }
+      else if (!(page[path].sources || []).some((source) => source.ccr_key === message.key)) {
+        problems.push(`${path} copies the approved message; it must cite ${message.key}.`);
+      }
+    }
     (page.clients || []).forEach((client, i) => {
       const r = record(client.ccr_key);
       const clientRecord = r?.bundle === 'f_client_reference' ? record(r.references?.ref_client) : r;
@@ -358,7 +374,7 @@ export function checkPage(page, truth, options = {}) {
         same(`clients[${i}].name`, client.name, clientRecord.title, 'title');
       }
     });
-    row('copied-values', problems, { passed: 'Names, job titles, sub-markets, order, the address and the statistic equal their CCR records.' });
+    row('copied-values', problems, { passed: 'Names, job titles, sub-markets, order, the address, the statistic and the approved messages equal their CCR records.' });
   }
 
   // 4. Figures. Guardrail: approved claims only.

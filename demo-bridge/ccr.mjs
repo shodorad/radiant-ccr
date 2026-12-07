@@ -18,6 +18,12 @@
 //   CCR_URL            default http://ccr-d11.ddev.site
 //   CCR_CLIENT_ID      default rendering-service
 //   CCR_CLIENT_SECRET  required (set with: drush ccr:oauth-clients)
+//   CCR_WRITE_CLIENT_ID      default fact-editor
+//   CCR_WRITE_CLIENT_SECRET  optional. Without it ccr_propose_fact_update and
+//                            ccr_apply_fact_update are refused here. With it,
+//                            those two tools (and only those) sign in as the
+//                            fact-editor client, scope ccr:facts:write. Every
+//                            other call stays on the read-only client.
 
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
@@ -35,6 +41,10 @@ import { loadEnv, logCall } from './local.mjs';
 
 loadEnv();
 const ccr = new CcrClient();
+const FACT_TOOLS = new Set(['ccr_propose_fact_update', 'ccr_apply_fact_update']);
+const writer = process.env.CCR_WRITE_CLIENT_SECRET
+  ? new CcrClient({ clientId: process.env.CCR_WRITE_CLIENT_ID || 'fact-editor', clientSecret: process.env.CCR_WRITE_CLIENT_SECRET })
+  : null;
 
 // stdout carries the protocol; anything for a person goes to stderr.
 const log = (...parts) => console.error('[ccr-bridge]', ...parts);
@@ -70,12 +80,16 @@ for (const [schema, method, logged] of passThrough) {
   server.setRequestHandler(schema, async (request) => {
     const started = Date.now();
     try {
-      const result = await ccr.rpc(method, request.params);
+      const facts = method === 'tools/call' && FACT_TOOLS.has(request.params?.name);
+      if (facts && !writer) {
+        return { content: [{ type: 'text', text: JSON.stringify({ status: 'error', error: 'not_configured', message: 'This bridge has no fact-editor client (CCR_WRITE_CLIENT_SECRET), so it cannot change facts.' }) }], isError: true };
+      }
+      const result = await (facts ? writer : ccr).rpc(method, request.params);
       if (logged) {
         logCall({
           server: 'ccr-d11', client: server.getClientVersion() || null, method,
           name: request.params?.name || request.params?.uri || null,
-          arguments: summarise(request.params?.arguments),
+          arguments: facts ? request.params?.arguments : summarise(request.params?.arguments),
           ok: !result?.isError, ms: Date.now() - started,
         });
       }
@@ -102,4 +116,4 @@ function summarise(args) {
 }
 
 await server.connect(new StdioServerTransport());
-log(`connected; passing calls to ${ccr.url} as ${ccr.clientId}`);
+log(`connected; passing calls to ${ccr.url} as ${ccr.clientId}${writer ? `, fact changes as ${writer.clientId}` : ''}`);

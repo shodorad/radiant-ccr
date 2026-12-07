@@ -153,6 +153,29 @@ Each item needs either Lam's sign-off or a spec update in the same pull request.
       unused. The 16 child market records are retired.
     The alternative is the spec's form with an editor list that shows the
     parent. **Lam to decide.** *Spec update needed: sections 8.3 and 20.*
+19. **Agents can change facts through the MCP (7 Dec 2026).** Spec 14 gives
+    the MCP one write, the rendition log, and spec 13 gives approval to people
+    only. For the home page demo, Shobhit asked for every fact entry to go
+    through the MCP, approved in the same step.
+    - Two tools: `ccr_propose_fact_update` (shows the change, the records that
+      reference the record, and any duplicate; writes nothing) and
+      `ccr_apply_fact_update` (writes and approves). `ccr_api/src/FactWriter.php`.
+    - New permission `apply ccr fact updates`, service role
+      `ccr_fact_editor` (edits domain, fragment, assembly and generation
+      records; holds the submit, approve and revise transitions), scope
+      `ccr:facts:write`, OAuth client `fact-editor`. The read clients cannot
+      change anything.
+    - Apply refuses: no source, no reason, an unknown or protected field (key,
+      owner, verification), a value another record already holds, a text
+      that lists or counts linked records (one fact, one place), and anything
+      that would not pass approval. Nothing is saved on a refusal.
+    - Each change is a revision through draft, in review and approved, as
+      the service account, with a `[fact-change]` JSON log entry (source,
+      reason, who asked). The source goes into `field_source` or the
+      governance notes. A changed fragment is verified by the applying
+      account on the day.
+    The alternative is apply saving a draft that a person approves in the
+    editor. **Lam to decide.** *Spec update needed: sections 13 and 14.*
 
 ## What the 1 Dec 2026 review changed
 

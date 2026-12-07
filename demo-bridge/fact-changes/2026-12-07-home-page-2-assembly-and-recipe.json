@@ -1,0 +1,58 @@
+[
+  {
+    "key": "render_recipe.radiant-digital-home",
+    "changes": {
+      "sections": [
+        "meta_title | The organization's name, then the positioning theme in a few words | d_organization, f_message",
+        "meta_description | The positioning, then the markets served, in one or two sentences | f_message, d_organization, d_market, d_sub_market",
+        "eyebrow | The positioning theme's name, as a short label | f_message",
+        "headline | The assembly's approved headline message, copied word for word | f_message",
+        "summary_line | The assembly's approved supporting statement, copied word for word | f_message",
+        "stat | The assembly's featured claim, copied: figure, statement, qualifier, source link. Left out when the claim is excluded | f_claim, f_metric",
+        "clients | Client names with logo display permission, copied. Left out when the assembly has none | f_client_reference, d_client",
+        "solutions.heading | What the listed solutions are, taken together, as a way customers reach the positioning theme | f_message, d_product_line, d_product, d_solution",
+        "solutions.text | One or two sentences: what kinds of solution are listed and what they work on | f_message, d_product_line, d_product, d_solution",
+        "solutions.items | Name copied. Summary: what it is and who or what it serves, from its own definition only | d_product_line, d_product, d_solution",
+        "enablers.line | A lead-in to the services: what they cover between them, as the other way customers get there | f_message, d_service",
+        "enablers.items | Name copied. Summary: the capabilities the service covers, from its definition | d_service",
+        "markets.heading | Says how many markets and sub-markets there are, or names the markets | d_market, d_sub_market",
+        "markets.text | One or two sentences on who Radiant Digital serves across the markets | d_market, d_sub_market, d_organization",
+        "markets.items | Market name copied. Under each, as segments, the sub-markets whose market is that market: names copied, in assembly order | d_market, d_sub_market",
+        "use_cases.heading | Says the cards are problems its markets face, grouped by market | d_use_case, d_market, d_sub_market, a_home_page",
+        "use_cases.text | One sentence on the kinds of problem listed | d_use_case",
+        "use_cases.items | Name copied; market is the name of the market its sub-market belongs to. Summary: the problem, from the problem statement; promise no solution | d_use_case, d_market, d_sub_market",
+        "leadership.heading | Introduces the people who lead Radiant Digital; makes no claim about them | d_person, d_organization, a_home_page",
+        "leadership.text | One sentence: how many leaders are listed and in which groups | d_person, a_home_page",
+        "leadership.groups | Names and job titles copied, in three groups, in assembly order | d_person",
+        "careers.heading | An invitation to work at Radiant Digital, tied to what it does | d_organization, d_service",
+        "careers.text | One sentence on the kind of work, from the services and markets; state no open roles or benefits | d_organization, d_service, d_market, d_sub_market",
+        "closing | A call to action: invite the reader to start a conversation about where they want to take their organization | f_message, d_organization, d_service, d_market, d_sub_market, d_use_case, d_persona",
+        "address | Headquarters street address, city and region, copied | d_location"
+      ],
+      "instructions": "WHAT THIS RECIPE DOES\nThe home page copy is written new on every run, from the fact records in the context bundle. The one exception is the approved messages the assembly references: they are copied word for word (APPROVED MESSAGES below). Each line of Sections reads: field | what to write | which kinds of record may feed it.\n\nGENERATED FIELDS (meta_title, meta_description, eyebrow, headline, summary_line, every heading, text and line, every summary, closing)\n1. Write the field from the kinds of record its line names, and only from records in the context bundle. State a fact only if a record states it.\n2. List every record you drew on in the field's sources, each with its revision. Do not list a record you did not use. A heading or lead-in cites the records whose facts it states; it need not cite every item of the list it introduces. A heading that states no fact from a record cites the assembly, where its line allows that.\n3. Write in the brand voice record: its archetype, its principles and its style rules. Use none of its prohibited vocabulary.\n4. No figure, percentage, multiplier, amount, ranking or comparison. The one place a statistic may appear is the stat block.\n5. A count (for example \"four markets\") must equal the number of items the page lists.\n6. Name no client. Name a person only in the leadership groups.\n7. Stay within the character limit the website CMS gives for the field. Write it shorter; never cut a sentence off.\n8. Approved messages aside, do not reuse wording from an earlier version of the page, from a design, from the open web or from memory. Two runs from the same facts are expected to differ in wording and to agree on the facts.\n\nAPPROVED MESSAGES (recipe 0.3.0, 7 Dec 2026)\nThe assembly's messages (ref_messages) are approved positioning wording. headline is the message of type headline and summary_line the supporting statement, each copied exactly and citing its own message record. Do not reword them and do not repeat them elsewhere on the page. Other fields may name the positioning theme (ref_theme) and cite it when they do. Lead with the positioning; describe solutions and services as how customers get there, and say what they do, not that the company does digital transformation.\n\nCOPIED FIELDS (names, job titles, sub-markets, the address, the statistic)\nCopy the value exactly as the record gives it. Keep the order the assembly gives.\n\nSECTION ORDER\nThe body sections appear in the order this recipe lists them. Send that order as section_order.\n\nWHAT IS LEFT OUT\nA value that starts with PLACEHOLDER, [MOCK] or [ASSUMED] is never published: for a solution, set its placeholder flag and send no summary. Leave out a section whose records are missing or listed under excluded, and report each omission with the reason the bundle gives. If a field cannot be written from its records, leave the section out and say which fact was missing. A gap is reported, never filled.\n\nTHE READER\nThe primary audience record (d_persona) says who the page is written for. Its goals and pains may shape the headline and the closing; cite it when they do.\n\nNAMES INSIDE A RECORD\nA name that an approved record's own text uses (a platform, a department, a programme) may be written as the record writes it, even when the named thing has no record of its own in the bundle. A department or sector named in a market, sub-market or use case record is a market, not a client.\n\nTRACKLYNK\nTracklynk.ai and Tracklynk Lite are described from their own records only.",
+      "recipe_version": "0.3.0"
+    },
+    "source": {
+      "document": "Home page demo brief, 7 Dec 2026, and specs/home.md in the Radiant-CCR-MCP repo",
+      "location": "Step 3 (page specification) and the messaging rules"
+    },
+    "reason": "Recipe 0.3.0: the page leads with the approved Autonomous Enterprise positioning. headline and summary_line copy the assembly's approved messages; eyebrow, meta and solution and service lead-ins may draw on the positioning theme.",
+    "requested_by": "Shobhit Singh"
+  },
+  {
+    "key": "home_page.radiant-digital",
+    "changes": {
+      "ref_theme": "message.autonomous-enterprise",
+      "ref_messages": [
+        "message.autonomous-enterprise-headline",
+        "message.autonomous-enterprise-supporting"
+      ]
+    },
+    "source": {
+      "document": "Daily Marketing/Design Work Review transcript, 3 Dec 2026 (Assets/throaways/Transcript /Daily Marketing-Design Work Review.md)",
+      "location": "line 35"
+    },
+    "reason": "The home page is built around the approved Autonomous Enterprise positioning: the assembly references the theme and its two approved messages instead of holding any wording itself.",
+    "requested_by": "Shobhit Singh"
+  }
+]

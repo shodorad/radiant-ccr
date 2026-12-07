@@ -1,0 +1,160 @@
+[
+  {
+    "key": "message.autonomous-enterprise",
+    "changes": {
+      "effective_from": "2026-12-03",
+      "usage_rights": [
+        "internal",
+        "sales",
+        "public"
+      ],
+      "allowed_channels": [
+        "channel.corporate-website",
+        "channel.sales-deck"
+      ],
+      "sensitivity": "public",
+      "ai_use": "allowed"
+    },
+    "source": {
+      "document": "Daily Marketing/Design Work Review transcript, 3 Dec 2026 (Assets/throaways/Transcript /Daily Marketing-Design Work Review.md)",
+      "location": "line 17 (approval) and line 35 (positioning slide read aloud by Lam Huynh)",
+      "quote": "Now we got approval for Autonomous Enterprise."
+    },
+    "reason": "The Autonomous Enterprise positioning was approved (announced 3 Dec 2026). It becomes the home page's positioning theme, so it is made effective from the approval date and usable on the corporate website.",
+    "requested_by": "Shobhit Singh"
+  },
+  {
+    "key": "message.autonomous-enterprise-headline",
+    "bundle": "f_message",
+    "create": true,
+    "changes": {
+      "title": "Autonomous Enterprise: where we take our customers",
+      "message_type": "headline",
+      "message_text": "The autonomous enterprise is where we take our customers.",
+      "ref_theme": "message.autonomous-enterprise",
+      "ref_scope_org": "organization.radiant-digital",
+      "priority": 1,
+      "source_type": "internal_analysis",
+      "effective_from": "2026-12-03",
+      "usage_rights": [
+        "internal",
+        "sales",
+        "public"
+      ],
+      "allowed_channels": [
+        "channel.corporate-website",
+        "channel.sales-deck"
+      ],
+      "sensitivity": "public",
+      "ai_use": "allowed",
+      "owning_org": "organization.radiant-digital"
+    },
+    "source": {
+      "document": "Daily Marketing/Design Work Review transcript, 3 Dec 2026 (Assets/throaways/Transcript /Daily Marketing-Design Work Review.md)",
+      "location": "line 35, the positioning slide of Radiant's Go-to-Market Positioning Recommendation deck, read aloud by Lam Huynh",
+      "quote": "The autonomous enterprise is where we take our customers. Our solutions and services are how we get them there faster. Radiant Digital."
+    },
+    "reason": "First sentence of the approved positioning. Stored once so every page that leads with the positioning references it.",
+    "requested_by": "Shobhit Singh"
+  },
+  {
+    "key": "message.autonomous-enterprise-supporting",
+    "bundle": "f_message",
+    "create": true,
+    "changes": {
+      "title": "Autonomous Enterprise: how we get them there",
+      "message_type": "supporting_statement",
+      "message_text": "Our solutions and services are how we get them there faster.",
+      "ref_theme": "message.autonomous-enterprise",
+      "ref_scope_org": "organization.radiant-digital",
+      "priority": 2,
+      "source_type": "internal_analysis",
+      "effective_from": "2026-12-03",
+      "usage_rights": [
+        "internal",
+        "sales",
+        "public"
+      ],
+      "allowed_channels": [
+        "channel.corporate-website",
+        "channel.sales-deck"
+      ],
+      "sensitivity": "public",
+      "ai_use": "allowed",
+      "owning_org": "organization.radiant-digital"
+    },
+    "source": {
+      "document": "Daily Marketing/Design Work Review transcript, 3 Dec 2026 (Assets/throaways/Transcript /Daily Marketing-Design Work Review.md)",
+      "location": "line 35, the positioning slide of Radiant's Go-to-Market Positioning Recommendation deck, read aloud by Lam Huynh",
+      "quote": "The autonomous enterprise is where we take our customers. Our solutions and services are how we get them there faster. Radiant Digital."
+    },
+    "reason": "Second sentence of the approved positioning, kept as its own record because pages use it apart from the first.",
+    "requested_by": "Shobhit Singh"
+  },
+  {
+    "key": "market.federal",
+    "changes": {
+      "definition": "Radiant Digital states that it supports a portfolio of federal agencies spanning defense, civilian and regulatory missions."
+    },
+    "source": {
+      "url": "https://radiant.digital/who-we-are",
+      "document": "radiant.digital snapshot 27 Jul 2026",
+      "location": "who-we-are"
+    },
+    "reason": "One fact, one place: the definition listed the six sub-markets, which are their own records linked to this market. The list is removed; the rest is unchanged.",
+    "requested_by": "Shobhit Singh"
+  },
+  {
+    "key": "market.state-and-local",
+    "changes": {
+      "definition": "Radiant Digital acquired Beacon Systems, Inc. (BeaconGov), which provides technology, engineering and business solutions with a focus on state and local government agencies."
+    },
+    "source": {
+      "url": "https://radiant.digital/beacongov",
+      "document": "radiant.digital snapshot 27 Jul 2026",
+      "location": "beacongov"
+    },
+    "reason": "One fact, one place: the definition listed the three sub-markets, which are their own records. The list is removed; the rest is unchanged.",
+    "requested_by": "Shobhit Singh"
+  },
+  {
+    "key": "market.education",
+    "changes": {
+      "definition": "The Education market covers major education and research institutions operating at significant scale."
+    },
+    "source": {
+      "url": "https://radiant.digital/markets-international-americas",
+      "document": "radiant.digital snapshot 27 Jul 2026",
+      "location": "markets-international-americas",
+      "quote": "The Americas bring together federal, state and local governments, commercial enterprises, and major education and research institutions operating on a significant scale."
+    },
+    "reason": "One fact, one place: the definition listed the two sub-markets and repeated the School Systems sub-market's own definition. Both are removed and replaced by the site's description of the market.",
+    "requested_by": "Shobhit Singh"
+  },
+  {
+    "key": "market.commercial",
+    "changes": {
+      "definition": "Radiant Digital states that it works with large Fortune 500 companies and middle-market clients."
+    },
+    "source": {
+      "url": "https://radiant.digital/who-we-are",
+      "document": "radiant.digital snapshot 27 Jul 2026",
+      "location": "who-we-are"
+    },
+    "reason": "One fact, one place: the definition listed the five sub-markets, which are their own records. The list is removed; the rest is unchanged.",
+    "requested_by": "Shobhit Singh"
+  },
+  {
+    "key": "organization.radiant-digital",
+    "changes": {
+      "definition": "Digital transformation and applied AI services company."
+    },
+    "source": {
+      "url": "https://radiant.digital/who-we-are",
+      "document": "radiant.digital snapshot 27 Jul 2026",
+      "location": "who-we-are"
+    },
+    "reason": "One fact, one place: the definition restated the headquarters (ref_hq), the office countries (ref_locations), the four markets and the count of service areas, all held by their own records. What the company is stays, as the site states it.",
+    "requested_by": "Shobhit Singh"
+  }
+]

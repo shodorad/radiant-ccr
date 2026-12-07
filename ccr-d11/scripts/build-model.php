@@ -714,6 +714,7 @@ $scopes = [
   'ccr_generator' => ['ccr:generate', 'Generate deliverables in Claude Desktop: read approved content and skills, write renditions.', 'role', ['role' => 'ccr_generator']],
   'ccr_rendition_write' => ['ccr:rendition:write', 'Write rendition records.', 'permission', ['permission' => 'create ccr_rendition']],
   'ccr_restricted' => ['ccr:restricted', 'Read records with restricted sensitivity. Federal deliverables only.', 'permission', ['permission' => 'access ccr restricted content']],
+  'ccr_facts_write' => ['ccr:facts:write', 'Change facts through ccr_propose_fact_update and ccr_apply_fact_update, with a source, and approve the change.', 'role', ['role' => 'ccr_fact_editor']],
   'ccr_read_public' => ['ccr:read:public', 'Read approved content with public usage rights only.', 'role', ['role' => 'ccr_channel_reader']],
 ];
 foreach ($scopes as $id => [$name, $description, $granularity, $granularityConfig]) {
@@ -737,7 +738,7 @@ if (\Drupal::moduleHandler()->moduleExists('ccr_mcp')) {
   foreach (array_keys(\Drupal::service('plugin.manager.mcp')->getDefinitions()) as $pid) {
     $plugins[$pid] = [
       'enabled' => $pid === 'ccr',
-      'roles' => $pid === 'ccr' ? ['ccr_rendering_service', 'ccr_generator'] : [],
+      'roles' => $pid === 'ccr' ? ['ccr_rendering_service', 'ccr_generator', 'ccr_fact_editor'] : [],
       'config' => [],
       'tools' => [],
     ];

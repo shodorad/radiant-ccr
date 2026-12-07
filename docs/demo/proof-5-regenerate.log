@@ -1,0 +1,13 @@
+[  0s] 1. Spec loaded: specs/home.md v1.0, 25 sections, 6 messaging rules, 6 banned phrases.
+[  1s] 2. Facts pulled through the CCR MCP: home_page.radiant-digital rev 1017, 66 records resolved, 7 withheld by governance, recipe render_recipe.radiant-digital-home v0.3.0. Page model from the site MCP.
+[  1s]    gap: stat: no approved record: claim.telecom-service-capacity is withheld (failed test: state)
+[  1s]    gap: clients: the CCR holds no approved f_client_reference or d_client for this page
+[  1s] 3. Writing (attempt 1 of 3)...
+[315s]    written by claude-opus-5-5 in 314s.
+[315s] 4. Trace and spec checks: 46 factual sentences, 0 problems.
+[334s]    fact judge (claude-opus-5-5): 46 of 46 factual sentences supported by the values they cite.
+[335s] 5. site_check_home_page: would_publish (11 checks passed, 1 not applicable or for review).
+[335s]    traceability: 46 of 46 factual sentences traced to CCR records, 57 copied values, 1 non-factual sentences, 0 unsourced claims.
+[345s] 6. Published to the preview site: http://localhost:3010/ (review notes: http://localhost:3010/?notes=1).
+[346s]    rendition logged in the CCR: #12
+[346s] Done. Page, traceability map and gaps: /Users/shobhit/Downloads/Assets/Radiant-CCR-MCP/Radiant-CCR-MCP/demo-bridge/generated/home/2026-12-07T13-24-24-711Z

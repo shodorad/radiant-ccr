@@ -43,4 +43,15 @@ Lam's test (1 Dec 2026): the page copy is generated from CCR facts and written r
 - **Site chrome is not CCR content.** Navigation, button labels and images live in `site-web/lib/chrome.ts`.
 - `site-web/app/globals.css` is the designer's stylesheet, unchanged. Additions go in `app/site.css`.
 
-Checks: `cd demo-bridge && npm test` (39), `node rehearse.mjs` and `node check-no-preview.mjs` with both DDEV projects running; `cd ccr-d11 && node scripts/verify-evidence.mjs`.
+Checks: `cd demo-bridge && npm test` (48), `node rehearse.mjs` and `node check-no-preview.mjs` with both DDEV projects running; `cd ccr-d11 && node scripts/verify-evidence.mjs`.
+
+## One-action generation and fact changes (7 Dec 2026)
+
+`npm run generate-page -- home` (in `demo-bridge/`) turns `specs/home.md` plus CCR facts into a checked page on the preview site. Start with `docs/home-page-demo.md`.
+
+- **Facts change only through the MCP.** `ccr_propose_fact_update` / `ccr_apply_fact_update` (`ccr_api/src/FactWriter.php`), driven by `demo-bridge/facts.mjs`. Never edit the database or re-seed to change a fact. Every change carries a source and a reason and is a `[fact-change]` revision.
+- **`load-homepage.sh` overwrites MCP changes.** After a reload, re-apply `demo-bridge/fact-changes/2026-12-07-*.json` in order with `node facts.mjs apply`.
+- **One fact, one place.** `ccr-d11/scripts/check-duplicates.php` must pass for the home page scope. Apply refuses a value another record holds and a text that lists or counts linked records.
+- **Every sentence traces to a CCR record and field.** Don't loosen `trace-check.mjs`, the fact judge or the spec's "Draws on" column to get a run through; fix the facts or the spec, and say so.
+- **Preview only.** `generate-page` and `reset-site.mjs` refuse a site that is not local (`preview.mjs`). Never point them at the live site.
+- **The headline and summary line copy approved messages** (`message.autonomous-enterprise-headline`, `-supporting`); recipe 0.3.0 and the publish check enforce it.

@@ -25,7 +25,7 @@ foreach (glob("$configDir/*.yml") as $old) {
   unlink($old);
 }
 
-$roles = ['ccr_admin', 'content_architect', 'content_editor', 'sme_verifier', 'approver', 'generation_editor', 'ccr_rendering_service', 'ccr_channel_reader', 'ccr_generator'];
+$roles = ['ccr_admin', 'content_architect', 'content_editor', 'sme_verifier', 'approver', 'generation_editor', 'ccr_rendering_service', 'ccr_channel_reader', 'ccr_generator', 'ccr_fact_editor'];
 $patterns = [
   '/^node\.type\.[dfag]_/',
   '/^field\.storage\.node\.field_/',
