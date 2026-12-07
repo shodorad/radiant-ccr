@@ -31,7 +31,20 @@ export type HomePage = Sourced & {
   omitted: { section: string; reason: string }[];
   notes: string;
   sources: { field: string; ccrKey: string; ccrRevision: string }[];
+  /** The body sections in the order the render recipe gave. */
+  sectionOrder: SectionId[];
+  /** The render recipe the page was written to. */
+  recipe: { ccrKey: string; ccrRevision: string; version: string } | null;
+  /** What the publish server checked before it wrote the page. */
+  checks: { id: string; status: string; detail: string }[];
+  /** The MCP client that asked for the publish, as the publish server saw it. */
+  publishedBy: string;
+  /** The model, as the model reported it. */
+  generatedBy: string;
 };
+
+export const SECTION_IDS = ["solutions", "markets", "use_cases", "leadership", "careers"] as const;
+export type SectionId = (typeof SECTION_IDS)[number];
 
 type Attributes = Record<string, unknown>;
 type Resource = { id: string; attributes: Attributes; relationships?: Record<string, { data: { id: string }[] | null }> };
@@ -115,5 +128,27 @@ export async function getHomePage(): Promise<HomePage | null> {
       const [field, ccrKey, ccrRevision] = split(line);
       return { field, ccrKey, ccrRevision };
     }),
+    sectionOrder: sectionOrder(list(a, "field_section_order")),
+    recipe: recipe(text(a, "field_recipe")),
+    checks: list(a, "field_checks").map((line) => {
+      const [id, status, ...detail] = split(line);
+      return { id, status, detail: detail.join(" | ") };
+    }),
+    publishedBy: text(a, "field_published_by"),
+    generatedBy: text(a, "field_generated_by"),
   };
+}
+
+/** The order the CMS holds, then any section it does not name, in the default order. */
+function sectionOrder(stored: string[]): SectionId[] {
+  const known = stored.filter((id): id is SectionId => (SECTION_IDS as readonly string[]).includes(id));
+  return [...known, ...SECTION_IDS.filter((id) => !known.includes(id))];
+}
+
+function recipe(line: string): HomePage["recipe"] {
+  if (!line) {
+    return null;
+  }
+  const [ccrKey, ccrRevision, version] = line.split(" | ");
+  return { ccrKey, ccrRevision, version: version ?? "" };
 }

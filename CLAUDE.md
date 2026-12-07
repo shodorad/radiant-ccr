@@ -24,16 +24,23 @@ Checks: `cd mcp && npm test` (17), `cd renderer && npm test` (50).
 - **Every governed read needs a channel and a use.** The filter is `ccr_governance` (query and entity access). Don't add a read path that skips `GovernanceContext::open()`.
 - **Seed only what a source states.** Unsupplied records are `PLACEHOLDER` with AI use prohibited; nothing seeds as approved.
 
-Checks: `cd ccr-d11 && ddev exec ./vendor/bin/phpunit -c phpunit.ccr.xml` (40). Fresh build: `./scripts/rebuild.sh`.
+Checks: `cd ccr-d11 && ddev exec ./vendor/bin/phpunit -c phpunit.ccr.xml` (42, about 9 minutes). Fresh build: `./scripts/rebuild.sh`.
 
-## Home page chain (built 30 Nov 2026 for the 1 Dec demo)
+## Home page chain (built 30 Nov 2026, reworked 2 Dec 2026)
 
-CCR to website, home page only: `ccr-d11` (content and page spec) → `demo-bridge/` (two local MCP servers for Claude Desktop) → `site-cms/` (a second, plain headless Drupal 11, DDEV project `radiant-site`) → `site-web/` (Next.js, http://localhost:3010). Start with `demo-bridge/README.md`.
+CCR to website, home page only: `ccr-d11` (facts and generation rules) → `demo-bridge/` (two local MCP servers for Claude Desktop) → `site-cms/` (a second, plain headless Drupal 11, DDEV project `radiant-site`) → `site-web/` (Next.js, http://localhost:3010). Start with `demo-bridge/README.md`, then `ccr-d11/homepage/README.md`.
 
-- **The front end reads the website CMS only, never the CCR.** The CCR is the generation layer and the raw data.
-- **Home page content is local and unapproved by any owner.** It lives in `ccr-d11/homepage/` (from the design preview), loaded and approved by `./scripts/load-homepage.sh`. It never goes into `seed/`. Read `ccr-d11/homepage/README.md` before changing it.
-- **Every published item carries its CCR key and revision.** `demo-bridge/site-cms.mjs` refuses anything without them, and anything that starts with `PLACEHOLDER`, `[MOCK]` or `[ASSUMED]`.
+Lam's test (1 Dec 2026): the page copy is generated from CCR facts and written rules, to the shape of the CMS template, without the mockups. Every rule below protects that.
+
+- **Sub-markets are their own type** (`d_sub_market`, added 2 Dec 2026 at the user's request; a departure from the spec, which uses a parent market). In the published page they are a market's `segments`.
+- **The CCR holds facts, not page copy.** `ccr-d11/homepage/` records are restated from a source and carry the quote in `_evidence`; `node scripts/verify-evidence.mjs` must pass. Never put the design preview's wording, or its address, in a record a channel can retrieve. `demo-bridge/check-no-preview.mjs` must pass.
+- **Nothing is invented to fill a field.** An empty field is a gap, reported by `scripts/fact-coverage.php`. Figures stay in draft until an owner supplies the method.
+- **The render recipe is the generation rule set**: one `field | what to write | source bundles` line per page field. Character limits belong to the website CMS (`demo-bridge/site-cms.mjs`), not the CCR.
+- **Every generated text lists every CCR record it was written from**, and the publish server checks the page against the CCR before it writes (`demo-bridge/checks.mjs`). Don't weaken a check to get a page through, and don't report a guardrail as passed that was not tested.
+- **`rehearse.mjs` is a chain check with no model.** It writes nothing without `--publish`. Never present its output as generated content: that is what went wrong on 1 Dec.
+- **The front end reads the website CMS only, never the CCR.** The publish server reads the CCR only to check.
+- **Home page content is local and unapproved by any owner.** It never goes into `seed/`.
 - **Site chrome is not CCR content.** Navigation, button labels and images live in `site-web/lib/chrome.ts`.
 - `site-web/app/globals.css` is the designer's stylesheet, unchanged. Additions go in `app/site.css`.
 
-Checks: `cd demo-bridge && npm test` (8), then `node rehearse.mjs --dry-run` with both DDEV projects running.
+Checks: `cd demo-bridge && npm test` (39), `node rehearse.mjs` and `node check-no-preview.mjs` with both DDEV projects running; `cd ccr-d11 && node scripts/verify-evidence.mjs`.

@@ -26,6 +26,6 @@
       "channel.corporate-website"
     ],
     "field_ai_use": "allowed",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Name and definition are the CCR's (spec), not the preview's. Lifecycle stage \"pilot\" is assumed; it is required and no source states it."
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). No owner or SME has verified it. Name and definition are the spec's. Its one feature record is a placeholder and no public source read describes the product, so features, use cases and pricing are gaps. Lifecycle stage \"pilot\" is assumed."
   }
 ]

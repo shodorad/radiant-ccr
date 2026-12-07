@@ -19,8 +19,8 @@ field_name: field_ref_theme
 entity_type: node
 bundle: a_home_page
 label: 'Positioning theme'
-description: 'Positioning theme.'
-required: true
+description: 'Optional on a home page. Fill it only when approved wording is to be reused on the page.'
+required: false
 translatable: true
 default_value: {  }
 default_value_callback: ''

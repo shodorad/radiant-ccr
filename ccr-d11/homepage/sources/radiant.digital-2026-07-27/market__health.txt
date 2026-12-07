@@ -1,0 +1,83 @@
+https://radiant.digital/market/health
+Health
+
+[rd-005] ## Digital Strategy and Experience
+Discover improved customer experience, productivity, and ROI.
+
+[rd-006] ## Cloud Transformation
+Scalable, secure, and agile cloud infrastructure is taking the industry by storm.
+
+[rd-007] ## Analytics, Data Science and AI
+Envisage a steady stream of insights through transparent, accessible data.
+
+[rd-010] ## Sales Accelerator
+Driving sales growth through Conversion Rate Optimization (CRO).
+
+[rd-025] ## Meet the leaders who trust Radiant with their transformation journey.
+Application Modernization for Navy Federal Credit Union (NFCU)
+
+[rd-035] ## World Class Customers
+We have a variety of global partners we work with to help them achieve digital transformation.
+
+[rd-246] ## Protecting HHS Beneficiaries
+Growth is often met with resistance in the form of hurdles from cultural to financial, and organizational barriers.
+
+[rd-275] ## Health
+Digital transformation in healthcare is delivering a culture of innovation and change.
+
+[rd-276] ## We’re With You For The Long Haul
+We partner with our customers to overcome healthcare challenges and create powerful patients experiences through technological innovation. The $12 trillion global health industry is rapidly transforming. While these advancements promote preventive care and patient-centric approaches, the sector faces challenges such as cybersecurity threats, rising costs, health disparities, and the need for regulatory compliance and modernization of legacy systems.
+
+[rd-277] ## We’re With You For The Long Haul
+Balancing innovation with the need to resolve outdated technology, and funding for public health initiatives, is crucial as the industry shifts toward value-based care.
+
+[rd-278] ## We’re With You For The Long Haul
+Overcome obstacles to implementing integration of digital technologies, data analytics, and innovative processes to ensure the survival of hospitals and healthcare facilities.
+
+[rd-279] ## Outdated Technology
+Many healthcare organizations still depend on legacy medical devices, and this reliance creates vulnerabilities to cyber threats.
+
+[rd-280] ## Integration Issues
+Integrating new technologies with existing legacy systems poses significant challenges such as hindering the seamless flow of information.
+
+[rd-281] ## Inefficient Data Management
+The healthcare sector generates a vast amount of patient data daily; however, the management and analysis of this data is often inefficient, leading to missed opportunities.
+
+[rd-282] ## Patient Experience
+Globally, 3 in 5 people say their healthcare systems are overstretched, with inefficient processes and outdated systems leading to longer wait times for diagnoses and treatment.
+
+[rd-283] ## Organizational Barriers
+Fragmentation of Services and Resistance to Change: Healthcare systems often operate in silos, leading to poor communication and coordination among providers.
+
+[rd-284] ## Financial Barriers
+Funding Limitations and Insurance Complexity: Insufficient funding for public health initiatives and preventive care restricts access to essential services, while the intricate nature of insurance plans creates confusion for patients and providers, often resulting in delayed care or financial strain.
+
+[rd-285] ## Technological Barriers
+Interoperability Issues and Cybersecurity Risks: Many electronic health record (EHR) systems are incompatible, complicating data sharing and care coordination.
+
+[rd-286] ## Operational Barriers
+Workforce Shortages and Inefficient Processes: Shortage of healthcare professionals, particularly in rural areas, limits care availability and increases the workload on existing staff.
+
+[rd-287] ## Cultural Barriers
+Health Literacy: Low health literacy among certain socio-economic groups, and patients, hinders their ability to navigate the healthcare system effectively, understand treatment options, and engage in their own care, ultimately impacting health outcomes.
+
+[rd-288] ## Cultural Barriers
+Enhance the delivery of healthcare services through advanced research, actionable insights, and dynamic software development to optimize patient care.
+
+[rd-289] ## Enhanced Patient Care Quality
+Improved integration of digital health technologies leads to better monitoring and treatment options, resulting in higher patient satisfaction and health outcomes.
+
+[rd-290] ## Streamlined Operational Efficiency
+Optimized workflows and processes reduce administrative burdens, allowing healthcare providers to focus more on patient care and less on paperwork.
+
+[rd-291] ## Data-Driven Clinical Decisions
+Access to real-time data analytics empowers healthcare professionals to make informed decisions, improving diagnosis accuracy and treatment plans.
+
+[rd-292] ## Improved Interdisciplinary Collaboration
+Enhanced communication tools facilitate collaboration among healthcare teams, promoting coordinated care and reducing treatment delays.
+
+[rd-293] ## Increased Compliance with Regulations
+Robust compliance management systems ensure adherence to healthcare regulations and standards, minimizing risks and enhancing patient safety.
+
+[rd-294] ## Effective Change Management in Healthcare Settings
+Comprehensive change management strategies support staff adaptation to new technologies and processes, fostering a culture of continuous improvement and innovation.

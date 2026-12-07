@@ -9,14 +9,87 @@
       "metric.telecom-service-capacity"
     ],
     "field_claim_qualifier": "Fortune 15 telecom",
+    "field_source": [
+      "https://radiant.digital/scaling-telecom-service-capacity-5x-intelligent-automation"
+    ],
+    "field_source_type": "public_record",
     "_approve": false,
-    "_reason": "The preview shows \"5×\" service capacity for a Fortune 15 telecom and cites a \"published case study\" with no link. A metric needs a source link and a method before it can be approved, so the statistic stays in draft. Supporting line in the preview: \"Repetitive service work came off the queue, so the same team could handle five times the volume.\"",
+    "_reason": "The designer's preview shows \"5×\" service capacity for a Fortune 15 telecom. The published case study (source link, read 2 Dec 2026) carries \"5x\" in its title only: its body states a 50% increase in monthly ticket processing capacity and 10x faster processing speed, and gives no baseline, period or method for 5x. A metric needs a method before approval, so the statistic stays in draft and the page states no figure.",
     "field_owning_org": "organization.radiant-digital",
     "field_owner": "admin",
     "field_usage_rights": [
       "internal"
     ],
     "field_sensitivity": "internal",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, left in draft (homepage/README.md): The preview shows \"5×\" service capacity for a Fortune 15 telecom and cites a \"published case study\" with no link. A metric needs a source link and a method before it can be approved, so the statistic stays in draft. Supporting line in the preview: \"Repetitive service work came off the queue, so the same team could handle five times the volume.\""
+    "field_governance_notes": "LOCAL DEMO CONTENT, left in draft (homepage/README.md): The designer's preview shows \"5×\" service capacity for a Fortune 15 telecom. The published case study (source link, read 2 Dec 2026) carries \"5x\" in its title only: its body states a 50% increase in monthly ticket processing capacity and 10x faster processing speed, and gives no baseline, period or method for 5x. A metric needs a method before approval, so the statistic stays in draft and the page states no figure.",
+    "_evidence": [
+      {
+        "supports": "client description",
+        "file": null,
+        "quote": "A large Fortune 15 telecom client required a secure, scalable, and intelligent platform"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "claim.telecom-monthly-ticket-capacity",
+    "title": "Telecom monthly ticket capacity, 50%",
+    "field_claim_statement": "50% increase in monthly ticket processing capacity",
+    "field_claim_type": "performance",
+    "field_ref_subject_org": "organization.radiant-digital",
+    "field_ref_metrics": [
+      "metric.telecom-monthly-ticket-capacity"
+    ],
+    "field_claim_qualifier": "Fortune 15 telecom client",
+    "field_source": [
+      "https://radiant.digital/scaling-telecom-service-capacity-5x-intelligent-automation"
+    ],
+    "field_source_type": "public_record",
+    "_approve": false,
+    "_reason": "Stated in the body of the published case study (source link, read 2 Dec 2026), with no baseline, period or method. A metric needs a method and an SME verification before approval. Approving this claim, with a method, and making it the home page's featured claim puts it on the page.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "LOCAL DEMO CONTENT, left in draft (homepage/README.md): Stated in the body of the published case study (source link, read 2 Dec 2026), with no baseline, period or method. A metric needs a method and an SME verification before approval. Approving this claim, with a method, and making it the home page's featured claim puts it on the page.",
+    "_evidence": [
+      {
+        "supports": "statement",
+        "file": null,
+        "quote": "50% increase in monthly ticket processing capacity"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "claim.industrial-iot-feature-launch-time",
+    "title": "Industrial IoT feature launch time, 60%",
+    "field_claim_statement": "60% reduction in new feature launch time",
+    "field_claim_type": "performance",
+    "field_ref_subject_org": "organization.radiant-digital",
+    "field_ref_metrics": [
+      "metric.industrial-iot-feature-launch-time"
+    ],
+    "field_claim_qualifier": "Industrial IoT client",
+    "field_source": [
+      "https://radiant.digital/advancing-industrial-iot-ai-accelerated-product-delivery"
+    ],
+    "field_source_type": "public_record",
+    "_approve": false,
+    "_reason": "Stated in the published case study (source link, read 2 Dec 2026), which gives the development cycle before and after. No SME has verified it and the method field is empty. The client described is an industrial IoT company supported by Radiant Digital; check brand separation before use.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "LOCAL DEMO CONTENT, left in draft (homepage/README.md): Stated in the published case study (source link, read 2 Dec 2026), which gives the development cycle before and after. No SME has verified it and the method field is empty. The client described is an industrial IoT company supported by Radiant Digital; check brand separation before use.",
+    "_evidence": [
+      {
+        "supports": "statement",
+        "file": null,
+        "quote": "60% reduction in new feature launch time"
+      }
+    ]
   }
 ]

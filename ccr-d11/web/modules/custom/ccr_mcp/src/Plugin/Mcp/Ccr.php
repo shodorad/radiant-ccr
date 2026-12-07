@@ -89,6 +89,7 @@ final class Ccr extends McpPluginBase {
         inputSchema: ['type' => 'object', 'properties' => [
           'assembly_key' => ['type' => 'string', 'description' => 'Stable key of the assembly, for example company_overview.radiant-digital.'],
           'persona_key' => ['type' => 'string', 'description' => 'Optional d_persona key to write for.'],
+          'recipe_key' => ['type' => 'string', 'description' => 'Optional g_render_recipe key, when the assembly has more than one recipe on the channel. Without it the default recipe is returned.'],
         ] + $channelUse, 'required' => ['assembly_key', 'channel', 'use']],
         annotations: $readOnly,
       ),
@@ -185,8 +186,17 @@ final class Ccr extends McpPluginBase {
 
   private function governed(string $toolId, array $args): array {
     $this->context->open('mcp', $args['channel'] ?? NULL, $args['use'] ?? NULL);
+    // A missing argument is an error, never an empty answer: a model that
+    // misnames scope_key must not carry on believing there are no rules.
+    $required = ['get_context_bundle' => 'assembly_key', 'get_record' => 'key', 'list_claims' => 'subject_key', 'get_generation_rules' => 'scope_key'];
+    if (isset($required[$toolId]) && trim((string) ($args[$required[$toolId]] ?? '')) === '') {
+      return ['status' => 'error', 'error' => 'missing_argument', 'message' => "The argument {$required[$toolId]} is required. Arguments received: " . (implode(', ', array_keys($args)) ?: 'none') . '.'];
+    }
+    if ($toolId === 'get_generation_rules' && !$this->lookup->load((string) $args['scope_key'])) {
+      return ['status' => 'error', 'error' => 'not_found', 'message' => "No organization, product line or product with key {$args['scope_key']}."];
+    }
     return match ($toolId) {
-      'get_context_bundle' => $this->contextBundle->build((string) ($args['assembly_key'] ?? ''), $args['persona_key'] ?? NULL),
+      'get_context_bundle' => $this->contextBundle->build((string) ($args['assembly_key'] ?? ''), $args['persona_key'] ?? NULL, $args['recipe_key'] ?? NULL),
       'get_record' => $this->getRecord((string) ($args['key'] ?? ''), $args['bundle'] ?? NULL),
       'search' => $this->search->search((string) ($args['query'] ?? ''), (array) ($args['bundles'] ?? []), (array) ($args['markets'] ?? []), (array) ($args['products'] ?? [])),
       'list_claims' => $this->claims->forSubject((string) ($args['subject_key'] ?? '')),

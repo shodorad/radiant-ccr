@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.storage.node.field_ref_markets
     - node.type.d_market
+    - node.type.d_sub_market
     - node.type.d_use_case
   module:
     - ccr_governance
@@ -18,7 +19,7 @@ field_name: field_ref_markets
 entity_type: node
 bundle: d_use_case
 label: Markets
-description: Markets.
+description: 'Markets or sub-markets that face the problem.'
 required: true
 translatable: true
 default_value: {  }
@@ -28,6 +29,7 @@ settings:
   handler_settings:
     target_bundles:
       d_market: d_market
+      d_sub_market: d_sub_market
     sort:
       field: title
       direction: ASC

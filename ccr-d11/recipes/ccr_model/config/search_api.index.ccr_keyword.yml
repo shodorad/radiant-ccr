@@ -309,6 +309,7 @@ datasource_settings:
         - d_product_line
         - d_service
         - d_solution
+        - d_sub_market
         - d_use_case
         - f_claim
         - f_client_reference

@@ -3,7 +3,10 @@
     "field_ccr_key": "service.digital-strategy-and-experience",
     "title": "Digital Strategy and Experience",
     "field_ref_service_family": "service_family.enabler",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_definition": "Covers enterprise UX, CX and UX research, CX design, employee experience (EX), service design, digital communications, digital strategy, conversion rate optimization (CRO) and plain language.",
+    "field_source": [
+      "https://radiant.digital/service/digital-strategy-and-experience"
+    ],
     "field_owning_org": "organization.radiant-digital",
     "field_owner": "admin",
     "field_usage_rights": [
@@ -12,18 +15,68 @@
       "public"
     ],
     "field_sensitivity": "public",
-    "field_definition": "Better customer experience, productivity and return.",
     "field_allowed_channels": [
       "channel.sales-deck",
       "channel.corporate-website"
     ],
-    "field_ai_use": "allowed"
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The definition lists the capabilities the service page names; Marketing still owes the approved factual definition (seed note).",
+    "_evidence": [
+      {
+        "supports": "enterprise UX",
+        "file": "service__digital-strategy-and-experience.txt",
+        "quote": "Enterprise UX focuses on designing seamless, intuitive experiences for large-scale business applications."
+      },
+      {
+        "supports": "CX and UX research",
+        "file": "service__digital-strategy-and-experience.txt",
+        "quote": "CX/UX Research is essential for gaining deep insights into user behaviors, needs, and pain points."
+      },
+      {
+        "supports": "CX design",
+        "file": "service__digital-strategy-and-experience.txt",
+        "quote": "CX Design focuses on creating compelling, user-centered designs"
+      },
+      {
+        "supports": "employee experience",
+        "file": "service__digital-strategy-and-experience.txt",
+        "quote": "Employee Experience (EX) is about creating a positive, productive work environment"
+      },
+      {
+        "supports": "service design",
+        "file": "service__digital-strategy-and-experience.txt",
+        "quote": "Service Design involves creating holistic, user-centered service experiences"
+      },
+      {
+        "supports": "digital communications",
+        "file": "service__digital-strategy-and-experience.txt",
+        "quote": "Digital Communications is about crafting and delivering clear, impactful messages across digital channels."
+      },
+      {
+        "supports": "digital strategy",
+        "file": "service__digital-strategy-and-experience.txt",
+        "quote": "This capability focuses on developing comprehensive strategies that align digital initiatives with business goals"
+      },
+      {
+        "supports": "conversion rate optimization",
+        "file": "service__digital-strategy-and-experience.txt",
+        "quote": "Conversion Rate Optimization (CRO) focuses on improving the effectiveness of your digital touchpoints"
+      },
+      {
+        "supports": "plain language",
+        "file": "service__digital-strategy-and-experience.txt",
+        "quote": "Plain Language is about making complex information clear and accessible."
+      }
+    ]
   },
   {
     "field_ccr_key": "service.product-development-and-integration",
     "title": "Product Development and Integration",
     "field_ref_service_family": "service_family.enabler",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_definition": "Covers system modernization of legacy systems, robotic process automation (RPA) of repetitive tasks, development and integration of digital platforms, and platform development.",
+    "field_source": [
+      "https://radiant.digital/service/product-development-and-integration"
+    ],
     "field_owning_org": "organization.radiant-digital",
     "field_owner": "admin",
     "field_usage_rights": [
@@ -32,18 +85,43 @@
       "public"
     ],
     "field_sensitivity": "public",
-    "field_definition": "Products delivered at the speed of change.",
     "field_allowed_channels": [
       "channel.sales-deck",
       "channel.corporate-website"
     ],
-    "field_ai_use": "allowed"
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The definition lists the capabilities the service page names; Marketing still owes the approved factual definition (seed note).",
+    "_evidence": [
+      {
+        "supports": "system modernization",
+        "file": "service__product-development-and-integration.txt",
+        "quote": "With System Modernization, we upgrade outdated systems to be compatible with modern technologies"
+      },
+      {
+        "supports": "RPA",
+        "file": "service__product-development-and-integration.txt",
+        "quote": "RPA focuses on automating routine, repetitive tasks"
+      },
+      {
+        "supports": "development and integration",
+        "file": "service__product-development-and-integration.txt",
+        "quote": "Development and Integration services ensure that your digital platforms work together harmoniously."
+      },
+      {
+        "supports": "platform development",
+        "file": "service__product-development-and-integration.txt",
+        "quote": "Platform Development involves creating robust, scalable platforms"
+      }
+    ]
   },
   {
     "field_ccr_key": "service.cloud-transformation",
     "title": "Cloud Transformation",
     "field_ref_service_family": "service_family.enabler",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_definition": "Covers cloud and infrastructure transformation, cloud migration of existing digital assets, services and applications, cloud computing, and hybrid cloud, which combines on-premises infrastructure with cloud services.",
+    "field_source": [
+      "https://radiant.digital/service/cloud-transformation"
+    ],
     "field_owning_org": "organization.radiant-digital",
     "field_owner": "admin",
     "field_usage_rights": [
@@ -52,18 +130,43 @@
       "public"
     ],
     "field_sensitivity": "public",
-    "field_definition": "Scalable, secure and agile cloud infrastructure.",
     "field_allowed_channels": [
       "channel.sales-deck",
       "channel.corporate-website"
     ],
-    "field_ai_use": "allowed"
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The definition lists the capabilities the service page names; Marketing still owes the approved factual definition (seed note).",
+    "_evidence": [
+      {
+        "supports": "cloud and infrastructure transformation",
+        "file": "service__cloud-transformation.txt",
+        "quote": "Our Cloud and Infrastructure Transformation services"
+      },
+      {
+        "supports": "cloud migration",
+        "file": "service__cloud-transformation.txt",
+        "quote": "Cloud Migration involves moving your existing digital assets, services, and applications to a cloud environment."
+      },
+      {
+        "supports": "cloud computing",
+        "file": "service__cloud-transformation.txt",
+        "quote": "Cloud Computing allows businesses to leverage vast computing resources on-demand"
+      },
+      {
+        "supports": "hybrid cloud",
+        "file": "service__cloud-transformation.txt",
+        "quote": "combining on-premises infrastructure with cloud services"
+      }
+    ]
   },
   {
     "field_ccr_key": "service.analytics-data-science",
     "title": "Analytics, Data Science",
     "field_ref_service_family": "service_family.enabler",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_definition": "Covers data engineering (the architecture, pipelines and systems that collect, store and analyze data), business intelligence (data visualization, reporting and analysis tools) and AI adoption (integrating artificial intelligence into business processes).",
+    "field_source": [
+      "https://radiant.digital/service/analytics-data-science-and-ai"
+    ],
     "field_owning_org": "organization.radiant-digital",
     "field_owner": "admin",
     "field_usage_rights": [
@@ -72,18 +175,43 @@
       "public"
     ],
     "field_sensitivity": "public",
-    "field_definition": "A steady stream of insight from transparent, accessible data.",
     "field_allowed_channels": [
       "channel.sales-deck",
       "channel.corporate-website"
     ],
-    "field_ai_use": "allowed"
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The definition lists the capabilities the service page names; Marketing still owes the approved factual definition (seed note). radiant.digital names this service \"Analytics, Data Science and AI\"; the CCR title follows the spec. Lam to decide.",
+    "_evidence": [
+      {
+        "supports": "data engineering",
+        "file": "service__analytics-data-science-and-ai.txt",
+        "quote": "Data Engineering involves creating the architecture and systems that enable businesses to collect, store, and analyze data efficiently."
+      },
+      {
+        "supports": "data pipelines",
+        "file": "service__analytics-data-science-and-ai.txt",
+        "quote": "Through Data Engineering and Platforms, we build robust data pipelines"
+      },
+      {
+        "supports": "business intelligence",
+        "file": "service__analytics-data-science-and-ai.txt",
+        "quote": "This capability includes data visualization, reporting, and analysis tools"
+      },
+      {
+        "supports": "AI adoption",
+        "file": "service__analytics-data-science-and-ai.txt",
+        "quote": "AI Adoption involves integrating artificial intelligence into your business processes"
+      }
+    ]
   },
   {
     "field_ccr_key": "service.organizational-transformation",
     "title": "Organizational Transformation",
     "field_ref_service_family": "service_family.enabler",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_definition": "Covers change management, knowledge management, training and development through eLearning and instructor-led courses, and program management across multiple projects.",
+    "field_source": [
+      "https://radiant.digital/service/organizational-transformation"
+    ],
     "field_owning_org": "organization.radiant-digital",
     "field_owner": "admin",
     "field_usage_rights": [
@@ -92,18 +220,43 @@
       "public"
     ],
     "field_sensitivity": "public",
-    "field_definition": "Upskill, motivate and inspire your workforce.",
     "field_allowed_channels": [
       "channel.sales-deck",
       "channel.corporate-website"
     ],
-    "field_ai_use": "allowed"
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The definition lists the capabilities the service page names; Marketing still owes the approved factual definition (seed note).",
+    "_evidence": [
+      {
+        "supports": "change management",
+        "file": "service__organizational-transformation.txt",
+        "quote": "Change Management is crucial for ensuring that new initiatives are adopted smoothly and effectively across your organization."
+      },
+      {
+        "supports": "knowledge management",
+        "file": "service__organizational-transformation.txt",
+        "quote": "Knowledge Management ensures that valuable organizational knowledge is captured, stored, and made accessible to those who need it."
+      },
+      {
+        "supports": "training and development",
+        "file": "service__organizational-transformation.txt",
+        "quote": "This capability focuses on creating and delivering eLearning and instructor-led courses"
+      },
+      {
+        "supports": "program management",
+        "file": "service__organizational-transformation.txt",
+        "quote": "This capability focuses on coordinating multiple projects, managing resources, and mitigating risks"
+      }
+    ]
   },
   {
     "field_ccr_key": "service.skilled-workforce-solutions",
     "title": "Skilled Workforce Solutions",
     "field_ref_service_family": "service_family.enabler",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. The definition is the preview's one-line descriptor. It is positioning copy standing in for the factual definition Marketing still owes. Seed note: One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_definition": "Sources, hires and prepares technology professionals for clients, onshore and offshore, including through global delivery centers. Talent comes from the U.S., India and Singapore, with skill sets across digital strategy, product development, cloud, and analytics and AI.",
+    "field_source": [
+      "https://radiant.digital/service/skilled-workforce-solutions"
+    ],
     "field_owning_org": "organization.radiant-digital",
     "field_owner": "admin",
     "field_usage_rights": [
@@ -112,11 +265,38 @@
       "public"
     ],
     "field_sensitivity": "public",
-    "field_definition": "A skilled, scalable workforce, locally and globally.",
     "field_allowed_channels": [
       "channel.sales-deck",
       "channel.corporate-website"
     ],
-    "field_ai_use": "allowed"
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The definition lists the capabilities the service page names; Marketing still owes the approved factual definition (seed note).",
+    "_evidence": [
+      {
+        "supports": "sources, hires and prepares professionals",
+        "file": "service__skilled-workforce-solutions.txt",
+        "quote": "We address your workforce needs by sourcing, hiring, and preparing exceptional professionals"
+      },
+      {
+        "supports": "global delivery centers",
+        "file": "service__skilled-workforce-solutions.txt",
+        "quote": "flexible delivery models, including global delivery centers"
+      },
+      {
+        "supports": "U.S., India and Singapore; onshore and offshore",
+        "file": "service__skilled-workforce-solutions.txt",
+        "quote": "top professionals from the U.S., India, Singapore, and beyond"
+      },
+      {
+        "supports": "onshore and offshore",
+        "file": "service__skilled-workforce-solutions.txt",
+        "quote": "Whether you need onshore expertise or offshore efficiency"
+      },
+      {
+        "supports": "skill sets by service area",
+        "file": "service__skilled-workforce-solutions.txt",
+        "quote": "We identify and provide top talent across a wide range of roles and specialized skills."
+      }
+    ]
   }
 ]

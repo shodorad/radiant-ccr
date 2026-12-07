@@ -1,0 +1,77 @@
+https://radiant.digital/market/financial
+Financial
+
+[rd-005] ## Digital Strategy and Experience
+Discover improved customer experience, productivity, and ROI.
+
+[rd-006] ## Cloud Transformation
+Scalable, secure, and agile cloud infrastructure is taking the industry by storm.
+
+[rd-007] ## Analytics, Data Science and AI
+Envisage a steady stream of insights through transparent, accessible data.
+
+[rd-010] ## Sales Accelerator
+Driving sales growth through Conversion Rate Optimization (CRO).
+
+[rd-025] ## Meet the leaders who trust Radiant with their transformation journey.
+Application Modernization for Navy Federal Credit Union (NFCU)
+
+[rd-035] ## World Class Customers
+We have a variety of global partners we work with to help them achieve digital transformation.
+
+[rd-246] ## Protecting HHS Beneficiaries
+Growth is often met with resistance in the form of hurdles from cultural to financial, and organizational barriers.
+
+[rd-257] ## Financial
+Innovate to navigate the quick pace of financial transformation.
+
+[rd-258] ## Delivering Innovation for Financial Resilience
+The financial industry incorporates various specialized institutions including credit unions, mortgage companies, wealth management firms, insurers, banks, Fintech, and payment processors. Each of these serve specific market needs and are undergoing rapid digital transformation to remain competitive. While adopting advanced technologies aims to improve services and operations, the sector still grapples with challenges including technological disruption, evolving customer needs, and regulatory issues.
+
+[rd-259] ## Delivering Innovation for Financial Resilience
+Embracing a digital shift allows financial institutions to serve diverse clients better and maintain their market position in a dynamic environment.
+
+[rd-260] ## Delivering Innovation for Financial Resilience
+The rate of technological shifts in the financial industry is happening at a dizzying rate. We capitalize on the need to continuously innovate and lead this shift on behalf of our customers to help them meet their customer’s evolving expectations.
+
+[rd-261] ## Enhance Customer Experience
+Financial institutions are under growing pressure to meet the high expectations of modern customers who demand seamless, personalized, and instant services.
+
+[rd-262] ## Streamline Operations
+Many financial institutions still rely on outdated legacy systems.
+
+[rd-263] ## Modernize IT Infrastructure
+Financial institutions face operational inefficiencies due to outdated legacy systems, leading to manual workloads, errors, and delays. Modernizing IT infrastructure, including adopting cloud computing, is essential to streamline operations and enhance efficiency.
+
+[rd-264] ## Ensure Data Security
+Managing vast amounts of sensitive data presents significant risks. The rising costs of data breaches reaching an average of $4.45 million in 2023 pose serious threats to the financial sector’s capabilities and competitiveness.
+
+[rd-265] ## Organizational Barriers
+Limited skill enhancement and modernization efforts: A risk-averse culture in financial institutions holds back efforts to improve employee skills and upgrade outdated systems which makes it harder for them to adopt new technologies and stay up-to-date with modern practices.
+
+[rd-266] ## Financial Barriers
+Regulatory and market adaptability: Meeting evolving customer demands for personalized services is difficult, compounded by regulatory compliance burdens and the struggle to effectively identify and mitigate various risks in a rapidly evolving landscape.
+
+[rd-267] ## Technological Barriers
+Resistance to modernizing legacy systems & data challenges: Reluctance to update legacy systems complicates data management and compliance, slowing innovation and increasing the complexity of meeting regulatory demands.
+
+[rd-268] ## Operational Barriers
+Compliance costs & regulatory inconsistencies: High compliance costs arise from varying regulations across regions, creating operational challenges that hinder the delivery of consistent and personalized customer services.
+
+[rd-269] ## Cultural Barriers
+Adoption of emerging tech modernization: Resistance to adopt emerging technologies hampers innovation and adaptability, weakening the competitiveness and service capabilities of traditional financial institutions.
+
+[rd-270] ## Cultural Barriers
+Iterative, data-driven UX methodology has garnered user insights to increase adoption, engagement, and overall satisfaction.
+
+[rd-271] ## Enhance Digital Capabilities
+Utilizing iterative, data-driven methods such as focus groups, collaborative design workshops, journey mapping, ethnographic research, and usability testing allows stakeholders to gain valuable insights into user behaviour.
+
+[rd-272] ## Improve Customer Experience
+Designing comprehensive User Experience (UX) design services using the UX Accelerator, including interaction design, interface implementation, and empirical evaluation helps in crafting engaging user experiences that increase adoption, engagement, and overall satisfaction among users.
+
+[rd-273] ## Streamline Operational Efficiency
+Using Agile methodologies and technologies to solve these concerns we design, develop, deploy and manage custom web and mobile applications to address key financial challenges like interoperability and cybersecurity.
+
+[rd-274] ## Promote Data-Driven Decision Making
+Generating actionable insights from financial data by implementing research projects. Data analysis will give insights for informed-decision making when it comes to reducing workflow steps and ensuring the correct processes.

@@ -1,0 +1,855 @@
+[
+  {
+    "field_ccr_key": "sub_market.federal-defense",
+    "title": "Defense",
+    "field_ref_market": "market.federal",
+    "field_definition": "The Department of Defense (DoD) is charged with protecting the United States from threats at home and abroad. Radiant Digital's DoD capabilities are Innovation & Emerging Tech, Systems Modernization, Data Integration & Analytics, Cloud Migration, Systems Integration, Warfighter Experience Design.",
+    "field_ref_compliance": [
+      "compliance.fedramp"
+    ],
+    "field_source": [
+      "https://radiant.digital/market/dod"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page names FedRAMP together with IL5 and IL-certified cloud environments; the model has no compliance key for Impact Levels, so only FedRAMP is referenced.",
+    "_evidence": [
+      {
+        "supports": "what the department is responsible for",
+        "file": "market__dod.txt",
+        "quote": "The Department of Defense (DoD) is charged with one of the most vital missions in the world: protecting the United States from threats at home and abroad."
+      },
+      {
+        "supports": "Radiant Digital states it delivers digital services with named capabilities across the DoD",
+        "file": "market__dod.txt",
+        "quote": "Radiant delivers secure, scalable, and operationally effective digital services that enhance mission outcomes across the Department of Defense. Our capabilities are tailored for joint, component, and classified environments."
+      },
+      {
+        "supports": "capability name: Innovation & Emerging Tech",
+        "file": "market__dod.txt",
+        "quote": "[rd-549] ## Innovation & Emerging Tech"
+      },
+      {
+        "supports": "capability name: Systems Modernization",
+        "file": "market__dod.txt",
+        "quote": "[rd-550] ## Systems Modernization"
+      },
+      {
+        "supports": "capability name: Data Integration & Analytics",
+        "file": "market__dod.txt",
+        "quote": "[rd-551] ## Data Integration & Analytics"
+      },
+      {
+        "supports": "capability name: Cloud Migration",
+        "file": "market__dod.txt",
+        "quote": "[rd-552] ## Cloud Migration"
+      },
+      {
+        "supports": "capability name: Systems Integration",
+        "file": "market__dod.txt",
+        "quote": "[rd-553] ## Systems Integration"
+      },
+      {
+        "supports": "capability name: Warfighter Experience Design",
+        "file": "market__dod.txt",
+        "quote": "[rd-554] ## Warfighter Experience Design"
+      },
+      {
+        "supports": "field_ref_compliance: compliance.fedramp",
+        "file": "market__dod.txt",
+        "quote": "Migrate defense workloads to FedRAMP and IL-certified cloud environments (AWS GovCloud, Azure IL5)."
+      },
+      {
+        "supports": "field_ref_compliance: compliance.fedramp (second mention)",
+        "file": "market__dod.txt",
+        "quote": "Advance enterprise IT infrastructure by implementing IL5/FedRAMP-compliant cloud solutions."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.federal-health-and-human-services",
+    "title": "Health and Human Services",
+    "field_ref_market": "market.federal",
+    "field_definition": "The Department of Health and Human Services (HHS) is a U.S. federal department. It manages the CDC, NIH and FDA and administers Medicare and Medicaid. Radiant Digital's HHS page names IT process improvement, data management interfaces, data analytics and CMMI assessments.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/hhs"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page does not name HIPAA or any other compliance standard, and it lists these solution areas without a first-person statement that Radiant Digital delivers them.",
+    "_evidence": [
+      {
+        "supports": "what the department is",
+        "file": "market__hhs.txt",
+        "quote": "The Department of Health and Human Services (HHS) is a department of the U.S. Federal Government to provide health and human services"
+      },
+      {
+        "supports": "organizations HHS manages and programs it administers",
+        "file": "market__hhs.txt",
+        "quote": "HHS manages organizations such as the Centers for Disease Control and Prevention (CDC), the National Institutes of Health (NIH), and the Food and Drug Administration (FDA), and administers major social programs like Medicare and Medicaid."
+      },
+      {
+        "supports": "page names IT process improvement and data management interfaces",
+        "file": "market__hhs.txt",
+        "quote": "IT process improvement and improved data management interfaces facilitate equitable access to services"
+      },
+      {
+        "supports": "page names data analytics",
+        "file": "market__hhs.txt",
+        "quote": "Advanced data analytics and customized applications detect and prevent fraud, waste, and abuse"
+      },
+      {
+        "supports": "page names CMMI assessments",
+        "file": "market__hhs.txt",
+        "quote": "CMMI (Capability Maturity Model Integration) assessments promote best practices in IT processes"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.federal-homeland-security",
+    "title": "Homeland Security",
+    "field_ref_market": "market.federal",
+    "field_definition": "The Department of Homeland Security (DHS) is a federal agency covering terrorism, border security, immigration, disaster response and critical infrastructure. Radiant Digital's DHS page names AI-powered automation tools, data-sharing platforms, blockchain technology and predictive analytics tools.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/dhs"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page describes these technologies as future outcomes for DHS and does not state that Radiant Digital has delivered them; it names no compliance standard such as FedRAMP or CJIS.",
+    "_evidence": [
+      {
+        "supports": "what the department is",
+        "file": "market__dhs.txt",
+        "quote": "The Department of Homeland Security (DHS) is a pivotal federal agency dedicated to safeguarding the United States from various threats and hazards."
+      },
+      {
+        "supports": "what the department is responsible for",
+        "file": "market__dhs.txt",
+        "quote": "It encompasses protecting the nation from terrorism, securing the borders, managing immigration processes, responding to natural and man-made disasters, and ensuring the resilience of critical infrastructure."
+      },
+      {
+        "supports": "page names AI-powered automation tools",
+        "file": "market__dhs.txt",
+        "quote": "The adoption of AI-powered automation tools by USCIS will transform the immigration process"
+      },
+      {
+        "supports": "page names data-sharing platforms",
+        "file": "market__dhs.txt",
+        "quote": "Implementing secure, scalable data-sharing platforms enables real-time coordination among security, immigration, and intelligence agencies."
+      },
+      {
+        "supports": "page names blockchain technology",
+        "file": "market__dhs.txt",
+        "quote": "The incorporation of blockchain technology enhances the Dept of Homeland Security’s (DHS) data integrity, transparency, and security."
+      },
+      {
+        "supports": "page names predictive analytics tools",
+        "file": "market__dhs.txt",
+        "quote": "Implementing predictive analytics tools will enable DHS to anticipate resource needs and allocate them more effectively."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.federal-treasury",
+    "title": "Treasury",
+    "field_ref_market": "market.federal",
+    "field_definition": "The Treasury is a federal agency whose bureaus administer federal funds, produce currency, regulate taxes and oversee the financial sector. Radiant Digital states that it customizes and overhauls legacy Government systems. Its Treasury page names automation, AI-driven chatbots and data analytics.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/treasury"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page calls the department 'The Federal Treasury agency' and names three bureaus (IRS, TTB, Bureau of Fiscal Service); it names no compliance standard.",
+    "_evidence": [
+      {
+        "supports": "what the department is",
+        "file": "market__treasury.txt",
+        "quote": "The Federal Treasury agency plays a central role in maintaining the nation’s financial stability, fostering economic growth, and ensuring national security, aided by its bureaus."
+      },
+      {
+        "supports": "what its bureaus are responsible for",
+        "file": "market__treasury.txt",
+        "quote": "It operates through a network of specialized bureaus that manage the administration of federal funds, produce currency, regulate taxes, and oversee the financial sector."
+      },
+      {
+        "supports": "Radiant Digital states it customizes and overhauls legacy Government systems",
+        "file": "market__treasury.txt",
+        "quote": "We customize and overhaul legacy Government systems no longer serving the population well."
+      },
+      {
+        "supports": "page names automation",
+        "file": "market__treasury.txt",
+        "quote": "Automation and process upgrades will allow the Treasury to process debt payments faster"
+      },
+      {
+        "supports": "page names AI-driven chatbots",
+        "file": "market__treasury.txt",
+        "quote": "Incorporating AI-driven chatbots and modern workflows will reduce inquiry response times"
+      },
+      {
+        "supports": "page names data analytics",
+        "file": "market__treasury.txt",
+        "quote": "The adoption of sophisticated data analytics and reporting solutions will strengthen financial reporting"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.federal-commerce",
+    "title": "Commerce",
+    "field_ref_market": "market.federal",
+    "field_definition": "The U.S. Department of Commerce (DOC) is a federal agency responsible for promoting economic growth, job creation and sustainable development. Its areas of focus include the Census Bureau, NOAA and the USPTO. Radiant Digital's page names custom applications for managing broadband funding.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/commerce-federal"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page has no first-person statement of what Radiant Digital delivers for the DOC; the custom applications are named in the page's outcome blocks.",
+    "_evidence": [
+      {
+        "supports": "what the department is responsible for",
+        "file": "market__commerce-federal.txt",
+        "quote": "The U.S. Department of Commerce (DOC) is a federal agency responsible for promoting economic growth, job creation, and sustainable development nationwide."
+      },
+      {
+        "supports": "areas of focus: Census Bureau, NOAA, USPTO",
+        "file": "market__commerce-federal.txt",
+        "quote": "Key areas of focus include the Census Bureau, the National Oceanic and Atmospheric Administration (NOAA), and the U.S. Patent and Trademark Office (USPTO)"
+      },
+      {
+        "supports": "page names custom applications for managing broadband funding",
+        "file": "market__commerce-federal.txt",
+        "quote": "Custom applications for managing broadband funding enable efficient resource allocation"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.federal-interior",
+    "title": "Interior",
+    "field_ref_market": "market.federal",
+    "field_definition": "The Department of the Interior stewards the nation's natural resources, cultural heritage and public lands. It manages national parks, wildlife refuges and energy resources. Radiant Digital's Interior page lists geographic information systems (GIS), data analytics and compliance management systems.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/interior"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page mostly calls the department 'The Federal Interior Agency' and lists technologies that 'the organization' seeks to adopt; it does not state which of them Radiant Digital delivers.",
+    "_evidence": [
+      {
+        "supports": "what the department is",
+        "file": "market__interior.txt",
+        "quote": "The Federal Interior Agency plays a crucial role as the steward of the nation’s natural resources, cultural heritage, and public lands."
+      },
+      {
+        "supports": "what the department manages",
+        "file": "market__interior.txt",
+        "quote": "Its responsibilities include managing national parks, wildlife refuges, and energy resources while fulfilling its trust obligations to Native American tribes."
+      },
+      {
+        "supports": "department name as the page writes it",
+        "file": "market__interior.txt",
+        "quote": "Different agencies within the Department of the Interior often operate in silos"
+      },
+      {
+        "supports": "page lists geographic information systems (GIS) and data analytics",
+        "file": "market__interior.txt",
+        "quote": "The organization seeks to adopt integrated geographic information systems (GIS) and advanced data analytics to optimize land use planning and resource allocation."
+      },
+      {
+        "supports": "page lists compliance management systems",
+        "file": "market__interior.txt",
+        "quote": "implementing advanced compliance management systems"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.state-and-local-transportation",
+    "title": "Transportation",
+    "field_ref_market": "market.state-and-local",
+    "field_definition": "State and local transportation agencies develop and maintain infrastructure; their activities include road construction, public transit expansion and technology integration. Radiant Digital's page names integration tools, cloud platforms, automation, analytics tools and grant management tools.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/transportation"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page states these as things agencies need and names no Radiant Digital capability; its only first-person statement cites 'industry expertise, strategy and analysis', and StateRAMP is not named.",
+    "_evidence": [
+      {
+        "supports": "who the segment is",
+        "file": "market__transportation.txt",
+        "quote": "State and local transportation agencies play a vital role in our communities and economies by developing and maintaining infrastructure that ensures safe, efficient, and sustainable mobility."
+      },
+      {
+        "supports": "activities the agencies manage",
+        "file": "market__transportation.txt",
+        "quote": "They manage diverse activities, including road construction, public transit expansion, and technology integration"
+      },
+      {
+        "supports": "page names integration tools, cloud platforms, automation",
+        "file": "market__transportation.txt",
+        "quote": "quick adaptability via integration tools, cloud platforms, and automation"
+      },
+      {
+        "supports": "page names analytics tools",
+        "file": "market__transportation.txt",
+        "quote": "through advanced analytics tools that provide insights into traffic, maintenance, and user behavior"
+      },
+      {
+        "supports": "page names grant management tools",
+        "file": "market__transportation.txt",
+        "quote": "public-private partnerships and effective grant management tools"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.state-and-local-children-and-families",
+    "title": "Children and Families",
+    "field_ref_market": "market.state-and-local",
+    "field_definition": "State and Local Children and Family Departments in the United States provide services such as early childhood education, healthcare, child welfare and family support. Radiant Digital's page names data interoperability and integration, modernized IT systems and cybersecurity measures.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/children-families"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page states these as things agencies need and names no Radiant Digital capability or product; it names no compliance standard.",
+    "_evidence": [
+      {
+        "supports": "who the segment is and the services it provides",
+        "file": "market__children-families.txt",
+        "quote": "The State and Local Children and Family Departments in the United States play a vital role in enhancing the well-being of children and families by providing services such as early childhood education, healthcare, child welfare, and family support."
+      },
+      {
+        "supports": "page names data interoperability and integration",
+        "file": "market__children-families.txt",
+        "quote": "Agencies need enhanced data interoperability and integration across systems"
+      },
+      {
+        "supports": "page names modernized IT systems",
+        "file": "market__children-families.txt",
+        "quote": "They are looking to modernize IT systems to improve efficiency, reliability, and performance"
+      },
+      {
+        "supports": "page names cybersecurity measures",
+        "file": "market__children-families.txt",
+        "quote": "It requires strengthened cybersecurity measures to protect sensitive data"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.state-and-local-commerce",
+    "title": "Commerce",
+    "field_ref_market": "market.state-and-local",
+    "field_definition": "Commerce at the state and local levels covers the economic activities, regulations and policies of regions within the United States. Radiant Digital's page names transition of government agencies to digital platforms, training for the adoption of new technologies and custom software solutions.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/commerce"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page text confirms this is the state and local commerce page; one sentence on it describes 'The Commerce Department' collecting data on the Nation's economy, population and environment, which reads as a federal description and is left out.",
+    "_evidence": [
+      {
+        "supports": "what the segment is",
+        "file": "market__commerce.txt",
+        "quote": "Commerce at the state and local levels involves the economic activities, regulations, and policies that drive the economic engine of regions within the United States."
+      },
+      {
+        "supports": "the segment's organizations are state and local commerce agencies",
+        "file": "market__commerce.txt",
+        "quote": "Upgrading to cloud-based solutions is essential for state and local commerce agencies"
+      },
+      {
+        "supports": "page names digital platform transition, training and custom software solutions",
+        "file": "market__commerce.txt",
+        "quote": "Helping government agencies transition to digital platforms, training for the adoption of new technologies and building custom software solutions"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.education-school-systems",
+    "title": "School Systems",
+    "field_ref_market": "market.education",
+    "field_definition": "The U.S. K-12 education system comprises public, private and charter schools. Radiant Digital states that it brings its knowledge and skills to school systems. Its page names IT infrastructure, personalized learning, integrated systems, predictive analytics and change management.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/school-systems"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page lists these items in outcome blocks and names no Radiant Digital capability, product or compliance standard for schools.",
+    "_evidence": [
+      {
+        "supports": "what the segment is",
+        "file": "market__school-systems.txt",
+        "quote": "The U.S. K-12 education system comprises three primary types of schools: public, private, and charter."
+      },
+      {
+        "supports": "Radiant Digital states it brings knowledge and skills to school systems",
+        "file": "market__school-systems.txt",
+        "quote": "We bring our knowledge and skills to school systems to improve the learning experience for teachers and students alike."
+      },
+      {
+        "supports": "page names IT infrastructure",
+        "file": "market__school-systems.txt",
+        "quote": "Scalable IT infrastructure enables flexible, accessible, and modernized educational experiences"
+      },
+      {
+        "supports": "page names personalized learning",
+        "file": "market__school-systems.txt",
+        "quote": "Immersive technologies, personalized learning, and seamless collaboration"
+      },
+      {
+        "supports": "page names integrated systems",
+        "file": "market__school-systems.txt",
+        "quote": "Automated tasks, integrated systems, and real-time data access streamline administrative workflows"
+      },
+      {
+        "supports": "page names predictive analytics and change management",
+        "file": "market__school-systems.txt",
+        "quote": "Predictive analytics and real-time insights empower strategic decisions and improve future state scenarios, while cultural integration, collaboration, and change management"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.education-universities",
+    "title": "Universities",
+    "field_ref_market": "market.education",
+    "field_definition": "Universities in the United States are governed by individual states and offer undergraduate and graduate programs. Radiant Digital states that it works with universities on integrated systems. Its page names AI-driven adaptive learning, RPA, ERP and SIS systems, cloud services and custom software.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/universities"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page states a student population figure, left out here as a figure; it refers to 'compliance with standards' without naming any standard.",
+    "_evidence": [
+      {
+        "supports": "what the segment is",
+        "file": "market__universities.txt",
+        "quote": "The university system in the United States is governed by individual states and offer various undergraduate and graduate programs."
+      },
+      {
+        "supports": "Radiant Digital states it works with universities on integrated systems",
+        "file": "market__universities.txt",
+        "quote": "We work with universities to enhance the power of integrated systems in student experiences."
+      },
+      {
+        "supports": "page names AI-driven adaptive learning",
+        "file": "market__universities.txt",
+        "quote": "integrating interactive tools, AR/VR, gamification, and AI-driven adaptive learning with digital collaboration platforms"
+      },
+      {
+        "supports": "page names RPA, ERP and SIS systems",
+        "file": "market__universities.txt",
+        "quote": "automating routine tasks with RPA, integrating ERP and SIS systems"
+      },
+      {
+        "supports": "page names cloud services",
+        "file": "market__universities.txt",
+        "quote": "modernized IT infrastructure, scalable cloud services, and virtualization"
+      },
+      {
+        "supports": "page names custom software",
+        "file": "market__universities.txt",
+        "quote": "Enhance user experience and meet specific institutional needs with custom software and tailored applications"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.commercial-information-and-communication-technology",
+    "title": "Information and Communication Technology",
+    "field_ref_market": "market.commercial",
+    "field_definition": "Information and Communications Technology (ICT) spans cloud computing, mobile networks, IoT, virtual reality, 5G, Web3 and quantum computing. Radiant Digital's ICT page names automation, data analytics and AI-driven tools, cloud computing and digital collaboration tools.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/information-communication-technology"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page has no statement of what Radiant Digital delivers to ICT companies; the named items come from outcome blocks that describe ICT in general, and the page title reads 'Information Communication Technology'.",
+    "_evidence": [
+      {
+        "supports": "what the segment is",
+        "file": "market__information-communication-technology.txt",
+        "quote": "Information and Communications Technology (ICT) is a driving force behind global innovation"
+      },
+      {
+        "supports": "technologies ICT spans",
+        "file": "market__information-communication-technology.txt",
+        "quote": "From cloud computing and mobile networks to IoT and virtual reality, ICT connects people and businesses"
+      },
+      {
+        "supports": "5G, Web3 and quantum computing named as emerging technologies",
+        "file": "market__information-communication-technology.txt",
+        "quote": "With emerging technologies such as 5G, Web3, and quantum computing, ICT continues to evolve"
+      },
+      {
+        "supports": "page names automation",
+        "file": "market__information-communication-technology.txt",
+        "quote": "Automation of repetitive tasks, streamlined workflows, and faster data processing"
+      },
+      {
+        "supports": "page names data analytics and AI-driven tools",
+        "file": "market__information-communication-technology.txt",
+        "quote": "Data analytics and AI-driven tools allow organizations to make informed, data-backed decisions"
+      },
+      {
+        "supports": "page names cloud computing and digital collaboration tools",
+        "file": "market__information-communication-technology.txt",
+        "quote": "Adoption of cloud computing and digital collaboration tools reduces the need for physical infrastructure"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.commercial-financial",
+    "title": "Financial",
+    "field_ref_market": "market.commercial",
+    "field_definition": "The financial industry includes credit unions, mortgage companies, wealth management firms, insurers, banks, Fintech and payment processors. Radiant Digital states that it designs, develops, deploys and manages custom web and mobile applications. Its page names User Experience (UX) design services.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/financial"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page says the UX design services use 'the UX Accelerator' and does not state how that relates to a named Radiant Digital solution; it names no compliance standard such as SOC 2.",
+    "_evidence": [
+      {
+        "supports": "who the segment is",
+        "file": "market__financial.txt",
+        "quote": "The financial industry incorporates various specialized institutions including credit unions, mortgage companies, wealth management firms, insurers, banks, Fintech, and payment processors."
+      },
+      {
+        "supports": "Radiant Digital states it designs, develops, deploys and manages custom web and mobile applications",
+        "file": "market__financial.txt",
+        "quote": "we design, develop, deploy and manage custom web and mobile applications to address key financial challenges like interoperability and cybersecurity"
+      },
+      {
+        "supports": "page names User Experience (UX) design services",
+        "file": "market__financial.txt",
+        "quote": "Designing comprehensive User Experience (UX) design services using the UX Accelerator, including interaction design, interface implementation, and empirical evaluation"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.commercial-health",
+    "title": "Health",
+    "field_ref_market": "market.commercial",
+    "field_definition": "The Health segment covers the global health industry, including hospitals and healthcare facilities. Radiant Digital states that it partners with customers on healthcare challenges. Its page names research, software development, data analytics, compliance management systems and change management.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/health"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page does not name HIPAA; it refers only to 'healthcare regulations and standards', and the market size figure it states is left out.",
+    "_evidence": [
+      {
+        "supports": "the segment is the global health industry",
+        "file": "market__health.txt",
+        "quote": "global health industry is rapidly transforming"
+      },
+      {
+        "supports": "hospitals and healthcare facilities",
+        "file": "market__health.txt",
+        "quote": "to ensure the survival of hospitals and healthcare facilities"
+      },
+      {
+        "supports": "Radiant Digital states it partners with customers on healthcare challenges",
+        "file": "market__health.txt",
+        "quote": "We partner with our customers to overcome healthcare challenges and create powerful patients experiences through technological innovation."
+      },
+      {
+        "supports": "page names research and software development",
+        "file": "market__health.txt",
+        "quote": "Enhance the delivery of healthcare services through advanced research, actionable insights, and dynamic software development"
+      },
+      {
+        "supports": "page names data analytics",
+        "file": "market__health.txt",
+        "quote": "Access to real-time data analytics empowers healthcare professionals to make informed decisions"
+      },
+      {
+        "supports": "page names compliance management systems",
+        "file": "market__health.txt",
+        "quote": "compliance management systems ensure adherence to healthcare regulations and standards"
+      },
+      {
+        "supports": "page names change management",
+        "file": "market__health.txt",
+        "quote": "Comprehensive change management strategies support staff adaptation to new technologies and processes"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.commercial-oil-and-gas",
+    "title": "Oil and Gas",
+    "field_ref_market": "market.commercial",
+    "field_definition": "The Oil and Gas segment covers oil and gas companies. Radiant Digital states that it provides digital solutions to the industry and that its capabilities include strategy and analytics. Its page names modernization of IT infrastructure, data analytics, collaboration tools and change management.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/oil-gas"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page describes the industry only through the conditions it faces (oversupply, supply chain, sustainability, inflation) and names no compliance standard; the page title reads 'Oil & Gas'.",
+    "_evidence": [
+      {
+        "supports": "who the segment is",
+        "file": "market__oil-gas.txt",
+        "quote": "Oil and Gas companies need to adapt swiftly to a changing energy landscape"
+      },
+      {
+        "supports": "Radiant Digital states it provides digital solutions",
+        "file": "market__oil-gas.txt",
+        "quote": "we provide innovation with our digital solutions"
+      },
+      {
+        "supports": "Radiant Digital states its capabilities include strategy and analytics",
+        "file": "market__oil-gas.txt",
+        "quote": "We strengthen the industry with our capabilities including strategy and analytics."
+      },
+      {
+        "supports": "page names modernization of IT infrastructure",
+        "file": "market__oil-gas.txt",
+        "quote": "Successful modernization of IT infrastructure allows for seamless integration of new technologies with existing systems"
+      },
+      {
+        "supports": "page names data analytics",
+        "file": "market__oil-gas.txt",
+        "quote": "Access to advanced data analytics leads to more informed strategic planning and resource allocation"
+      },
+      {
+        "supports": "page names collaboration tools",
+        "file": "market__oil-gas.txt",
+        "quote": "Enhanced communication and collaboration tools facilitate teamwork across departments"
+      },
+      {
+        "supports": "page names change management",
+        "file": "market__oil-gas.txt",
+        "quote": "Effective change management practices enable organizations to smoothly navigate transitions"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "sub_market.commercial-entertainment",
+    "title": "Entertainment",
+    "field_ref_market": "market.commercial",
+    "field_definition": "The Entertainment industry covers film, TV, music, gaming, sports and live performances. Radiant Digital states that it works to understand the needs of entertainment companies, including streamers. Its page names UX research and testing, automation, Agile methodologies and rapid prototyping.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/entertainment"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page states market growth figures (a growth rate and a 2027 market size) that are left out here; its main heading reads 'Media and Entertainment'.",
+    "_evidence": [
+      {
+        "supports": "what the segment is",
+        "file": "market__entertainment.txt",
+        "quote": "The Entertainment Industry brings audiences together through film, TV, music, gaming, sports, and live performances."
+      },
+      {
+        "supports": "Radiant Digital states it works to understand entertainment companies, including streamers",
+        "file": "market__entertainment.txt",
+        "quote": "We immerse ourselves in popular culture to understand the needs and complexities of entertainment companies, including streamers"
+      },
+      {
+        "supports": "page names UX research and testing",
+        "file": "market__entertainment.txt",
+        "quote": "conducting thorough UX research and testing"
+      },
+      {
+        "supports": "page names automation",
+        "file": "market__entertainment.txt",
+        "quote": "Automation and UX will help transform this dynamic industry."
+      },
+      {
+        "supports": "page names Agile methodologies and rapid prototyping",
+        "file": "market__entertainment.txt",
+        "quote": "Agile methodologies and rapid prototyping enable quicker development cycles"
+      }
+    ]
+  }
+]

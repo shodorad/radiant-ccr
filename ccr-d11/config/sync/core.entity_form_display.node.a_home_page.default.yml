@@ -27,6 +27,7 @@ dependencies:
     - field.field.node.a_home_page.field_ref_senior_leaders
     - field.field.node.a_home_page.field_ref_services
     - field.field.node.a_home_page.field_ref_solutions
+    - field.field.node.a_home_page.field_ref_sub_markets
     - field.field.node.a_home_page.field_ref_theme
     - field.field.node.a_home_page.field_ref_use_cases
     - field.field.node.a_home_page.field_review_by
@@ -91,6 +92,7 @@ third_party_settings:
         - field_ref_solutions
         - field_ref_services
         - field_ref_markets_featured
+        - field_ref_sub_markets
         - field_ref_executives
         - field_ref_senior_leaders
         - field_ref_practice_leaders
@@ -148,19 +150,19 @@ mode: default
 content:
   field_ai_use:
     type: options_select
-    weight: 33
+    weight: 34
     region: content
     settings: {  }
     third_party_settings: {  }
   field_allowed_channels:
     type: options_buttons
-    weight: 30
+    weight: 31
     region: content
     settings: {  }
     third_party_settings: {  }
   field_ccr_key:
     type: string_textfield
-    weight: 17
+    weight: 18
     region: content
     settings:
       size: 60
@@ -168,31 +170,31 @@ content:
     third_party_settings: {  }
   field_client_naming:
     type: options_select
-    weight: 31
+    weight: 32
     region: content
     settings: {  }
     third_party_settings: {  }
   field_confidence:
     type: options_select
-    weight: 25
+    weight: 26
     region: content
     settings: {  }
     third_party_settings: {  }
   field_effective_from:
     type: datetime_default
-    weight: 27
+    weight: 28
     region: content
     settings: {  }
     third_party_settings: {  }
   field_effective_until:
     type: datetime_default
-    weight: 28
+    weight: 29
     region: content
     settings: {  }
     third_party_settings: {  }
   field_governance_notes:
     type: string_textarea
-    weight: 34
+    weight: 35
     region: content
     settings:
       rows: 5
@@ -208,7 +210,7 @@ content:
     third_party_settings: {  }
   field_owner:
     type: entity_reference_autocomplete
-    weight: 19
+    weight: 20
     region: content
     settings:
       match_operator: CONTAINS
@@ -218,13 +220,13 @@ content:
     third_party_settings: {  }
   field_owning_org:
     type: options_select
-    weight: 18
+    weight: 19
     region: content
     settings: {  }
     third_party_settings: {  }
   field_ref_client_refs:
     type: inline_entity_form_complex
-    weight: 14
+    weight: 15
     region: content
     settings:
       form_mode: default
@@ -242,7 +244,7 @@ content:
     third_party_settings: {  }
   field_ref_executives:
     type: entity_reference_autocomplete
-    weight: 11
+    weight: 12
     region: content
     settings:
       match_operator: CONTAINS
@@ -270,7 +272,7 @@ content:
     third_party_settings: {  }
   field_ref_locations:
     type: entity_reference_autocomplete
-    weight: 16
+    weight: 17
     region: content
     settings:
       match_operator: CONTAINS
@@ -334,7 +336,7 @@ content:
     third_party_settings: {  }
   field_ref_practice_leaders:
     type: entity_reference_autocomplete
-    weight: 13
+    weight: 14
     region: content
     settings:
       match_operator: CONTAINS
@@ -344,7 +346,7 @@ content:
     third_party_settings: {  }
   field_ref_senior_leaders:
     type: entity_reference_autocomplete
-    weight: 12
+    weight: 13
     region: content
     settings:
       match_operator: CONTAINS
@@ -372,6 +374,16 @@ content:
       size: 60
       placeholder: ''
     third_party_settings: {  }
+  field_ref_sub_markets:
+    type: entity_reference_autocomplete
+    weight: 11
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
   field_ref_theme:
     type: inline_entity_form_complex
     weight: 4
@@ -392,7 +404,7 @@ content:
     third_party_settings: {  }
   field_ref_use_cases:
     type: entity_reference_autocomplete
-    weight: 15
+    weight: 16
     region: content
     settings:
       match_operator: CONTAINS
@@ -402,19 +414,19 @@ content:
     third_party_settings: {  }
   field_review_by:
     type: datetime_default
-    weight: 26
+    weight: 27
     region: content
     settings: {  }
     third_party_settings: {  }
   field_sensitivity:
     type: options_select
-    weight: 32
+    weight: 33
     region: content
     settings: {  }
     third_party_settings: {  }
   field_source:
     type: link_default
-    weight: 21
+    weight: 22
     region: content
     settings:
       placeholder_url: ''
@@ -422,26 +434,26 @@ content:
     third_party_settings: {  }
   field_source_file:
     type: media_library_widget
-    weight: 22
+    weight: 23
     region: content
     settings:
       media_types: {  }
     third_party_settings: {  }
   field_source_type:
     type: options_select
-    weight: 20
+    weight: 21
     region: content
     settings: {  }
     third_party_settings: {  }
   field_usage_rights:
     type: options_buttons
-    weight: 29
+    weight: 30
     region: content
     settings: {  }
     third_party_settings: {  }
   field_verified_by:
     type: entity_reference_autocomplete
-    weight: 23
+    weight: 24
     region: content
     settings:
       match_operator: CONTAINS
@@ -451,7 +463,7 @@ content:
     third_party_settings: {  }
   field_verified_on:
     type: datetime_default
-    weight: 24
+    weight: 25
     region: content
     settings: {  }
     third_party_settings: {  }

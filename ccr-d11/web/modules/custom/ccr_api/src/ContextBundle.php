@@ -32,7 +32,13 @@ final class ContextBundle {
     private readonly TimeInterface $time,
   ) {}
 
-  public function build(string $assemblyKey, ?string $personaKey = NULL): array {
+  /**
+   * @param string|null $recipeKey
+   *   Optional g_render_recipe key, for an assembly with more than one
+   *   recipe on the channel. Without it the oldest approved recipe whose
+   *   channel spec names the requested channel is used.
+   */
+  public function build(string $assemblyKey, ?string $personaKey = NULL, ?string $recipeKey = NULL): array {
     $started = microtime(TRUE);
     $assembly = $this->lookup->load($assemblyKey);
     if (!$assembly || $this->model->layer($assembly->bundle()) !== 'assembly') {
@@ -44,6 +50,17 @@ final class ContextBundle {
     }
     if ($failures = $this->retrievability->assemblyFailures($assembly)) {
       return $this->error('required_reference_excluded', "Assembly $assemblyKey is excluded: a required reference failed the governance filter.", ['failed_references' => $failures]);
+    }
+    $chosenRecipe = NULL;
+    if ($recipeKey !== NULL && $recipeKey !== '') {
+      $chosenRecipe = $this->lookup->load($recipeKey, 'g_render_recipe');
+      if (!$chosenRecipe || $chosenRecipe->get('field_assembly_bundle')->value !== $assembly->bundle()) {
+        return $this->error('recipe_not_found', "No render recipe $recipeKey for " . $assembly->bundle() . ' assemblies.');
+      }
+      $failedRecipe = $this->retrievability->check($chosenRecipe);
+      if ($failedRecipe !== NULL) {
+        return $this->error('recipe_excluded', "Render recipe $recipeKey is excluded by governance ($failedRecipe).", ['failed_test' => $failedRecipe]);
+      }
     }
 
     // Pass 1: walk references and decide what is included.
@@ -113,7 +130,7 @@ final class ContextBundle {
       );
     }
 
-    $generation = $this->generation($assembly);
+    $generation = $this->generation($assembly, $chosenRecipe);
     $excludedOut = array_values(array_map(fn(array $e) => [
       'key' => $this->normalizer->publicKey($e['node']),
       'bundle' => $e['node']->bundle(),
@@ -159,12 +176,15 @@ final class ContextBundle {
   /**
    * Render recipe, skill, channel spec, brand voice and guardrails.
    */
-  private function generation(NodeInterface $assembly): array {
+  private function generation(NodeInterface $assembly, ?NodeInterface $chosenRecipe = NULL): array {
     $excluded = [];
     $channelTids = $this->retrievability->channelTermIds((string) $this->context->channel());
-    $recipe = NULL;
+    $recipe = $chosenRecipe;
     $fallback = NULL;
-    foreach ($this->lookup->loadBundle('g_render_recipe', ['field_assembly_bundle' => $assembly->bundle()]) as $candidate) {
+    // Oldest first, so adding a second recipe never changes the default.
+    $candidates = $chosenRecipe ? [] : $this->lookup->loadBundle('g_render_recipe', ['field_assembly_bundle' => $assembly->bundle()]);
+    ksort($candidates);
+    foreach ($candidates as $candidate) {
       if (!$this->rules->passes($candidate, $excluded)) {
         continue;
       }

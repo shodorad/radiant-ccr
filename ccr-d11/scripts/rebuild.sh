@@ -12,6 +12,15 @@ ddev composer install --no-interaction
 SETTINGS=web/sites/default/settings.php
 grep -q "config_sync_directory'] = '../config/sync'" "$SETTINGS" ||
   printf "\n\$settings['config_sync_directory'] = '../config/sync';\n" >> "$SETTINGS"
+# Local demo look: the CCR's admin is dark and names itself in every tab, so
+# it is not confused with the website CMS on a shared screen (overrides only).
+grep -q "LOCAL DEMO LOOK" "$SETTINGS" || cat >> "$SETTINGS" <<'PHP'
+
+// LOCAL DEMO LOOK: config overrides only; nothing here is exported.
+$config['system.site']['name'] = 'CCR · facts and rules';
+$config['gin.settings']['enable_darkmode'] = '1';
+$config['gin.settings']['preset_accent_color'] = 'green';
+PHP
 ddev drush site:install minimal --account-name=admin --account-pass="${CCR_ADMIN_PASS:-admin}" --site-name="Radiant CCR" -y
 ddev drush recipe ../recipes/ccr_model
 mkdir -p keys

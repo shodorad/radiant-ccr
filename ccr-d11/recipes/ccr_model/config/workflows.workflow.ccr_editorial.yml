@@ -26,6 +26,7 @@ dependencies:
     - node.type.d_product_line
     - node.type.d_service
     - node.type.d_solution
+    - node.type.d_sub_market
     - node.type.d_use_case
     - node.type.f_claim
     - node.type.f_client_reference
@@ -151,6 +152,7 @@ type_settings:
       - d_service
       - d_integration
       - d_market
+      - d_sub_market
       - d_use_case
       - d_persona
       - d_contract_vehicle

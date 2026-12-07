@@ -1,232 +1,222 @@
 #!/usr/bin/env node
-// Scripted rehearsal of the radiant-digital-home skill, without a model.
+// Chain check, with no model. It does not write a home page.
 //
-// It starts both bridges the way Claude Desktop does (stdio), follows the
-// skill's steps through the same MCP tools, and maps CCR records to the
-// page field by field. Nothing is written by AI here: message text,
-// names and definitions are copied as the CCR returns them.
+// It starts both bridges the way Claude Desktop does (stdio), makes the calls
+// the radiant-digital-home skill makes, and proves the publish server's
+// checks are live: a stand-in page built from the bundle must pass, and the
+// same page with one invented citation must be refused. Every generated
+// field of the stand-in page reads "Chain check: <field>", so it can never be
+// mistaken for page copy.
 //
-// Use it to check the chain end to end, and as the fallback if the live run
-// in Claude Desktop fails. The rendition it logs names the model as
-// "none (scripted rehearsal)".
+//   node rehearse.mjs                      # checks only; writes nothing
+//   node rehearse.mjs --recipe render_recipe.radiant-digital-home-markets-first
+//   node rehearse.mjs --publish            # ALSO publishes the stand-in page
 //
-//   CCR_CLIENT_SECRET=... SITE_PUBLISHER_PASS=... node rehearse.mjs [--dry-run]
+// --publish replaces the page in the website CMS with the stand-in page and
+// logs a rendition that names the model as "none (scripted chain check)".
+// Use it only to test the write path, never before a review: it overwrites
+// whatever Claude last published. This script was the cause of the confusion
+// on 1 Dec 2026, when its output was shown as the generated page.
 
-import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js';
-import { LIMITS } from './site-cms.mjs';
+import { recipeRules, recipeSectionOrder } from './checks.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const dryRun = process.argv.includes('--dry-run');
+const publish = process.argv.includes('--publish');
+const recipeArg = process.argv.includes('--recipe') ? process.argv[process.argv.indexOf('--recipe') + 1] : null;
 const ASSEMBLY = 'home_page.radiant-digital';
 const SCOPE = { channel: 'corporate-website', use: 'public' };
 
 async function connect(script, name) {
-  const client = new Client({ name: `rehearsal-${name}`, version: '0.1.0' });
-  await client.connect(new StdioClientTransport({
-    command: process.execPath,
-    args: [join(here, script)],
-    env: { ...process.env },
-    stderr: 'inherit',
-  }));
+  const client = new Client({ name: `rehearsal-${name}`, version: '0.2.0' });
+  await client.connect(new StdioClientTransport({ command: process.execPath, args: [join(here, script)], env: { ...process.env }, stderr: 'inherit' }));
   return client;
 }
-
-async function call(client, name, args = {}) {
+async function call(client, name, args = {}, allowError = false) {
   const result = await client.callTool({ name, arguments: args });
   const value = JSON.parse(result.content[0].text);
-  if (result.isError) {
+  if (result.isError && !allowError) {
     const error = new Error(`${name} failed: ${value.message || value.error || 'see details'}`);
     error.details = value;
     throw error;
   }
   return value;
 }
-
 const step = (n, text) => console.log(`\n${n}. ${text}`);
 const unpublishable = (value) => /^\s*(PLACEHOLDER|\[MOCK\]|\[ASSUMED\])/i.test(value || '');
 
 const ccr = await connect('ccr.mjs', 'ccr');
 const site = await connect('site.mjs', 'site');
+let failed = false;
 
 try {
   step(1, 'Skills the CCR offers as prompts');
   const prompts = await ccr.listPrompts();
   console.log('   ' + prompts.prompts.map((p) => p.name).join(', '));
 
-  step(2, `ccr_get_context_bundle ${ASSEMBLY} (${SCOPE.channel}, ${SCOPE.use})`);
-  const bundle = await call(ccr, 'ccr_get_context_bundle', { assembly_key: ASSEMBLY, ...SCOPE });
+  step(2, `ccr_get_context_bundle ${ASSEMBLY} (${SCOPE.channel}, ${SCOPE.use})${recipeArg ? `, recipe ${recipeArg}` : ''}`);
+  const bundle = await call(ccr, 'ccr_get_context_bundle', { assembly_key: ASSEMBLY, ...(recipeArg ? { recipe_key: recipeArg } : {}), ...SCOPE });
   const records = bundle.records;
   const refs = bundle.assembly.references;
-  console.log(`   ${bundle.meta.record_count} records in ${bundle.meta.elapsed_ms} ms; ${bundle.excluded.length} excluded`);
+  const recipe = bundle.generation.render_recipe;
+  console.log(`   ${bundle.meta.record_count} records in ${bundle.meta.elapsed_ms} ms; ${bundle.excluded.length} excluded; ${Object.values(records).filter((r) => r.bundle === 'f_message').length} stored messages`);
+  console.log(`   recipe ${recipe.key} version ${recipe.fields.recipe_version}, ${recipe.fields.sections.length} field rules`);
 
   step(3, 'ccr_list_claims organization.radiant-digital');
-  const claims = await call(ccr, 'ccr_list_claims', { subject_key: 'organization.radiant-digital', ...SCOPE });
+  const claims = await call(ccr, 'ccr_list_claims', { subject_key: refs.ref_org, ...SCOPE });
   console.log(`   ${(claims.claims || []).length} approved claims for this channel and use`);
 
   step(4, 'ccr_get_generation_rules organization.radiant-digital');
-  const rules = await call(ccr, 'ccr_get_generation_rules', { scope_key: 'organization.radiant-digital', ...SCOPE });
+  const rules = await call(ccr, 'ccr_get_generation_rules', { scope_key: refs.ref_org, ...SCOPE });
   console.log(`   voice: ${rules.brand_voice?.title}; guardrails: ${rules.guardrails.length}`);
 
   step(5, 'site_get_home_page_model');
   const model = await call(site, 'site_get_home_page_model');
   console.log(`   limits: ${Object.entries(model.limits_in_characters).map(([k, v]) => `${k} ${v}`).join(', ')}`);
 
-  step(6, 'Build the page from the bundle');
-  const notes = [];
-  const omitted = [];
-  const source = (key) => ({ ccr_key: key, ccr_revision: records[key].revision_id });
+  step(6, 'Build a stand-in page from the bundle (no copy is written)');
+  const fieldRules = recipeRules(recipe);
   const present = (keys) => [].concat(keys || []).filter((key) => records[key]);
-  const message = (key) => (records[key] ? { text: records[key].fields.message_text, ...source(key) } : undefined);
-  const within = (text, limit, what) => {
-    if (text.length <= limit) {
-      return text;
-    }
-    const cut = text.slice(0, limit - 1).replace(/\s+\S*$/, '') + '…';
-    notes.push(`${what} was cut from ${text.length} to ${cut.length} characters to fit the limit of ${limit}.`);
-    return cut;
+  const source = (key) => (key === bundle.assembly.key ? { ccr_key: key, ccr_revision: bundle.assembly.revision_id } : { ccr_key: key, ccr_revision: records[key].revision_id });
+  // A stand-in line cites one record of the first kind its recipe line allows.
+  const stub = (field) => {
+    const kinds = fieldRules.get(field)?.bundles || ['d_organization'];
+    const key = kinds.includes('a_home_page') ? bundle.assembly.key : Object.keys(records).find((k) => kinds.includes(records[k].bundle)) || refs.ref_org;
+    return { text: `Chain check: ${field}`, sources: [source(key)] };
   };
-  const listed = (definition) => definition.replace(/\.$/, '').split(/,\s*/)
-    .map((part) => part.replace(/^and\s+/, '').trim()).filter(Boolean)
-    .map((part) => part[0].toUpperCase() + part.slice(1));
-
-  const org = records[refs.ref_org];
-  const theme = refs.ref_theme;
-  const headline = message('message.home-headline');
-  const hq = records[present(refs.ref_locations)[0]];
-
+  const parents = present(refs.ref_markets_featured);
+  const hq = present(refs.ref_locations)[0];
   const page = {
     ccr_key: bundle.assembly.key,
     ccr_revision: bundle.assembly.revision_id,
-    meta_title: within(`${org.title} · ${records[theme].fields.message_text}`, LIMITS.meta_title, 'The title tag'),
-    meta_description: within(`${org.title}: ${headline.text}`, LIMITS.meta_description, 'The meta description'),
-    eyebrow: message(theme),
-    headline,
-    summary_line: message('message.home-everything-we-do'),
+    recipe: { ccr_key: recipe.key, ccr_revision: recipe.revision_id },
+    section_order: recipeSectionOrder(recipe),
+    generated_by: { model: 'none (scripted chain check)' },
+    meta_title: stub('meta_title'),
+    meta_description: stub('meta_description'),
+    eyebrow: stub('eyebrow'),
+    headline: stub('headline'),
+    summary_line: stub('summary_line'),
     solutions: {
-      heading: message('message.home-solutions'),
-      text: message('message.home-solutions-detail'),
+      heading: stub('solutions.heading'),
+      text: stub('solutions.text'),
       items: present(refs.ref_solutions).map((key) => {
-        const definition = records[key].fields.definition || '';
-        const placeholder = unpublishable(definition);
-        if (placeholder) {
-          notes.push(`${key} has a placeholder definition: published with the placeholder flag and no summary.`);
-        }
-        return { name: records[key].title, summary: placeholder ? '' : within(definition, LIMITS.summary, `The summary of ${key}`), placeholder, ...source(key) };
+        const placeholder = unpublishable(records[key].fields.definition);
+        return { name: records[key].title, summary: placeholder ? '' : 'Chain check: summary', placeholder, ...source(key) };
       }),
     },
-    enablers: {
-      line: message('message.home-enablers'),
-      items: present(refs.ref_services).map((key) => ({ name: records[key].title, summary: within(records[key].fields.definition || '', LIMITS.summary, `The summary of ${key}`), ...source(key) })),
-    },
+    enablers: { line: stub('enablers.line'), items: present(refs.ref_services).map((key) => ({ name: records[key].title, summary: 'Chain check: summary', ...source(key) })) },
     markets: {
-      heading: message('message.home-markets'),
-      text: message('message.home-markets-detail'),
-      items: present(refs.ref_markets_featured).map((key) => ({ name: records[key].title, segments: listed(records[key].fields.definition || ''), ...source(key) })),
+      heading: stub('markets.heading'),
+      text: stub('markets.text'),
+      items: parents.map((key) => ({
+        name: records[key].title, ...source(key),
+        segments: present(refs.ref_sub_markets).filter((child) => records[child].references.ref_market === key).map((child) => ({ name: records[child].title, ...source(child) })),
+      })),
     },
     use_cases: {
-      heading: message('message.home-use-cases'),
-      text: message('message.home-use-cases-detail'),
-      items: present(refs.ref_use_cases).map((key) => ({ name: records[key].title, market: records[[].concat(records[key].references.ref_markets || [])[0]]?.title || '', summary: '', ...source(key) })),
+      heading: stub('use_cases.heading'),
+      text: stub('use_cases.text'),
+      items: present(refs.ref_use_cases).map((key) => {
+        const market = records[[].concat(records[key].references.ref_markets || [])[0]];
+        return { name: records[key].title, market: records[market?.references.ref_market]?.title || market?.title || '', summary: 'Chain check: summary', ...source(key) };
+      }),
     },
     leadership: {
-      heading: message('message.home-leadership'),
-      text: message('message.home-leadership-detail'),
+      heading: stub('leadership.heading'),
+      text: stub('leadership.text'),
       groups: Object.fromEntries([['executive', refs.ref_executives], ['senior', refs.ref_senior_leaders], ['practice', refs.ref_practice_leaders]]
         .map(([group, keys]) => [group, present(keys).map((key) => ({ name: records[key].title, job_title: records[key].fields.job_title, ...source(key) }))])),
     },
-    careers: { heading: message('message.home-careers'), text: message('message.home-careers-detail') },
-    closing: message('message.home-closing'),
-    address: hq ? { text: [hq.fields.street_address, hq.fields.city, hq.fields.region].filter(Boolean).join(', '), ...source(hq.key) } : undefined,
+    careers: { heading: stub('careers.heading'), text: stub('careers.text') },
+    closing: stub('closing'),
+    address: hq ? { text: [records[hq].fields.street_address, records[hq].fields.city, records[hq].fields.region].filter(Boolean).join(', '), sources: [source(hq)] } : undefined,
+    omitted: [],
   };
-
-  // The statistic: only an approved claim with a source link is published.
-  const claimKey = present(refs.ref_featured_claim)[0];
   const excludedBy = (prefix) => bundle.excluded.filter((e) => e.referenced_by === ASSEMBLY && e.key.startsWith(prefix));
-  if (claimKey && (records[claimKey].governance.source || []).length) {
-    const claim = records[claimKey];
-    const match = claim.fields.claim_statement.match(/^(\S+)\s+(.*)$/);
-    page.stat = { value: match[1], label: match[2], qualifier: claim.fields.claim_qualifier || '', source_url: claim.governance.source[0], ...source(claimKey) };
-  }
-  else {
+  if (!present(refs.ref_featured_claim).length) {
     const refused = excludedBy('claim.')[0];
-    omitted.push({ section: 'stat', reason: refused ? `${refused.key} is excluded by the CCR (failed test: ${refused.test}).` : 'The assembly has no featured claim that passes for this channel and use.' });
+    page.omitted.push({ section: 'stat', reason: refused ? `${refused.key} is excluded by the CCR (failed test: ${refused.test}).` : 'The assembly has no featured claim that passes for this channel and use.' });
   }
   if (!present(refs.ref_client_refs).length) {
-    omitted.push({ section: 'clients', reason: 'The assembly has no client reference with logo display permission.' });
+    page.omitted.push({ section: 'clients', reason: 'The assembly has no client reference with logo display permission.' });
   }
-  const refusedUseCases = excludedBy('use_case.');
-  if (refusedUseCases.length) {
-    omitted.push({ section: 'use_case_cards', reason: `${refusedUseCases.length} use cases are excluded by the CCR (failed test: ${[...new Set(refusedUseCases.map((e) => e.test))].join(', ')}). The section shows its heading and no cards.` });
+  const segments = page.markets.items.reduce((n, m) => n + m.segments.length, 0);
+  console.log(`   ${page.solutions.items.length} solutions, ${page.enablers.items.length} services, ${page.markets.items.length} markets with ${segments} sub-markets, ${page.use_cases.items.length} use cases, ${Object.values(page.leadership.groups).flat().length} leaders`);
+  page.omitted.forEach((o) => console.log(`   left out: ${o.section}: ${o.reason}`));
+
+  step(7, 'site_check_home_page: the stand-in page must pass');
+  const good = await call(site, 'site_check_home_page', { page }, true);
+  good.checks.forEach((c) => console.log(`   ${c.status.padEnd(12)} ${c.id}${c.guardrail ? ` (${c.guardrail})` : ''}`));
+  if (good.status !== 'would_publish') {
+    failed = true;
+    console.log('   FAILED: the stand-in page was refused:');
+    good.errors.forEach((e) => console.log(`     ${e}`));
   }
 
-  // Counts stated in approved wording, checked against the bundle.
-  const words = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10 };
-  const actual = { markets: page.markets.items.length, enablers: page.enablers.items.length, solutions: page.solutions.items.length };
-  for (const [, word, thing] of page.summary_line.text.toLowerCase().matchAll(/(\w+) (markets|enablers|solutions)/g)) {
-    if (words[word] && words[word] !== actual[thing]) {
-      notes.push(`The approved wording says "${word} ${thing}" and the bundle has ${actual[thing]}.`);
-    }
+  step(8, 'site_check_home_page: the same page with wrong citations must be refused');
+  const probes = [
+    ['a record that is not in the CCR bundle', (p) => p.headline.sources.push({ ccr_key: 'message.home-headline', ccr_revision: 1 }), /not in the CCR's context bundle/],
+    ['a stale revision', (p) => { p.eyebrow.sources[0].ccr_revision += 1000; }, /the CCR's current revision is/],
+    ['a changed name', (p) => { p.enablers.items[0].name += ' Plus'; }, /Copy it exactly/],
+    ['a statistic in running text', (p) => { p.headline.text = 'Chain check: 5x capacity'; }, /statistic in running text/],
+    ['a line of the design preview', (p) => { p.closing.text = "Bring us the problem. We'll bring something that already runs."; }, /repeats wording from the design preview/],
+  ];
+  for (const [what, change, expected] of probes) {
+    const bad = structuredClone(page);
+    change(bad);
+    const result = await call(site, 'site_check_home_page', { page: bad }, true);
+    const ok = result.status === 'would_refuse' && result.errors.some((e) => expected.test(e));
+    failed ||= !ok;
+    console.log(`   ${ok ? 'refused ' : 'NOT REFUSED'}  ${what}${ok ? `: ${result.errors.find((e) => expected.test(e))}` : ''}`);
   }
-  page.omitted = omitted;
-  page.notes = notes.join(' ');
-  console.log(`   ${page.solutions.items.length} solutions, ${page.enablers.items.length} services, ${page.markets.items.length} markets, ${Object.values(page.leadership.groups).flat().length} leaders, ${page.use_cases.items.length} use cases`);
-  omitted.forEach((o) => console.log(`   left out: ${o.section}: ${o.reason}`));
-  notes.forEach((n) => console.log(`   note: ${n}`));
 
-  step(7, 'Check the guardrails');
-  const everyText = JSON.stringify(page).toLowerCase();
-  const banned = (bundle.generation.brand_voice?.fields.vocab_prohibited || []).filter((w) => everyText.includes(w.toLowerCase()));
-  const guardrailResults = Object.fromEntries(bundle.generation.guardrails.map((g) => [g.key, 'passed']));
-  if (banned.length) {
-    guardrailResults['guardrail.prohibited-vocabulary'] = 'warned';
-    console.log(`   prohibited vocabulary found: ${banned.join(', ')}`);
+  if (!publish) {
+    console.log(`\n${failed ? 'CHAIN CHECK FAILED.' : 'Chain check passed.'} Nothing was written to the website CMS or the CCR.`);
   }
-  console.log('   ' + Object.entries(guardrailResults).map(([k, v]) => `${k.split('.')[1]}: ${v}`).join('; '));
-  console.log('   (no statistic, client name or price is on the page, so those rules pass by construction)');
-
-  if (dryRun) {
-    console.log('\nDry run: nothing published.\n');
-    console.log(JSON.stringify(page, null, 2));
+  else if (failed) {
+    console.log('\nCHAIN CHECK FAILED. Nothing was published.');
   }
   else {
-    step(8, 'site_publish_home_page');
+    step(9, 'site_publish_home_page (the stand-in page: this overwrites the published home page)');
     const published = await call(site, 'site_publish_home_page', { page });
     console.log(`   ${published.action}; nodes ${JSON.stringify(published.nodes)}; ${published.page_url}`);
 
-    step(9, 'ccr_log_rendition');
+    step(10, 'ccr_log_rendition');
     const rendition = await call(ccr, 'ccr_log_rendition', {
       assembly_key: ASSEMBLY,
       records_used: bundle.meta.records_used,
       skill_key: bundle.generation.skill.key,
       skill_version: bundle.generation.skill.version,
-      recipe_key: bundle.generation.render_recipe.key,
-      recipe_version: bundle.generation.render_recipe.fields.recipe_version,
-      model: 'none (scripted rehearsal)',
+      recipe_key: recipe.key,
+      recipe_version: recipe.fields.recipe_version,
+      model: 'none (scripted chain check)',
       provider: 'demo-bridge/rehearse.mjs',
-      prompt_hash: createHash('sha256').update(JSON.stringify(page)).digest('hex'),
+      prompt_hash: published.page_hash,
       output_location: published.page_url,
-      guardrail_results: guardrailResults,
+      guardrail_results: published.guardrail_results,
       ...SCOPE,
     });
     console.log(`   rendition ${rendition.rendition_id}, ${bundle.meta.records_used.length} record revisions logged`);
 
-    step(10, 'site_get_home_page (read back)');
+    step(11, 'site_get_home_page (read back)');
     const back = await call(site, 'site_get_home_page');
-    console.log(`   "${back.page.headline}" with ${back.page.leadership.leaders.length} leaders, ${back.page.solutions.items.length} solutions`);
+    console.log(`   "${back.page.headline}" published through ${back.page.published_by}`);
+    console.log('\nThe website CMS now holds the stand-in page, not page copy. Run the skill in Claude Desktop to replace it.');
   }
 }
 catch (error) {
+  failed = true;
   console.error(`\nStopped: ${error.message}`);
   if (error.details) {
     console.error(JSON.stringify(error.details, null, 2));
   }
-  process.exitCode = 1;
 }
 finally {
   await ccr.close();
   await site.close();
+  process.exitCode = failed ? 1 : 0;
 }

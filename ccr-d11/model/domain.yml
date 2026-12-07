@@ -261,6 +261,25 @@ d_market:
     field_buying_process: { label: Buying process, type: long, help: 'Factual procurement path.' }
     field_proof_preference: { label: Preferred proof, type: list, card: unlimited, values: [past performance, CPARS, ROI metrics, case studies, certifications, references] }
 
+# Not in spec 8.3. Added 2 Dec 2026 (docs/build-notes.md, departure 18). The
+# spec models a sub-market as a d_market with a parent market. A separate
+# bundle makes sub-markets a content type an editor can list, filter and
+# create by name, and leaves room for facts only a sub-market has.
+d_sub_market:
+  label: Sub-market
+  group: market
+  schema_org: ''
+  description: 'A segment of a market: a federal department, a state and local sector, an education sector or a commercial industry. Each belongs to one market.'
+  title: { label: Sub-market name, schema: name, help: 'For example "Defense" under Federal.' }
+  fields:
+    field_ref_market: { label: Market, type: ref, target: [d_market], req: true, help: 'The market this sub-market belongs to.' }
+    field_definition: { label: Factual definition, type: text, max: 300, req: true, schema: description, help: 'Who or what the sub-market is, and what Radiant Digital states it delivers there. No claims.' }
+    field_ref_compliance: { label: Compliance requirements, type: term, target: [t_compliance], card: unlimited }
+    field_ref_contract_vehicles: { label: Contract vehicles, type: ref, target: [d_contract_vehicle], card: unlimited }
+    field_ref_personas: { label: Buyer personas, type: ref, target: [d_persona], card: unlimited }
+    field_buying_process: { label: Buying process, type: long, help: 'Factual procurement path.' }
+    field_proof_preference: { label: Preferred proof, type: list, card: unlimited, values: [past performance, CPARS, ROI metrics, case studies, certifications, references] }
+
 d_use_case:
   label: Use case
   group: market
@@ -269,7 +288,7 @@ d_use_case:
   title: { label: Use case name, schema: name, help: 'For example "Revenue leakage detection".' }
   fields:
     field_ref_use_case_group: { label: Use case group, type: term, target: [t_use_case_group] }
-    field_ref_markets: { label: Markets, type: ref, target: [d_market], card: unlimited, req: true }
+    field_ref_markets: { label: Markets, type: ref, target: [d_market, d_sub_market], card: unlimited, req: true, help: 'Markets or sub-markets that face the problem.' }
     field_ref_industry: { label: Industry, type: term, target: [t_industry], card: unlimited }
     field_problem_statement: { label: Problem statement, type: text, max: 500, req: true, help: 'Problem only, no solution language.' }
     field_ref_products: { label: Products, type: ref, target: [d_product], card: unlimited }

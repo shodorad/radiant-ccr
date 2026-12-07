@@ -79,6 +79,33 @@ final class ContextBundleTest extends CcrKernelTestBase {
     $this->assertStringContainsString('message.autonomous-enterprise (effective)', $bundle['failed_references'][0]['keys'][0]);
   }
 
+  public function testRecipeIsTheOldestByDefaultAndCanBeNamed(): void {
+    $this->assembly();
+    $spec = $this->record('g_channel_spec', 'Deck', ['field_ref_channel' => $this->channels['sales-deck'], 'field_output_format' => 'pptx']);
+    $voice = $this->record('g_brand_voice', 'Voice', ['field_ref_scope_org' => $this->org, 'field_archetype' => 'a']);
+    $recipe = fn(string $title, string $key, string $state = 'approved') => $this->record('g_render_recipe', $title, [
+      'field_assembly_bundle' => 'a_company_overview', 'field_ref_channel_spec' => $spec, 'field_ref_brand_voice' => $voice,
+      'field_sections' => ['a | b | c'], 'field_instructions' => 'i', 'field_review_required' => TRUE, 'field_recipe_version' => '0.1.0',
+    ], state: $state, key: $key);
+    $recipe('Standard', 'render_recipe.standard');
+    $recipe('Markets first', 'render_recipe.markets-first');
+    $recipe('Unapproved', 'render_recipe.unapproved', 'draft');
+    $this->openContext();
+    $builder = $this->container->get('ccr_api.context_bundle');
+
+    $default = $builder->build('company_overview.radiant-digital');
+    $this->assertSame('render_recipe.standard', $default['generation']['render_recipe']['key'], 'A second recipe does not change the default');
+
+    $named = $builder->build('company_overview.radiant-digital', NULL, 'render_recipe.markets-first');
+    $this->assertSame('render_recipe.markets-first', $named['generation']['render_recipe']['key']);
+    $this->assertContains('g_render_recipe:render_recipe.markets-first:' . $named['generation']['render_recipe']['revision_id'], $named['meta']['records_used']);
+
+    $this->assertSame('recipe_not_found', $builder->build('company_overview.radiant-digital', NULL, 'render_recipe.nowhere')['error']);
+    $excluded = $builder->build('company_overview.radiant-digital', NULL, 'render_recipe.unapproved');
+    $this->assertSame('recipe_excluded', $excluded['error']);
+    $this->assertSame('state', $excluded['failed_test']);
+  }
+
   public function testMinimumClaimCountIsAppliedAfterFiltering(): void {
     $this->assembly();
     $claim = $this->load($this->claims[0]);

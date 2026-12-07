@@ -3,10 +3,14 @@
     "field_ccr_key": "location.vienna-va-headquarters",
     "title": "Vienna, VA headquarters",
     "field_location_type": "headquarters",
+    "field_street_address": "8229 Boone Blvd, Suite 325",
     "field_city": "Vienna",
     "field_region": "VA",
     "field_country": "US",
     "field_ref_region": "region.americas",
+    "field_source": [
+      "https://radiant.digital/who-we-are"
+    ],
     "field_owning_org": "organization.radiant-digital",
     "field_owner": "admin",
     "field_usage_rights": [
@@ -15,12 +19,154 @@
       "public"
     ],
     "field_sensitivity": "public",
-    "field_street_address": "8229 Boone Blvd, Suite 325",
     "field_allowed_channels": [
       "channel.sales-deck",
       "channel.corporate-website"
     ],
     "field_ai_use": "allowed",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Street address from the preview footer; the model has no postal code field (22182)."
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Address as listed on radiant.digital, read 2 Dec 2026 (not in the 27 Jul snapshot); no owner has verified it. The model has no postal code field (22182).",
+    "_evidence": [
+      {
+        "supports": "street address (page footer); the \"Global Headquarters\" entry omits the suite",
+        "file": null,
+        "quote": "8229 Boone Blvd, Suite 325 Vienna, VA 22182"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "location.mississauga-on-office",
+    "title": "Mississauga, ON office",
+    "field_location_type": "office",
+    "field_street_address": "10-6740 Davand Drive",
+    "field_city": "Mississauga",
+    "field_region": "ON",
+    "field_country": "CA",
+    "field_ref_region": "region.americas",
+    "field_source": [
+      "https://radiant.digital/who-we-are"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Address as listed on radiant.digital, read 2 Dec 2026 (not in the 27 Jul snapshot); no owner has verified it.",
+    "_evidence": [
+      {
+        "supports": "Canada Office",
+        "file": null,
+        "quote": "10-6740 Davand Drive, Mississauga, ON L5T 2K9, Canada"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "location.hyderabad-office",
+    "title": "Hyderabad office",
+    "field_location_type": "office",
+    "field_street_address": "104, Jain Sadguru Capital Park, Silicon Valley, Madhapur",
+    "field_city": "Hyderabad",
+    "field_region": null,
+    "field_country": "IN",
+    "field_ref_region": "region.apac",
+    "field_source": [
+      "https://radiant.digital/who-we-are"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Address as listed on radiant.digital, read 2 Dec 2026 (not in the 27 Jul snapshot); no owner has verified it. The page states no state or region.",
+    "_evidence": [
+      {
+        "supports": "Hyderabad Office",
+        "file": null,
+        "quote": "104, Jain Sadguru Capital Park, Silicon Valley, Madhapur, Hyderabad – 500 081"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "location.bengaluru-office",
+    "title": "Bengaluru office",
+    "field_location_type": "office",
+    "field_street_address": "632/18, 1st Floor, III Business Labs, 10th \"B\" Main Road, 4th Block, Jaya Nagar",
+    "field_city": "Bengaluru",
+    "field_region": null,
+    "field_country": "IN",
+    "field_ref_region": "region.apac",
+    "field_source": [
+      "https://radiant.digital/who-we-are"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Address as listed on radiant.digital, read 2 Dec 2026 (not in the 27 Jul snapshot); no owner has verified it. The page heads this entry \"Bangalore Office\" and writes the city as Bengaluru. It states no state or region.",
+    "_evidence": [
+      {
+        "supports": "Bangalore Office",
+        "file": null,
+        "quote": "632/18, 1st Floor, III Business Labs, 10th “B” Main Road, 4th Block, Jaya Nagar, Bengaluru – 560 011"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "location.singapore-office",
+    "title": "Singapore office",
+    "field_location_type": "office",
+    "field_street_address": "105 Cecil Street, #11-00, The Octagon",
+    "field_city": "Singapore",
+    "field_region": null,
+    "field_country": "SG",
+    "field_ref_region": "region.apac",
+    "field_source": [
+      "https://radiant.digital/who-we-are"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Address as listed on radiant.digital, read 2 Dec 2026 (not in the 27 Jul snapshot); no owner has verified it. The page also lists the United Arab Emirates with no address, so there is no record for it.",
+    "_evidence": [
+      {
+        "supports": "Singapore Office",
+        "file": null,
+        "quote": "105 Cecil Street, #11-00, The Octagon, Singapore – 069534"
+      }
+    ]
   }
 ]

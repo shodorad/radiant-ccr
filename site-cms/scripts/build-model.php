@@ -88,6 +88,15 @@ $types = [
     'field_ccr_sources' => $S('CCR sources', 255, -1),
     'field_omitted' => $S('Sections left out', 1024, -1),
     'field_published_note' => $T('Publish notes'),
+    // Added 2 Dec 2026. What the publish server knows for itself: the
+    // recipe the page was written to, the order of the body sections, the
+    // result of each check it ran, and the MCP client that asked. The model
+    // name is as the model reported it.
+    'field_recipe' => $S('Render recipe (key | revision | version)'),
+    'field_section_order' => $S('Section order', 255, -1),
+    'field_checks' => $S('Checks (id | status | detail)', 1024, -1),
+    'field_published_by' => $S('Published by (MCP client)'),
+    'field_generated_by' => $S('Model, as reported by the model'),
   ]],
 ];
 

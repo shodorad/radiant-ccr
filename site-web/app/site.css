@@ -20,6 +20,13 @@
 .ccr-notes h3{font:600 14px var(--sans);margin:20px 0 6px;color:#FFFFFF}
 .ccr-notes ul{margin:0;padding-left:18px}
 .ccr-notes code{font:400 13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;color:#B9D3DB}
-.ccr-notes table{border-collapse:collapse;width:100%;max-width:980px}
+.ccr-notes table{border-collapse:collapse;width:100%;max-width:1180px}
+.ccr-notes th{font-weight:600;color:#FFFFFF}
+.ccr-who{display:grid;grid-template-columns:max-content 1fr;gap:2px 16px;margin:8px 0 0}
+.ccr-who dt{color:#B9D3DB}
+.ccr-who dd{margin:0}
+.ccr-ok{color:#91C46B}
+.ccr-flag{color:#FFC46B;font-weight:600}
+.ccr-skip{color:#B9D3DB}
 .ccr-notes td,.ccr-notes th{text-align:left;padding:4px 16px 4px 0;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:top}
 .ccr-empty{max-width:60ch;margin:96px auto;padding:32px;border-radius:var(--r-lg);background:var(--surface);border:1px solid var(--edge)}

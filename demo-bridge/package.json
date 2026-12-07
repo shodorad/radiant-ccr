@@ -1,13 +1,17 @@
 {
   "name": "ccr-demo-bridge",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Local stdio MCP servers for the 1 Dec 2026 demo: a pass-through to the ccr-d11 MCP and a publisher for the website CMS.",
+  "description": "Local stdio MCP servers for the home page demo: a pass-through to the ccr-d11 MCP, and a publisher for the website CMS that checks every page against the CCR before it writes.",
   "type": "module",
   "scripts": {
     "ccr": "node ccr.mjs",
     "site": "node site.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "check": "node rehearse.mjs",
+    "evidence": "node evidence.mjs",
+    "trace": "node trace.mjs",
+    "compare": "node compare-runs.mjs"
   },
   "engines": {
     "node": ">=20"

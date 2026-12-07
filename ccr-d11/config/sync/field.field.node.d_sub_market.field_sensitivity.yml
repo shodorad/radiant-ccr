@@ -1,0 +1,28 @@
+uuid: 87b53224-e61e-46b8-bfde-ba1a05527ea4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sensitivity
+    - node.type.d_sub_market
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+id: node.d_sub_market.field_sensitivity
+field_name: field_sensitivity
+entity_type: node
+bundle: d_sub_market
+label: Sensitivity
+description: 'Restricted records are reachable only with the ccr:restricted scope.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

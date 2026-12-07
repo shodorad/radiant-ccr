@@ -1,0 +1,25 @@
+uuid: 927dca14-855a-40c6-aec9-54a473f7cd5d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.d_sub_market
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+id: node.d_sub_market.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: d_sub_market
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

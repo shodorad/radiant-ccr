@@ -26,6 +26,7 @@ dependencies:
     - node.type.d_product_line
     - node.type.d_service
     - node.type.d_solution
+    - node.type.d_sub_market
     - node.type.d_use_case
     - node.type.f_claim
     - node.type.f_client_reference
@@ -99,6 +100,7 @@ permissions:
   - 'create d_product_line content'
   - 'create d_service content'
   - 'create d_solution content'
+  - 'create d_sub_market content'
   - 'create d_use_case content'
   - 'create f_claim content'
   - 'create f_client_reference content'
@@ -154,6 +156,7 @@ permissions:
   - 'edit any d_product_line content'
   - 'edit any d_service content'
   - 'edit any d_solution content'
+  - 'edit any d_sub_market content'
   - 'edit any d_use_case content'
   - 'edit any f_claim content'
   - 'edit any f_client_reference content'
@@ -207,6 +210,7 @@ permissions:
   - 'revert d_product_line revisions'
   - 'revert d_service revisions'
   - 'revert d_solution revisions'
+  - 'revert d_sub_market revisions'
   - 'revert d_use_case revisions'
   - 'revert f_claim revisions'
   - 'revert f_client_reference revisions'
@@ -254,6 +258,7 @@ permissions:
   - 'view d_product_line revisions'
   - 'view d_service revisions'
   - 'view d_solution revisions'
+  - 'view d_sub_market revisions'
   - 'view d_use_case revisions'
   - 'view f_claim revisions'
   - 'view f_client_reference revisions'

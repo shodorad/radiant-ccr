@@ -23,7 +23,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: hero eyebrow. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-headline",
@@ -49,7 +52,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: hero H1. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-everything-we-do",
@@ -75,7 +81,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Everything we do\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-solutions",
@@ -101,7 +110,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Solutions\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-solutions-detail",
@@ -127,7 +139,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Solutions\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-enablers",
@@ -153,7 +168,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: line above the enabler list. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-markets",
@@ -179,7 +197,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Where we work\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-markets-detail",
@@ -205,7 +226,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Where we work\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-use-cases",
@@ -231,7 +255,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Use-case library\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-use-cases-detail",
@@ -257,7 +284,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Use-case library\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-leadership",
@@ -283,7 +313,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Leadership\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-leadership-detail",
@@ -309,7 +342,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Leadership\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-careers",
@@ -335,7 +371,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Careers\" heading. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-careers-detail",
@@ -361,7 +400,10 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: \"Careers\" paragraph. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   },
   {
     "field_ccr_key": "message.home-closing",
@@ -387,6 +429,9 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Preview location: footer statement. Verified by nobody; the approval script records admin and confidence \"self-reported\"."
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: design preview wording."
   }
 ]

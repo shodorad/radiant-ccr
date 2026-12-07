@@ -176,6 +176,12 @@ resourceFields:
     publicName: ref_markets_featured
     enhancer:
       id: ''
+  field_ref_sub_markets:
+    disabled: false
+    fieldName: field_ref_sub_markets
+    publicName: ref_sub_markets
+    enhancer:
+      id: ''
   field_ref_executives:
     disabled: false
     fieldName: field_ref_executives

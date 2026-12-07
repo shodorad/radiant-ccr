@@ -3,7 +3,7 @@
     "field_ccr_key": "solution.ai-governance",
     "title": "AI Governance",
     "field_solution_type": "platform_solution",
-    "field_definition": "Every AI request routed, checked against guardrails, audited and costed in one place.",
+    "field_definition": "Platform solution that routes AI requests, checks them against guardrails, and records audit and cost data for each request.",
     "field_lifecycle_stage": "pilot",
     "field_owning_org": "organization.radiant-digital",
     "field_owner": "admin",
@@ -16,7 +16,7 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Not in the spec. Solution type and lifecycle stage are assumed; both are required and the preview states neither. The preview marks its screen as a placeholder."
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). No owner or SME has verified it. The only source for what AI Governance does is the designer's home page preview (30 Nov 2026); the definition restates that as a plain fact and is not its wording. Not in the spec and not on radiant.digital. A product owner must confirm it before any real use. Solution type and lifecycle stage are assumed; both are required and no source states them."
   },
   {
     "field_ccr_key": "solution.rain",
@@ -35,6 +35,6 @@
     ],
     "field_ai_use": "allowed",
     "field_sensitivity": "public",
-    "field_governance_notes": "DESIGN PREVIEW CONTENT, approved locally for the 1 Dec 2026 demo only (homepage/README.md). Taken from the design preview of the new radiant.digital home page, read 30 Nov 2026. No owner or SME has approved it. Not in the spec. Solution type and lifecycle stage are assumed; both are required and the preview states neither. PLACEHOLDER: the preview says \"One-line description to come\" and marks its screen as a placeholder."
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). No owner or SME has verified it. PLACEHOLDER: no source read states what RAIN is, so it has no definition and the page shows its name only. Solution type and lifecycle stage are assumed."
   }
 ]

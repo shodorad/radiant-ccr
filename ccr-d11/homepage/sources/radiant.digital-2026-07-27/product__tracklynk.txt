@@ -1,0 +1,44 @@
+https://radiant.digital/product/tracklynk
+Tracklynk
+
+[rd-035] ## World Class Customers
+We have a variety of global partners we work with to help them achieve digital transformation.
+
+[rd-223] ## Partners in Progress: We’ll Elevate Your Company with Real-Time Tracking
+Tracklynk is a leader in industrial IoT innovation, offering reliable end-to-end hardware and software solutions for industries with harsh environments focused on the health and safety of personnel in the field. Tracklynk empowers industries with real-time personnel and asset-tracking solutions, ensuring connected worker safety and operational efficiency. Our solutions are designed to be reliable, flexible, and scalable, adapting seamlessly to the evolving needs of any industrial environment.
+
+[rd-224] ## Pacing the Rate of Innovation With Advanced Tracking
+Tracklynk delivers unparalleled business value by providing advanced safety, tracking, and communication solutions designed for industries such as oil and gas. Our solutions support the rapid deployment of devices and critical applications, streamlining data collection and management, automating processes, and offering advanced reporting capabilities to maintain efficiency in challenging environments where traditional solutions fail.
+
+[rd-225] ## Pacing the Rate of Innovation With Advanced Tracking
+Tracklynk products are built for rugged industrial environments and certified for hazardous settings. Our unique Last Mile Network creates a reliable ‘always-on’ network for devices to report status and establish bi-directional communication with field staff in harsh environments, cutting through any wireless frequency interferences.
+
+[rd-226] ## Base Station
+Tracklynk secures networks and improves worker safety in high-stress environments.
+
+[rd-227] ## Reliable Connectivity
+With our Last Mile Network, Tracklynk delivers dependable network performance in extreme and remote locations where traditional methods fail.
+
+[rd-228] ## Enhanced Safety
+Our Real-time monitoring and emergency features improve worker safety and risk management with precision.
+
+[rd-229] ## Optimized Tracking
+Tracklynk solutions enable accurate, timely data on personnel tracking that reduces downtime and boosts efficiency.
+
+[rd-230] ## Cost-Effective Solutions
+Our durable, cost-efficient tracking solution provides extended battery life and balances performance and expenses.
+
+[rd-231] ## Cost-Effective Solutions
+Industry challenges related to personnel tracking and connectivity.
+
+[rd-232] ## Connectivity in Harsh Environments
+Maintaining reliable network performance in challenging environments is crucial. According to research from the International Journal of Distributed Sensor Networks, traditional IoT solutions often struggle in extreme environments, leading to inconsistent connectivity and operational disruptions.
+
+[rd-233] ## Personnel Safety
+Enhancing worker safety with real-time monitoring is crucial, as noted by OSHA reports. Real-time data and emergency response features help mitigate risks and ensure prompt action, improving safety in hazardous environments.
+
+[rd-234] ## Real-Time Tracking
+Research shows that accurate, timely data on assets and personnel is crucial for optimizing operations. Real-time tracking reduces downtime and boosts efficiency by offering up-to-date information for better decision-making and resource management.
+
+[rd-235] ## Cost and Efficiency
+Cost-effective technologies that offer extended battery life and low maintenance can help manage expenses while ensuring reliable performance and reducing operational costs.

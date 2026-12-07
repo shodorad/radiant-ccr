@@ -1,5 +1,3 @@
-_core:
-  default_config_hash: NAOcNnsrVXklyjQ9Q4Ab7_xiGPdwXg1JGrkC1NJQNsw
 targets:
   -
     id: company_overview_deck
@@ -140,34 +138,6 @@ targets:
           field: field_org_type
           value: parent
       -
-        label: 'Positioning theme'
-        bundle: f_message
-        min: 1
-        value:
-          field: field_message_type
-          value: positioning_theme
-      -
-        label: Headline
-        bundle: f_message
-        min: 1
-        value:
-          field: field_message_type
-          value: headline
-      -
-        label: 'Section statements'
-        bundle: f_message
-        min: 5
-        value:
-          field: field_message_type
-          value: supporting_statement
-      -
-        label: 'Call to action'
-        bundle: f_message
-        min: 1
-        value:
-          field: field_message_type
-          value: call_to_action
-      -
         label: 'Product lines'
         bundle: d_product_line
         min: 2
@@ -187,6 +157,10 @@ targets:
         label: Markets
         bundle: d_market
         min: 4
+      -
+        label: Sub-markets
+        bundle: d_sub_market
+        min: 16
       -
         label: 'Leaders with a public profile'
         bundle: d_person

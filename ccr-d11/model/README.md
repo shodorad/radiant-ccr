@@ -12,7 +12,7 @@ pull request (spec section 18).
 | File | Spec section |
 |---|---|
 | `governance.yml` | 7 (shared governance and provenance fields) |
-| `domain.yml` | 8 (18 domain bundles) |
+| `domain.yml` | 8 (18 domain bundles, plus `d_sub_market`, added 2 Dec 2026) |
 | `fragment.yml` | 9 (11 fragment bundles) |
 | `assembly.yml` | 10.1 (6 assembly bundles built in v1.0) |
 | `generation.yml` | 11 (5 generation bundles) |

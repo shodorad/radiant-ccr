@@ -21,7 +21,8 @@
  *  - organizations: a generated placeholder logo when no logo is set
  *
  * A record with "_approve": false in its file is left in draft; its
- * "_reason" is printed. The seed loader ignores keys that start with "_".
+ * "_reason" is printed. A record seeded with "moderation_state": "retired"
+ * is left retired. The seed loader ignores keys that start with "_".
  */
 
 use Drupal\file\Entity\File;
@@ -67,8 +68,13 @@ $mockLogo = function (string $name) use ($logoLabel, $tag): Media {
 
 $keys = [];
 $held = [];
+$retired = [];
 foreach (glob("$path/*/*.json") as $file) {
   foreach (json_decode(file_get_contents($file), TRUE) as $record) {
+    if (($record['moderation_state'] ?? NULL) === 'retired') {
+      $retired[] = $record['field_ccr_key'];
+      continue;
+    }
     if (($record['_approve'] ?? TRUE) === FALSE) {
       $held[$record['field_ccr_key']] = $record['_reason'] ?? 'marked "_approve": false';
       continue;
@@ -136,6 +142,9 @@ if ($held) {
   foreach ($held as $key => $reason) {
     echo "  DRAFT $key\n";
   }
+}
+if ($retired) {
+  echo sprintf("Seeded as retired, not approved: %d.\n", count($retired));
 }
 foreach ($failed as $key => $messages) {
   echo "  NOT APPROVED $key\n";

@@ -1,0 +1,206 @@
+[
+  {
+    "field_ccr_key": "use_case.document-ai-that-sorts-incoming-case-files",
+    "title": "Document AI that sorts incoming case files",
+    "field_ref_markets": [
+      "market.federal"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.grantee-portal-that-answers-in-plain-language",
+    "title": "Grantee portal that answers in plain language",
+    "field_ref_markets": [
+      "market.federal"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.moving-a-benefits-platform-to-cloud-without-downtime",
+    "title": "Moving a benefits platform to cloud without downtime",
+    "field_ref_markets": [
+      "market.federal"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.readiness-reports-from-existing-mission-data",
+    "title": "Readiness reports from existing mission data",
+    "field_ref_markets": [
+      "market.federal"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.case-modules-integrated-into-a-legacy-system",
+    "title": "Case modules integrated into a legacy system",
+    "field_ref_markets": [
+      "market.federal"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.intelligent-automation-for-telecom-service-work",
+    "title": "Intelligent automation for telecom service work",
+    "field_ref_markets": [
+      "market.commercial"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.licence-renewal-people-finish-in-one-visit",
+    "title": "Licence renewal people finish in one visit",
+    "field_ref_markets": [
+      "market.state-and-local"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.caseload-triage-that-gives-caseworkers-time-back",
+    "title": "Caseload triage that gives caseworkers time back",
+    "field_ref_markets": [
+      "market.state-and-local"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.student-success-signals-from-campus-data",
+    "title": "Student success signals from campus data",
+    "field_ref_markets": [
+      "market.education"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.one-front-door-for-school-system-services",
+    "title": "One front door for school system services",
+    "field_ref_markets": [
+      "market.education"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.real-time-field-asset-tracking-with-tracklynk",
+    "title": "Real-time field asset tracking with Tracklynk",
+    "field_ref_markets": [
+      "market.commercial"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  },
+  {
+    "field_ccr_key": "use_case.member-data-platform-for-a-financial-institution",
+    "title": "Member data platform for a financial institution",
+    "field_ref_markets": [
+      "market.commercial"
+    ],
+    "_approve": false,
+    "_reason": "Retired: design preview wording.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Wording taken from the designer's home page preview for the 1 Dec demo. After the 1 Dec review the page copy is generated from fact records, so this record is retired and no longer retrievable. Kept for history (homepage/README.md).",
+    "moderation_state": "retired"
+  }
+]

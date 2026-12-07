@@ -1,34 +1,89 @@
 # Demo bridge: Claude Desktop to the CCR and the website CMS
 
-Two local MCP servers for the 1 Dec 2026 demo, plus a scripted rehearsal.
-Local only.
+Two local MCP servers, and the scripts that prove what they did. Local only.
 
 ```
 CCR (ccr-d11)  ──ccr.mjs──▶  Claude Desktop  ──site.mjs──▶  Website CMS (site-cms)
-                              writes the page                    │ JSON:API
-                                                                 ▼
-                                                        Front end (site-web)
+ facts + rules                writes the copy       │            │ JSON:API
+      ▲                                             │            ▼
+      └────────── site.mjs reads the CCR to check ──┘   Front end (site-web)
 ```
+
+The two Drupals are separate sites with separate databases. Claude reads the
+CCR through one connector and writes to the website CMS through the other.
+The write is **JSON:API**, made by `site.mjs` signed in as the CMS's
+`publisher` user, when Claude calls the `site_publish_home_page` tool. There
+is no browser automation and no shared database.
 
 | File | What it does |
 |---|---|
-| `ccr.mjs` | Passes `tools`, `prompts` and `resources` calls through to the ccr-d11 MCP (`POST /mcp/post`). Signs in as the `rendering-service` client and renews the token. Adds no tools and reads no content itself |
-| `site.mjs` | Three tools for the website CMS: `site_get_home_page_model`, `site_publish_home_page`, `site_get_home_page` |
-| `site-cms.mjs` | The validation rules and JSON:API calls behind `site.mjs` |
-| `rehearse.mjs` | Runs the skill's steps through both servers with no model, copying CCR values field by field. A check of the chain, and the fallback if the live run fails |
+| `ccr.mjs` | Passes `tools`, `prompts` and `resources` calls through to the ccr-d11 MCP (`POST /mcp/post`). Signs in as the `rendering-service` client. Adds no tools and reads no content itself |
+| `site.mjs` | Four tools for the website CMS: `site_get_home_page_model`, `site_check_home_page`, `site_publish_home_page`, `site_get_home_page` |
+| `site-cms.mjs` | The page shape, the character limits, the structural checks and the JSON:API calls |
+| `checks.mjs` | The checks that need the CCR: are the cited records real, are the figures approved, was the recipe followed |
+| `ccr-client.mjs`, `local.mjs` | Sign-in to the CCR; local settings, the call log and the run archive |
+| `preview-copy.json` | The design preview's wording. Never sent to the model; used only to refuse a line that repeats it |
 
-## Why a bridge
+## What changed on 2 Dec 2026
 
-The CCR's MCP is HTTP with OAuth on a local DDEV address. Claude Desktop's
-own connectors are reached from Anthropic's side and cannot see a local
-address, and the `claude-desktop` OAuth client waits on hosting and Entra.
-So everyone using this bridge is one service account. Say so in the demo:
-per-user sign-in is in the build notes as not done yet.
+On 1 Dec the page on screen had been published by `rehearse.mjs`, which
+copied stored messages field by field. Those messages were the design
+preview's copy. Nothing had been generated.
+
+- The CCR now holds facts with sources and no stored page copy
+  (`ccr-d11/homepage/README.md`).
+- The render recipe says, per field, what to write and which kinds of record
+  may feed it.
+- A generated field is `{ text, sources: [{ ccr_key, ccr_revision }, ...] }`:
+  it lists **every** record it was written from.
+- `site.mjs` no longer takes the model's word. Before it writes, it reads
+  the same context bundle from the CCR and checks the page against it.
+- `rehearse.mjs` is a chain check. It writes nothing unless told to, and
+  what it would write says "Chain check" in every line.
+
+## What the publish server checks
+
+`site_publish_home_page` publishes nothing when a check fails, and says
+which. `site_check_home_page` runs the same checks and never publishes.
+
+Without the CCR (`site-cms.mjs`):
+
+- every generated text lists at least one source; every source and item has
+  a CCR key and revision; the page names its render recipe
+- no value starts with `PLACEHOLDER`, `[MOCK]` or `[ASSUMED]`
+- no text is over its limit or contains markup
+- a statistic has a source link
+- a missing section is listed under `omitted`
+
+Against the CCR (`checks.mjs`):
+
+| Check | Refuses when | Guardrail |
+|---|---|---|
+| `sources-in-the-ccr` | a cited record is not in the home page context bundle, is excluded, or is cited at a revision that is not current | |
+| `recipe-followed` | the recipe is not the one the CCR returns; a field cites a kind of record its recipe line does not name; the sections are not in recipe order | |
+| `copied-values` | a name, job title, sub-market, order, address or statistic differs from its record; a sub-market sits under the wrong market; a placeholder solution has a summary | |
+| `figures-and-counts` | a figure is in no record cited for that field; a count ("four markets") is not the number on the page; a ranking ("leading") has no record behind it | `approved-claims-only` |
+| `statistics-link-to-source` | a percentage or multiplier appears in running text; the statistic's link is not the one the CCR holds | `web-statistics-link-to-source` |
+| `prohibited-vocabulary` | a word on the brand voice's prohibited list is used (this guardrail's severity is "warn", so it publishes and reports) | `prohibited-vocabulary` |
+| `brand-voice-style` | an em dash or a contrast statement, when the brand voice has those rules | |
+| `client-naming` | the text names a client the CCR excludes | `client-naming` |
+| `pricing` | a price with no package record cited | `pricing-visibility` |
+| `federal-sensitivity` | flags a restricted record for human review | `federal-sensitivity` |
+| `brand-separation` | a Tracklynk message, feature or claim record is cited | `brand-separation` |
+| `not-the-preview-wording` | a line repeats the design preview | |
+
+A check tied to a guardrail follows that guardrail's **severity in the
+CCR**: change the severity there and the behaviour here changes. A guardrail
+the CCR does not return for the channel is not applied. A guardrail with no
+test here is reported as `not_checked`, never as `passed`. The results go
+back to Claude, onto the page (`?notes=1`) and into the CCR's rendition log.
+
+`npm test` covers these (39 tests).
 
 ## Before a run
 
 ```bash
-# 1. The CCR, with the home page content loaded and a known client secret
+# 1. The CCR, with the home page facts loaded and a known client secret
 cd ccr-d11 && ddev start
 ./scripts/load-homepage.sh                      # once; see homepage/README.md
 ddev exec "CCR_OAUTH_SECRET_RENDERING_SERVICE=demo-secret drush ccr:oauth-clients"
@@ -41,82 +96,110 @@ cd ../site-web && npm run dev
 
 # 4. This folder
 cd ../demo-bridge && npm install
+cp .env.example .env                            # then set the two secrets (local demo: demo-secret, demo-publisher)
+node check-no-preview.mjs                       # the CCR hands the model nothing from the preview
+node rehearse.mjs                               # the chain works and the checks refuse what they should
 ```
 
 Port 3010, not 3000: something else on this machine already uses 3000.
 
-## Rehearsal (no model)
-
-```bash
-CCR_CLIENT_SECRET=demo-secret SITE_PUBLISHER_PASS=demo-publisher node rehearse.mjs --dry-run   # prints the page
-CCR_CLIENT_SECRET=demo-secret SITE_PUBLISHER_PASS=demo-publisher node rehearse.mjs             # publishes and logs
-```
-
-It ends with a home page in the website CMS (1 page, 5 solutions, 6
-services, 4 markets, 13 leaders) and a rendition row in the CCR at
-https://ccr-d11.ddev.site/admin/content/ccr-renditions listing all 58
-record revisions used. The rendition names the model as "none (scripted
-rehearsal)".
+`.env` lets `site.mjs` sign in to the CCR for its checks without anyone
+editing Claude Desktop's config. What Claude Desktop's config sets wins.
 
 ## Claude Desktop
 
-Add two entries to `mcpServers` in
-`~/Library/Application Support/Claude/claude_desktop_config.json`, next to
-`radiant-ccr`. Leave `radiant-ccr` as it is: it is the Drupal 10 POC for the
-4 Dec demo. Use the absolute path of your `node` (`which node`) and of this
-folder, then restart Claude Desktop.
+`mcpServers` in `~/Library/Application Support/Claude/claude_desktop_config.json`
+has two entries, next to `radiant-ccr`. Leave `radiant-ccr` as it is: it is
+the Drupal 10 POC for the 4 Dec demo. Restart Claude Desktop after any change
+to the bridge's code: it starts the servers once and keeps them.
 
 ```json
 "ccr-d11": {
   "command": "/absolute/path/to/node",
   "args": ["/absolute/path/to/Radiant-CCR-MCP/demo-bridge/ccr.mjs"],
-  "env": {
-    "CCR_URL": "http://ccr-d11.ddev.site",
-    "CCR_CLIENT_SECRET": "demo-secret"
-  }
+  "env": { "CCR_URL": "http://ccr-d11.ddev.site", "CCR_CLIENT_SECRET": "demo-secret" }
 },
 "radiant-site": {
   "command": "/absolute/path/to/node",
   "args": ["/absolute/path/to/Radiant-CCR-MCP/demo-bridge/site.mjs"],
-  "env": {
-    "SITE_CMS_URL": "http://radiant-site.ddev.site",
-    "SITE_PUBLISHER_PASS": "demo-publisher",
-    "SITE_WEB_URL": "http://localhost:3010"
-  }
+  "env": { "SITE_CMS_URL": "http://radiant-site.ddev.site", "SITE_PUBLISHER_PASS": "demo-publisher", "SITE_WEB_URL": "http://localhost:3010" }
 }
 ```
 
 The `http://` addresses are deliberate: Node does not trust DDEV's local
 certificate.
 
-**The run.** In a new chat, pick the `radiant-digital-home` prompt from the
-`ccr-d11` server. Claude calls `ccr_get_context_bundle`, `ccr_list_claims`,
-`ccr_get_generation_rules`, `site_get_home_page_model`, writes the page,
-calls `site_publish_home_page` and then `ccr_log_rendition` with the page
-URL. Refresh http://localhost:3010. Add `?notes=1` to see what was left out
-and which CCR record and revision each line came from.
+## The live run, and the proof
 
-## What the publish server refuses
+1. **Restart Claude Desktop.** New chat. Only the `ccr-d11` and
+   `radiant-site` connectors on; web search off; nothing pasted into the chat.
+2. Click +, choose `ccr-d11`, pick the **`radiant-digital-home`** prompt, send.
+   Allow each tool request. Claude calls `ccr_get_context_bundle`,
+   `ccr_list_claims`, `ccr_get_generation_rules`, `site_get_home_page_model`,
+   writes the page, calls `site_publish_home_page` (again if it is refused)
+   and `ccr_log_rendition`.
+3. Refresh http://localhost:3010. Add `?notes=1` for who published it, what
+   was checked, what was left out and the records behind every line.
+4. **Evidence that Claude did it:** `node evidence.mjs --minutes 15`. Expect
+   the client `claude-ai` in the bridge's call log, the same calls in Claude
+   Desktop's own logs, and a rendition that names a model.
+5. **Evidence it is generated:** run the prompt a second time in a new chat,
+   then `node compare-runs.mjs`. The wording should differ and the copied
+   facts should not.
+6. **A fact changes the page:** edit a fact in the CCR (or add a sub-market to
+   Federal and to the assembly), approve it, run again, and `node trace.mjs`
+   shows the new revision behind the line.
+7. **Not tied to the mockup:** in a new chat, run
+   **`radiant-digital-home-markets-first`**. Same facts, second recipe: the
+   markets and their problems lead, the headline starts from who is served.
+8. After a good run, snapshot both databases:
+   `ddev snapshot --name generated-YYYYMMDD` in `ccr-d11` and in `site-cms`.
 
-`site_publish_home_page` publishes nothing when any of these is true, and
-says which:
+| Script | Answers |
+|---|---|
+| `node evidence.mjs` | Who called what: the bridge's log, Claude Desktop's logs, the page, the renditions |
+| `node trace.mjs [--out trace.md]` | For every line: text, CCR records and revisions, recipe rule |
+| `node compare-runs.mjs [--out compare.md]` | Two runs: wording against facts |
+| `node check-no-preview.mjs [--dump]` | What the CCR hands the model, compared with the preview. `--dump` writes it to `logs/model-input.json` |
+| `node call.mjs <ccr\|site> <tool> [json]` | One tool call by hand |
 
-- an item has no CCR key or revision
-- a value starts with `PLACEHOLDER`, `[MOCK]` or `[ASSUMED]`
-- text is over its limit, or contains markup
-- a statistic has no source link
-- a section is missing and is not listed under `omitted`
+Every publish is saved to `runs/`, and every tool call to `logs/calls.jsonl`
+with the name the MCP client gave (`claude-ai` for Claude Desktop,
+`rehearsal-*` for the chain check). Neither folder is committed.
 
-`npm test` covers these rules (8 tests).
+## The chain check (no model)
+
+```bash
+node rehearse.mjs                                                     # writes nothing
+node rehearse.mjs --recipe render_recipe.radiant-digital-home-markets-first
+node rehearse.mjs --publish                                           # see the warning below
+```
+
+It makes the skill's calls, builds a stand-in page whose every generated
+line reads "Chain check: <field>", and confirms the checks pass it and
+refuse five tampered copies (an invented record, a stale revision, a changed
+name, a statistic in running text, a line of the preview).
+
+`--publish` also writes that stand-in page over the published home page and
+logs a rendition with the model "none (scripted chain check)". It is for
+testing the write path. **Never run it before a review**, and if its output
+is ever on screen, say so.
+
+## Why a bridge, and what is still local
+
+The CCR's MCP is HTTP with OAuth on a local DDEV address. Claude Desktop's
+own connectors are reached from Anthropic's side and cannot see a local
+address, and the `claude-desktop` OAuth client waits on hosting and Entra.
+So everyone using this bridge is one service account. Per-user sign-in is in
+the build notes as not done yet.
 
 ## If the live run fails
 
-Both databases were snapshotted after a good rehearsal on 30 Nov 2026:
-
 ```bash
-cd site-cms && ddev snapshot restore rehearsed-20261130
-cd ccr-d11  && ddev snapshot restore homepage-rehearsed-20261130
+cd site-cms && ddev snapshot restore pre-review-plan-20261202   # the 30 Nov page (the preview's copy)
+cd ccr-d11  && ddev snapshot restore pre-review-plan-20261202   # the CCR before the 2 Dec rework
 ```
 
-`rehearsal-home-page.jpg` is the page as it rendered then. Or run
-`rehearse.mjs` live: it shows the same calls with their results.
+Those restore the state shown on 1 Dec, which does not meet the review's
+test. A better fallback is the newest file in `runs/` and its trace
+(`node trace.mjs`): a page a model wrote, with its evidence.
