@@ -1,0 +1,30 @@
+uuid: 84edc5dc-aad0-4558-a6e0-9fb763d5e5fc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_founded_year
+    - node.type.d_organization
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: foundingDate
+_core:
+  default_config_hash: j3vik0QJ6O_j4kzEC2moZGL195ebYkJYJqjkj6JcFf8
+id: node.d_organization.field_founded_year
+field_name: field_founded_year
+entity_type: node
+bundle: d_organization
+label: Founded
+description: 'schema.org foundingDate.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

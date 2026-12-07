@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sensitivity
+    - node.type.d_platform
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+id: node.d_platform.field_sensitivity
+field_name: field_sensitivity
+entity_type: node
+bundle: d_platform
+label: Sensitivity
+description: 'Restricted records are reachable only with the ccr:restricted scope.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

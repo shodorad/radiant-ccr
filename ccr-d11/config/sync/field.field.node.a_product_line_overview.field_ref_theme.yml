@@ -1,0 +1,39 @@
+uuid: 69b295bf-2312-4923-b92e-b71fb57e8c17
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_theme
+    - node.type.a_product_line_overview
+    - node.type.f_message
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:theme'
+    ref_filter:
+      field: field_message_type
+      values:
+        - positioning_theme
+_core:
+  default_config_hash: iW9Y8Q5mvM3PSG7gyn_4f8nJmb7yFYGB6UaEhyHesaw
+id: node.a_product_line_overview.field_ref_theme
+field_name: field_ref_theme
+entity_type: node
+bundle: a_product_line_overview
+label: 'Positioning theme'
+description: 'Positioning theme.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_message: f_message
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,23 @@
+uuid: e91ddf89-646a-473a-af53-6cfb1e2c1e97
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_severity
+    - node.type.g_guardrail
+  module:
+    - options
+_core:
+  default_config_hash: 7TwGgy5-QSzp5yuYsx3RO2RXanANVK4kj9e-2Wa2W4g
+id: node.g_guardrail.field_severity
+field_name: field_severity
+entity_type: node
+bundle: g_guardrail
+label: Severity
+description: Severity.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

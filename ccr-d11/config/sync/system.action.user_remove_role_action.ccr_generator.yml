@@ -1,0 +1,14 @@
+uuid: fbde0023-547f-40b8-8416-08d722617043
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_generator
+  module:
+    - user
+id: user_remove_role_action.ccr_generator
+label: 'Remove the Generator role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: ccr_generator

@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: offer
+    schema_org: Brand
+    rules: {  }
+name: 'Product line'
+type: d_product_line
+description: 'Tracklynk.ai and Cockpit.ai at launch. schema.org Brand.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

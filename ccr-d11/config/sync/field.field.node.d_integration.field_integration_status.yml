@@ -1,0 +1,23 @@
+uuid: 61d10f84-96bf-41e5-89c5-ccb648c7d61a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_integration_status
+    - node.type.d_integration
+  module:
+    - options
+_core:
+  default_config_hash: jGxqUp0HqjuhIonxkklqdgfb4dlRBpiNfEd2ZJHuYu8
+id: node.d_integration.field_integration_status
+field_name: field_integration_status
+entity_type: node
+bundle: d_integration
+label: Status
+description: Status.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_received_date
+    - node.type.f_recognition
+  module:
+    - datetime
+id: node.f_recognition.field_received_date
+field_name: field_received_date
+entity_type: node
+bundle: f_recognition
+label: 'Date received'
+description: 'Date received.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

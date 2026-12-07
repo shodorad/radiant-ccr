@@ -1,0 +1,26 @@
+uuid: ed47b4fd-17f5-4835-88aa-f0b44bced1c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_definition
+    - taxonomy.vocabulary.t_use_case_group
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 300
+_core:
+  default_config_hash: 5A6_VDX8d80N8NokhWGodcSF45xPea1lEYNpGPExxlk
+id: taxonomy_term.t_use_case_group.field_definition
+field_name: field_definition
+entity_type: taxonomy_term
+bundle: t_use_case_group
+label: Definition
+description: 'SKOS definition.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

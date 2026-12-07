@@ -1,0 +1,26 @@
+uuid: 00db0fbe-e430-488e-9e9a-1b15133c2d7a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_governance_notes
+    - node.type.f_metric
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: zksaX4qA2IfOq8y1iFt_eaY6MhK7dJCLIPUik0Q8id0
+id: node.f_metric.field_governance_notes
+field_name: field_governance_notes
+entity_type: node
+bundle: f_metric
+label: 'Governance notes'
+description: 'Conditions, restrictions and approval context. Never indexed and never sent to the rendering service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

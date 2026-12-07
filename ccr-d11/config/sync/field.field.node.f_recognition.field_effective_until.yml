@@ -1,0 +1,27 @@
+uuid: c3582905-00e1-4f4c-a42d-528333e30665
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_effective_until
+    - node.type.f_recognition
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: lfb9vUUMB8PsVb_fzYxXafyayRl_tjMPTwJIboF-_rg
+id: node.f_recognition.field_effective_until
+field_name: field_effective_until
+entity_type: node
+bundle: f_recognition
+label: 'Effective until'
+description: 'End of validity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,28 @@
+uuid: 32b93d7a-e7a8-4b92-afbc-8c4cf31ebb10
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verified_on
+    - node.type.g_guardrail
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:generatedAtTime'
+_core:
+  default_config_hash: p7nUFmNaeWz-ITbSaivfnC7zXaBo2ZTaHiz-rr1zyZY
+id: node.g_guardrail.field_verified_on
+field_name: field_verified_on
+entity_type: node
+bundle: g_guardrail
+label: 'Verified on'
+description: 'Date of verification. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_api
+    - ccr_governance
+    - field_permissions
+    - mcp
+    - system
+id: ccr_rendering_service
+label: 'Rendering service'
+weight: 8
+is_admin: false
+permissions:
+  - 'access ccr content'
+  - 'access content'
+  - 'create ccr_rendition'
+  - 'use mcp server'
+  - 'view ccr_rendition'
+  - 'view field_ai_use'
+  - 'view field_allowed_channels'
+  - 'view field_ccr_key'
+  - 'view field_client_naming'
+  - 'view field_confidence'
+  - 'view field_effective_from'
+  - 'view field_effective_until'
+  - 'view field_governance_notes'
+  - 'view field_review_by'
+  - 'view field_sensitivity'
+  - 'view field_usage_rights'
+  - 'view field_verified_by'
+  - 'view field_verified_on'

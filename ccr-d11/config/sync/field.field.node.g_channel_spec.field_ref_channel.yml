@@ -1,0 +1,35 @@
+uuid: f40c0ee3-2b21-4fe0-b221-a79065e7e5b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_channel
+    - node.type.g_channel_spec
+    - taxonomy.vocabulary.t_channel
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:channel'
+_core:
+  default_config_hash: lIhDKhziSCZDGX062FVqeuea3ULsQBG8CAbrMCYFj0Y
+id: node.g_channel_spec.field_ref_channel
+field_name: field_ref_channel
+entity_type: node
+bundle: g_channel_spec
+label: Channel
+description: Channel.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_channel: t_channel
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

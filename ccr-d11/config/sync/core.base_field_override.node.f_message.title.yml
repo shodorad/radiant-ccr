@@ -1,0 +1,20 @@
+uuid: 228d59e8-423c-4794-ad8e-3af18c97627f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_message
+_core:
+  default_config_hash: _1Kqlc-88hrNytDd-PQNHA2oeMdPD_F-fdnnoUVjGkw
+id: node.f_message.title
+field_name: title
+entity_type: node
+bundle: f_message
+label: Label
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

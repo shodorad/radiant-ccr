@@ -1,0 +1,23 @@
+uuid: 86450d75-b858-4d25-9473-a944e9e6c820
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_lifecycle_stage
+    - node.type.d_solution
+  module:
+    - options
+_core:
+  default_config_hash: PxZ71rbTKPt0g-1hFLfoBYq0BaNC_QWnrwn3MwBEerE
+id: node.d_solution.field_lifecycle_stage
+field_name: field_lifecycle_stage
+entity_type: node
+bundle: d_solution
+label: 'Lifecycle stage'
+description: 'Lifecycle stage.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

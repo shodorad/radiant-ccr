@@ -1,0 +1,35 @@
+uuid: e8bdfdae-41fe-4ccc-b0a1-68dc0f560bb2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: 10xcYCVclWAvO4IfADM2ADQ4wjoCEebCxNMfp3fB5aI
+id: node.field_value_range
+field_name: field_value_range
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: under_1m
+      label: 'under 1M'
+    -
+      value: 1m_5m
+      label: '1M to 5M'
+    -
+      value: 5m_25m
+      label: '5M to 25M'
+    -
+      value: over_25m
+      label: 'over 25M'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

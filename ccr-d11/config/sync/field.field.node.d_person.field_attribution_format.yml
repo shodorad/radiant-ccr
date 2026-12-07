@@ -1,0 +1,23 @@
+uuid: f6e36b37-336b-4e7d-b79a-e4eca43d48b9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_attribution_format
+    - node.type.d_person
+  module:
+    - options
+_core:
+  default_config_hash: TD3-Mi7FLDydEl4TyYx1asrkbhHoR2Ib5M4WawdzoTA
+id: node.d_person.field_attribution_format
+field_name: field_attribution_format
+entity_type: node
+bundle: d_person
+label: 'Attribution format'
+description: 'Attribution format.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

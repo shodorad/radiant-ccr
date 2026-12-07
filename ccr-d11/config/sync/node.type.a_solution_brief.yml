@@ -1,0 +1,21 @@
+uuid: 468afad3-30a0-4627-884e-33f55ccbab0a
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: assembly
+    group: ''
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: 81EehU-UVUb8LrNTzbBnr-_Xk1ed249sif5HTwatAYk
+name: 'Solution brief'
+type: a_solution_brief
+description: 'One solution for a market. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

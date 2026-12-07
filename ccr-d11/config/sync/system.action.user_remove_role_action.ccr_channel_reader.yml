@@ -1,0 +1,14 @@
+uuid: 22dcc7d1-8e97-4bae-9cb0-498ac1156a7a
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_channel_reader
+  module:
+    - user
+id: user_remove_role_action.ccr_channel_reader
+label: 'Remove the Channel reader role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: ccr_channel_reader

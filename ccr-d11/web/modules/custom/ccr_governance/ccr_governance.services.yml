@@ -1,0 +1,40 @@
+services:
+  _defaults:
+    autowire: true
+
+  logger.channel.ccr_governance:
+    parent: logger.channel_base
+    arguments: ['ccr_governance']
+
+  Drupal\ccr_governance\CcrModel: ~
+  ccr_governance.model:
+    alias: Drupal\ccr_governance\CcrModel
+    public: true
+
+  Drupal\ccr_governance\GovernanceContext: ~
+  ccr_governance.context:
+    alias: Drupal\ccr_governance\GovernanceContext
+    public: true
+
+  Drupal\ccr_governance\RefusalLog:
+    arguments:
+      $logger: '@logger.channel.ccr_governance'
+  ccr_governance.refusal_log:
+    alias: Drupal\ccr_governance\RefusalLog
+    public: true
+
+  Drupal\ccr_governance\Retrievability: ~
+  ccr_governance.retrievability:
+    alias: Drupal\ccr_governance\Retrievability
+    public: true
+
+  Drupal\ccr_governance\Automation:
+    arguments:
+      $logger: '@logger.channel.ccr_governance'
+  ccr_governance.automation:
+    alias: Drupal\ccr_governance\Automation
+    public: true
+
+  Drupal\ccr_governance\EventSubscriber\GovernedRequestSubscriber:
+    tags:
+      - { name: event_subscriber }

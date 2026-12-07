@@ -1,0 +1,21 @@
+uuid: ca566dd8-eb4b-47a0-8133-5424dd2488c1
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: assembly
+    group: ''
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: pOMlr4v0TZiCqHSkshyMzks4mjSulfe7Y3n5rhhvVGc
+name: 'Product overview'
+type: a_product_overview
+description: 'One product in depth. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

@@ -1,0 +1,23 @@
+uuid: 4acf9cdd-6cf8-45ee-95a4-6c0a6ae55c1a
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: J0Q8lg6aLWRE-MC7_6uPBVXr8UxFAe6tqT3rJ0fyQwA
+id: node.field_pains
+field_name: field_pains
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

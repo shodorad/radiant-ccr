@@ -1,0 +1,26 @@
+[
+  {
+    "field_ccr_key": "case_category.customer",
+    "name": "Customer"
+  },
+  {
+    "field_ccr_key": "case_category.workforce",
+    "name": "Workforce"
+  },
+  {
+    "field_ccr_key": "case_category.public",
+    "name": "Public"
+  },
+  {
+    "field_ccr_key": "case_category.products-and-services",
+    "name": "Products and services"
+  },
+  {
+    "field_ccr_key": "case_category.infrastructure-and-data",
+    "name": "Infrastructure and data"
+  },
+  {
+    "field_ccr_key": "case_category.organization",
+    "name": "Organization"
+  }
+]

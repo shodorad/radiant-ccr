@@ -1,0 +1,21 @@
+uuid: 697d78b7-6d3e-431f-a2d4-f5af97742c24
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_goals
+    - node.type.d_persona
+_core:
+  default_config_hash: 2Cc7_NsYQEO3SMNFjwdj86m5XV7L01XtypgXDmEnbBM
+id: node.d_persona.field_goals
+field_name: field_goals
+entity_type: node
+bundle: d_persona
+label: Goals
+description: Goals.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

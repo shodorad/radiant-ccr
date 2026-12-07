@@ -1,0 +1,27 @@
+uuid: eb0c63e5-7720-4263-a961-ae416378cc16
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_naming
+    - node.type.d_location
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: 71hxzBEo8NkcQDRsuAvf_tbmYnlkSCkbtzNkKwo9DNc
+id: node.d_location.field_client_naming
+field_name: field_client_naming
+entity_type: node
+bundle: d_location
+label: 'Client naming'
+description: 'Required where a client is referenced. Anonymized replaces the client name with its anonymized label and strips logos; prohibited withholds the client entirely.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

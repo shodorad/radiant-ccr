@@ -1,0 +1,22 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_years_experience
+    - node.type.d_person
+id: node.d_person.field_years_experience
+field_name: field_years_experience
+entity_type: node
+bundle: d_person
+label: 'Years of experience'
+description: 'Years of experience.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

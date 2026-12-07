@@ -1,0 +1,25 @@
+uuid: a72e4bc1-defe-4cfa-9496-e7c01c96284a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_design_tokens
+    - node.type.g_channel_spec
+  module:
+    - link
+_core:
+  default_config_hash: OA-zz9H9-ymSWfgaDsfXCF1AF2xi3cm_EhCRWEifOEg
+id: node.g_channel_spec.field_design_tokens
+field_name: field_design_tokens
+entity_type: node
+bundle: g_channel_spec
+label: 'Design tokens'
+description: 'Link to the governing design system.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

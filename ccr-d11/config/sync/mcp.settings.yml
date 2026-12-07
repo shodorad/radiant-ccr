@@ -1,0 +1,47 @@
+_core:
+  default_config_hash: G1fP_Viz2F-TkFxY_7EWluwPcwl7bL3ZziTHtxYS4Tk
+enable_auth: false
+auth_settings: {  }
+plugins:
+  ccr:
+    enabled: true
+    roles:
+      - ccr_rendering_service
+      - ccr_generator
+    config: {  }
+    tools: {  }
+  general:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  content:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  jsonapi:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  drush:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  tools:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  aif:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  aia:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }

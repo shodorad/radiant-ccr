@@ -1,0 +1,26 @@
+uuid: 51e94dde-cc44-4bf7-ae00-8a2c19af6acc
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: assembly
+    group: ''
+    schema_org: ''
+    rules:
+      -
+        type: min_count
+        fields:
+          - field_ref_claims
+        count: 3
+_core:
+  default_config_hash: yxNbNXbaTi5fNea8CXS9w6m9HptusTgTVJJ9-whAzMI
+name: 'Company overview'
+type: a_company_overview
+description: 'Source for the company overview deck and the radiantdigital.ai about content. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

@@ -1,0 +1,21 @@
+uuid: 7a78837d-17e8-4d01-9b0f-0985327e53aa
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: lwqzYsKn6ou_Wy7wNJ03jAAJ5xgUeU7MZzAT30-w-Jw
+id: node.field_ref_persona
+field_name: field_ref_persona
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

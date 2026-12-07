@@ -1,0 +1,30 @@
+uuid: d2038891-c5c0-475b-93c5-9aca3eb2c0cb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_price
+    - node.type.d_package
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: price
+_core:
+  default_config_hash: WlFvfAZCbznjp9Ha5E954qXZdE2XFMwbp4rIfNnRs9A
+id: node.d_package.field_price
+field_name: field_price
+entity_type: node
+bundle: d_package
+label: Price
+description: 'Visibility is controlled by usage rights. schema.org price.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: decimal

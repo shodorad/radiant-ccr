@@ -1,0 +1,38 @@
+uuid: 38a35082-daaf-4a44-8967-d130271e050b
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: X7ExkELGBwh5yVHUtsfC9ydpKDa3vk52vYbeRKRNOqE
+id: node.field_deployment_options
+field_name: field_deployment_options
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: saas
+      label: SaaS
+    -
+      value: dedicated_cloud_tenant
+      label: 'dedicated cloud tenant'
+    -
+      value: government_cloud
+      label: 'government cloud'
+    -
+      value: on_premises
+      label: on-premises
+    -
+      value: device
+      label: device
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

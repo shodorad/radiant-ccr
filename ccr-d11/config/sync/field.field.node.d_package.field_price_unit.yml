@@ -1,0 +1,27 @@
+uuid: 94d05da2-7741-4f29-8f89-666f869e8915
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_price_unit
+    - node.type.d_package
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    schema_org: unitText
+_core:
+  default_config_hash: x_wECIAb1Ncxx6ix42Qn1tF7hzr7-Ca0FTkDgPOeMtM
+id: node.d_package.field_price_unit
+field_name: field_price_unit
+entity_type: node
+bundle: d_package
+label: 'Price unit'
+description: 'schema.org unitText.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

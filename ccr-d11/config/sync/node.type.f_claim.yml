@@ -1,0 +1,36 @@
+uuid: 6c455196-4113-47f7-a754-f4c9cee8601f
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: fragment
+    group: ''
+    schema_org: ''
+    rules:
+      -
+        type: one_of
+        fields:
+          - field_ref_subject_org
+          - field_ref_subject_product
+          - field_ref_subject_service
+      -
+        type: required_if
+        fields:
+          - field_ref_metrics
+        when_field: field_claim_type
+        operator: in
+        values:
+          - performance
+          - scale
+_core:
+  default_config_hash: M7h6HSJOjyBdsX2cU3PtWcvKS_aZ9XufNCk_jz4FmNU
+name: Claim
+type: f_claim
+description: 'Any statement AI is allowed to make about Radiant, a product or a service. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

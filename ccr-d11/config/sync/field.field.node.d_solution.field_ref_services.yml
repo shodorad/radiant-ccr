@@ -1,0 +1,35 @@
+uuid: 0f80e794-521d-4c5b-a5ef-b7d885e982fc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_services
+    - node.type.d_service
+    - node.type.d_solution
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:services'
+_core:
+  default_config_hash: w6a0kSpDvEmX85uu1SC2EMVr0tSrzmgEzQmrqLXWkiA
+id: node.d_solution.field_ref_services
+field_name: field_ref_services
+entity_type: node
+bundle: d_solution
+label: Services
+description: Services.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_service: d_service
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

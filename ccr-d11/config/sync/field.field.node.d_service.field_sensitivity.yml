@@ -1,0 +1,30 @@
+uuid: ba534ba6-e732-486b-83f2-46ee9e9fd736
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sensitivity
+    - node.type.d_service
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: rQakk5UKCwUuKeJIX94kHTFhJggmcf1wm1Zgg-5JSag
+id: node.d_service.field_sensitivity
+field_name: field_sensitivity
+entity_type: node
+bundle: d_service
+label: Sensitivity
+description: 'Restricted records are reachable only with the ccr:restricted scope.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

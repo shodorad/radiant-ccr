@@ -1,0 +1,21 @@
+uuid: 8a8b90c1-556b-4f66-aa88-ab82642ddf99
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: fragment
+    group: ''
+    schema_org: Review
+    rules: {  }
+_core:
+  default_config_hash: Cn8UA61wZ9ejETl28vbtzxKpeRMezoneT-UWuHEnfaI
+name: Testimonial
+type: f_testimonial
+description: 'schema.org Review.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

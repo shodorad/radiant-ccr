@@ -1,0 +1,20 @@
+uuid: b30c464a-c66c-447c-943b-6ffe0bfec440
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_contract_vehicle
+_core:
+  default_config_hash: 3I819YrvhaovC4wTdTFTElVQwDdmh28iBRhOmr0wh9g
+id: node.d_contract_vehicle.title
+field_name: title
+entity_type: node
+bundle: d_contract_vehicle
+label: 'Vehicle name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

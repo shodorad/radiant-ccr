@@ -1,0 +1,30 @@
+uuid: 7c2d3047-b8ea-4111-8d5f-8f51ff625dd9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usage_rights
+    - node.type.f_team_role
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: FXJagxPPl3j8SzhoZdXY2ketxpRP_wQoH45oy0QpJrA
+id: node.f_team_role.field_usage_rights
+field_name: field_usage_rights
+entity_type: node
+bundle: f_team_role
+label: 'Usage rights'
+description: 'The uses this record may be put to. A request for a use not listed here never receives the record.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

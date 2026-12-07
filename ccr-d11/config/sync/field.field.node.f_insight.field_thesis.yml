@@ -1,0 +1,26 @@
+uuid: 8f30bc75-fbc3-45fd-b85f-5bad9a9cd56c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_thesis
+    - node.type.f_insight
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 500
+_core:
+  default_config_hash: zv-YNH30SmHbP1clcvCr0BLxZCZmAaIMDWiv-_-Cn2Q
+id: node.f_insight.field_thesis
+field_name: field_thesis
+entity_type: node
+bundle: f_insight
+label: Thesis
+description: Thesis.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

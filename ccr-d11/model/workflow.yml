@@ -1,0 +1,62 @@
+# Spec section 13.
+
+workflow:
+  id: ccr_editorial
+  label: CCR editorial
+  default_state: draft
+  states:
+    draft: { label: Draft, published: false, default_revision: false, weight: 0 }
+    in_review: { label: In review, published: false, default_revision: false, weight: 1 }
+    approved: { label: Approved, published: true, default_revision: true, weight: 2 }
+    needs_refresh: { label: Needs refresh, published: true, default_revision: true, weight: 3 }
+    retired: { label: Retired, published: false, default_revision: true, weight: 4 }
+  transitions:
+    # Not in the spec table, but Content Moderation needs them for ordinary
+    # editing: saving a draft again, and recording verification while a
+    # record waits in review. Neither changes state.
+    save_draft: { label: Save draft, from: [draft], to: draft, roles: [content_editor, content_architect, generation_editor, approver] }
+    update_review: { label: Update in review, from: [in_review], to: in_review, roles: [sme_verifier, approver] }
+    # Spec 13 transitions.
+    submit: { label: Submit, from: [draft], to: in_review, roles: [content_editor, content_architect, generation_editor] }
+    send_back: { label: Send back, from: [in_review], to: draft, roles: [sme_verifier, approver] }
+    approve: { label: Approve, from: [in_review], to: approved, roles: [approver] }
+    flag_for_refresh: { label: Flag for refresh, from: [approved], to: needs_refresh, roles: [approver] }
+    re_approve: { label: Re-approve, from: [needs_refresh], to: approved, roles: [approver] }
+    revise: { label: Revise, from: [approved, needs_refresh], to: draft, roles: [content_editor, content_architect, generation_editor] }
+    retire: { label: Retire, from: [draft, in_review, approved, needs_refresh], to: retired, roles: [approver] }
+
+# Node bundle access by layer. `edit` = create + edit any + revisions.
+roles:
+  ccr_admin:
+    label: CCR admin
+    is_admin: true
+  content_architect:
+    label: Content architect
+    edit_layers: [domain, fragment, assembly, generation]
+    terms: true
+  content_editor:
+    label: Content editor
+    edit_layers: [domain, fragment, assembly]
+  sme_verifier:
+    label: SME verifier
+    edit_layers: [domain, fragment]
+    no_create: true
+  approver:
+    label: Approver
+    edit_layers: [domain, fragment, assembly, generation]
+    no_create: true
+  generation_editor:
+    label: Generation editor
+    edit_layers: [generation]
+  ccr_rendering_service:
+    label: Rendering service
+    service: true
+    permissions: [use mcp server, access ccr content, create ccr_rendition, view ccr_rendition]
+  ccr_channel_reader:
+    label: Channel reader
+    service: true
+    permissions: [access ccr public content]
+  ccr_generator:
+    label: Generator
+    service: true
+    permissions: [use mcp server, access ccr content, create ccr_rendition, view ccr_rendition]

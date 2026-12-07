@@ -1,0 +1,20 @@
+uuid: 408932df-06e1-4655-a394-e47310148117
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_integration
+_core:
+  default_config_hash: btdgKq9C2UBad6wjLKvU_oX2x5wM8LvQ9RINMduZxCE
+id: node.d_integration.title
+field_name: title
+entity_type: node
+bundle: d_integration
+label: 'System name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,28 @@
+uuid: 3b8bf10b-0be3-49fe-a491-bb9bd56d3043
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ai_use
+    - node.type.d_client
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: PukSom41AaO7J6DK14ZzPw3MI5zsxz8_tahjyCxWn1c
+id: node.d_client.field_ai_use
+field_name: field_ai_use
+entity_type: node
+bundle: d_client
+label: 'AI use'
+description: 'Whether the rendering service may use this record at all.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,20 @@
+uuid: 0e5643e6-de65-41fb-8b11-4361cf63735d
+langcode: en
+status: true
+dependencies:
+  module:
+    - taxonomy
+_core:
+  default_config_hash: pxNDhKEiqBpdKAt8-7qWx1weHlHazT06v9_iGvHxW8I
+id: taxonomy_term.field_deprecated
+field_name: field_deprecated
+entity_type: taxonomy_term
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,21 @@
+uuid: aa03d03f-597a-4532-a06f-c7e581df92cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_measure
+    - node.type.f_metric
+_core:
+  default_config_hash: V4DziepmD0NGydxqiu5L0TiNUh5E5jaIuIdCBfuZfW0
+id: node.f_metric.field_measure
+field_name: field_measure
+entity_type: node
+bundle: f_metric
+label: Measure
+description: 'What was measured, for example "time to value".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

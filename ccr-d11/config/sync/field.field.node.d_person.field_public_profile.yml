@@ -1,0 +1,23 @@
+uuid: 10eb553b-7d5e-4904-85d9-03f6da1a3c5b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_public_profile
+    - node.type.d_person
+_core:
+  default_config_hash: hSpTwbr4DUjTWq3U4VzYyz97kM63ws7P31DeiMrUImM
+id: node.d_person.field_public_profile
+field_name: field_public_profile
+entity_type: node
+bundle: d_person
+label: 'Public profile allowed'
+description: 'Public profile allowed.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

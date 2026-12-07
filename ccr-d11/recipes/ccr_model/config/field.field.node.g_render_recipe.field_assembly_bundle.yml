@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_assembly_bundle
+    - node.type.g_render_recipe
+  module:
+    - options
+id: node.g_render_recipe.field_assembly_bundle
+field_name: field_assembly_bundle
+entity_type: node
+bundle: g_render_recipe
+label: 'Assembly bundle'
+description: 'Machine name of an a_ bundle.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

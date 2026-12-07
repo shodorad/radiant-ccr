@@ -1,0 +1,225 @@
+[
+  {
+    "field_ccr_key": "message.mock-radiant-theme",
+    "title": "Radiant positioning theme (mock)",
+    "field_message_type": "positioning_theme",
+    "field_message_text": "[MOCK] Applied AI for mission and business outcomes",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "message.mock-radiant-headline",
+    "title": "Radiant headline (mock)",
+    "field_message_type": "headline",
+    "field_message_text": "[MOCK] Turn AI ambition into measurable results",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_ref_theme": "message.mock-radiant-theme",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "message.mock-radiant-supporting",
+    "title": "Radiant supporting statement (mock)",
+    "field_message_type": "supporting_statement",
+    "field_message_text": "[MOCK] Radiant pairs its own AI products with the services to implement them, so clients get working outcomes, not pilots.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_ref_theme": "message.mock-radiant-theme",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "message.mock-radiant-differentiator-products",
+    "title": "Differentiator: product-led delivery (mock)",
+    "field_message_type": "pillar",
+    "field_message_text": "[MOCK] Products open the conversation; our services make them work in your environment.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_ref_theme": "message.mock-radiant-theme",
+    "field_priority": 1,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "message.mock-radiant-differentiator-public-sector",
+    "title": "Differentiator: public-sector depth (mock)",
+    "field_message_type": "pillar",
+    "field_message_text": "[MOCK] Delivery teams who know federal and state compliance, procurement and mission needs.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_ref_theme": "message.mock-radiant-theme",
+    "field_priority": 2,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "message.mock-radiant-differentiator-semantic",
+    "title": "Differentiator: semantic integration (mock)",
+    "field_message_type": "pillar",
+    "field_message_text": "[MOCK] Cockpit.ai connects existing data sources instead of replacing them.",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_ref_theme": "message.mock-radiant-theme",
+    "field_priority": 3,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "message.mock-tracklynk-theme",
+    "title": "Tracklynk positioning theme (mock)",
+    "field_message_type": "positioning_theme",
+    "field_message_text": "[MOCK] Every vehicle, connected",
+    "field_ref_scope_org": "organization.tracklynk",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "message.mock-tracklynk-headline",
+    "title": "Tracklynk headline (mock)",
+    "field_message_type": "headline",
+    "field_message_text": "[MOCK] Know where your vehicles are and how they are doing",
+    "field_ref_scope_org": "organization.tracklynk",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_ref_theme": "message.mock-tracklynk-theme",
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "message.mock-tracklynk-differentiator-plug-in",
+    "title": "Differentiator: plug-in setup (mock)",
+    "field_message_type": "pillar",
+    "field_message_text": "[MOCK] Plugs into the OBD-II port; no technician, no wiring.",
+    "field_ref_scope_org": "organization.tracklynk",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_ref_theme": "message.mock-tracklynk-theme",
+    "field_priority": 1,
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "message.mock-tracklynk-differentiator-ai-alerts",
+    "title": "Differentiator: AI health alerts (mock)",
+    "field_message_type": "pillar",
+    "field_message_text": "[MOCK] AI flags vehicle problems before they become breakdowns.",
+    "field_ref_scope_org": "organization.tracklynk",
+    "field_effective_from": "2026-11-01",
+    "field_source_type": "internal_analysis",
+    "field_ref_theme": "message.mock-tracklynk-theme",
+    "field_priority": 2,
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  }
+]

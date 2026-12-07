@@ -1,0 +1,20 @@
+uuid: 1d982f24-5fb8-4ccb-9b72-140b72c5423c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_insight
+_core:
+  default_config_hash: 7vM2VMGb24pJcU5HyuywIZewBuIcpil1FfpqTq1GmJw
+id: node.f_insight.title
+field_name: title
+entity_type: node
+bundle: f_insight
+label: 'Insight title'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

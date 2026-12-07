@@ -1,0 +1,52 @@
+[
+  {
+    "field_ccr_key": "channel.sales-deck",
+    "name": "Sales deck"
+  },
+  {
+    "field_ccr_key": "channel.corporate-website",
+    "name": "Corporate website (radiant.digital)",
+    "field_alt_labels": [
+      "radiant.digital"
+    ]
+  },
+  {
+    "field_ccr_key": "channel.ai-website",
+    "name": "AI website (radiantdigital.ai)",
+    "field_alt_labels": [
+      "radiantdigital.ai"
+    ]
+  },
+  {
+    "field_ccr_key": "channel.product-website",
+    "name": "Product website"
+  },
+  {
+    "field_ccr_key": "channel.proposal",
+    "name": "Proposal"
+  },
+  {
+    "field_ccr_key": "channel.email",
+    "name": "Email"
+  },
+  {
+    "field_ccr_key": "channel.social",
+    "name": "Social"
+  },
+  {
+    "field_ccr_key": "channel.answer-engine",
+    "name": "Answer engine",
+    "field_alt_labels": [
+      "AEO",
+      "JSON-LD"
+    ]
+  },
+  {
+    "field_ccr_key": "channel.partner-portal",
+    "name": "Partner portal"
+  },
+  {
+    "field_ccr_key": "channel.internal",
+    "name": "Internal"
+  }
+]

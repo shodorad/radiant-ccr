@@ -1,0 +1,28 @@
+uuid: b70213ba-ad35-4975-bdfb-e545a93a15e9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verified_on
+    - node.type.a_company_overview
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:generatedAtTime'
+_core:
+  default_config_hash: hs0zHDWEpxAdNgyZKRRpck1ypjGL5uEaWmbsQOng8Sk
+id: node.a_company_overview.field_verified_on
+field_name: field_verified_on
+entity_type: node
+bundle: a_company_overview
+label: 'Verified on'
+description: 'Date of verification. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,27 @@
+uuid: b8898279-e932-4f57-a7ac-15247cba8304
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_naming
+    - node.type.f_testimonial
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: PT9olmcse75C5oKP5m1WjSddF35qk5p_3EZIhT6RRko
+id: node.f_testimonial.field_client_naming
+field_name: field_client_naming
+entity_type: node
+bundle: f_testimonial
+label: 'Client naming'
+description: 'Required where a client is referenced. Anonymized replaces the client name with its anonymized label and strips logos; prohibited withholds the client entirely.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

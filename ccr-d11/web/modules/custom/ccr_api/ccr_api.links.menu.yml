@@ -1,0 +1,10 @@
+ccr_api.readiness:
+  title: 'CCR readiness'
+  description: 'Generation targets: records approved versus required.'
+  route_name: ccr_api.readiness
+  parent: system.admin_reports
+entity.ccr_rendition.collection:
+  title: 'CCR renditions'
+  description: 'Every output generated from the CCR, with the exact revisions it used.'
+  route_name: entity.ccr_rendition.collection
+  parent: system.admin_content

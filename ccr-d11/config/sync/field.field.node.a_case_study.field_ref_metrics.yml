@@ -1,0 +1,35 @@
+uuid: 55f0f27c-5de3-4623-8d96-568247c96247
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_metrics
+    - node.type.a_case_study
+    - node.type.f_metric
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:metrics'
+_core:
+  default_config_hash: mITn1LsCaiL2KykfHt-A1--Mt78uYn9v6odP0x1NrJo
+id: node.a_case_study.field_ref_metrics
+field_name: field_ref_metrics
+entity_type: node
+bundle: a_case_study
+label: 'Featured metrics'
+description: "Metrics from this case study's engagement."
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_metric: f_metric
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

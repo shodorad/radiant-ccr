@@ -1,0 +1,14 @@
+uuid: b2f16f47-3e7b-43a2-b21a-dfd73102d7e5
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.approver
+  module:
+    - user
+id: user_add_role_action.approver
+label: 'Add the Approver role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: approver

@@ -1,0 +1,21 @@
+uuid: 79d53b85-2278-4fb7-a5fa-9ba483ee8cfb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_period
+    - node.type.f_metric
+_core:
+  default_config_hash: myEwnCRxThWoE-D7OqyM9-u9FHD2fTW_5r__FNNYz9I
+id: node.f_metric.field_period
+field_name: field_period
+entity_type: node
+bundle: f_metric
+label: 'Measurement period'
+description: 'Measurement period.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

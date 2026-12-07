@@ -1,0 +1,27 @@
+uuid: 3f10ea0b-9fa8-481f-bf0e-9ccc688e6b12
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_naming
+    - node.type.g_brand_voice
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: Tgit5JSDvvZ5_dV3-0-owm9OpwJRcTtXa6no1h_Nbcg
+id: node.g_brand_voice.field_client_naming
+field_name: field_client_naming
+entity_type: node
+bundle: g_brand_voice
+label: 'Client naming'
+description: 'Required where a client is referenced. Anonymized replaces the client name with its anonymized label and strips logos; prohibited withholds the client entirely.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

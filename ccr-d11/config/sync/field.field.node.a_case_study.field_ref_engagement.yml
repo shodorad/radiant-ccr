@@ -1,0 +1,35 @@
+uuid: 84e51148-ed08-47db-9788-62e1d01d83a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_engagement
+    - node.type.a_case_study
+    - node.type.f_engagement
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:derivedFrom'
+_core:
+  default_config_hash: Hh5F15oho7MOenbnfVIN0NOtDurpYSY2JNo-GfQ24S4
+id: node.a_case_study.field_ref_engagement
+field_name: field_ref_engagement
+entity_type: node
+bundle: a_case_study
+label: Engagement
+description: Engagement.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_engagement: f_engagement
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

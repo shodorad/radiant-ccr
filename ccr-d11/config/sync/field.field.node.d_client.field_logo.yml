@@ -1,0 +1,34 @@
+uuid: 00db1610-9e99-482c-b7a1-e8a54c3c8f23
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_logo
+    - media.type.image
+    - node.type.d_client
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_values: 1
+    schema_org: logo
+    predicate: 'schema:logo'
+_core:
+  default_config_hash: PY3lKUk8Kyh-zMOnpwnxLTKx8NPTxqMGAh5AKkBkdIk
+id: node.d_client.field_logo
+field_name: field_logo
+entity_type: node
+bundle: d_client
+label: Logo
+description: 'schema.org logo.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    auto_create: false
+field_type: entity_reference

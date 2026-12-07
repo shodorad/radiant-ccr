@@ -1,0 +1,21 @@
+uuid: 3027e627-8b6a-463c-93ed-2fdf52300c63
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: TRy5msql9Pn2Vb1ADx0kytI1KnzGa0BN0XatYgDZtQc
+id: node.field_ref_subject_product
+field_name: field_ref_subject_product
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,37 @@
+[
+  {
+    "field_ccr_key": "feature.tracklynk-lite-placeholder",
+    "title": "Tracklynk Lite feature (placeholder)",
+    "field_ref_products": [
+      "product.tracklynk-lite"
+    ],
+    "field_availability": "general_availability",
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_ai_use": "prohibited",
+    "field_governance_notes": "PLACEHOLDER. Not supplied yet; replace from the Tracklynk team source (spec 16). AI use is prohibited until then."
+  },
+  {
+    "field_ccr_key": "feature.cockpit-ai-placeholder",
+    "title": "Cockpit.ai feature (placeholder)",
+    "field_ref_products": [
+      "product.cockpit-ai-placeholder"
+    ],
+    "field_ref_components": [
+      "platform_component.precision-context-engine"
+    ],
+    "field_availability": "beta",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_ai_use": "prohibited",
+    "field_governance_notes": "PLACEHOLDER. Not supplied yet; replace from the Cockpit.ai team source (spec 16). AI use is prohibited until then."
+  }
+]

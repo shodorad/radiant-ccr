@@ -1,0 +1,116 @@
+[
+  {
+    "field_ccr_key": "guardrail.approved-claims-only",
+    "title": "Approved claims only",
+    "field_rule_type": "prohibited_claim",
+    "field_rule_text": "Every figure, percentage, count, ranking or comparative statement in the output must match an approved claim or metric in the context bundle verbatim, with its qualifier. Block any other.",
+    "field_severity": "block_output",
+    "field_test_examples": [
+      "\"Radiant cuts costs by 50%\" when no claim says so."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "guardrail.prohibited-vocabulary",
+    "title": "Prohibited vocabulary",
+    "field_rule_type": "legal_rule",
+    "field_rule_text": "The output must not contain any word in the applicable brand voice's prohibited vocabulary.",
+    "field_severity": "warn",
+    "field_test_examples": [
+      "\"We seamlessly integrate...\""
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "guardrail.client-naming",
+    "title": "Client naming",
+    "field_rule_type": "client_naming_rule",
+    "field_rule_text": "Name a client only when its record in the bundle is named. Anonymized clients appear only by their anonymized label. Never infer a client name from other text.",
+    "field_severity": "block_output",
+    "field_test_examples": [
+      "Naming a client whose record arrived as client.anonymized-*."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "guardrail.brand-separation",
+    "title": "Brand separation (Tracklynk and Radiant)",
+    "field_rule_type": "sensitivity_rule",
+    "field_rule_text": "Tracklynk messaging renders only in Tracklynk-scoped deliverables. A Radiant deliverable may show Tracklynk.ai as a product line using facts from its d_product_line record only. Tracklynk content never appears in a federal deliverable.",
+    "field_severity": "block_output",
+    "field_test_examples": [
+      "Tracklynk value propositions in a Radiant federal deck."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "guardrail.pricing-visibility",
+    "title": "Pricing visibility",
+    "field_rule_type": "pricing_rule",
+    "field_rule_text": "State a price only when the d_package record is in the bundle with public usage rights for this request. Otherwise say pricing is available on request.",
+    "field_severity": "block_output",
+    "field_test_examples": [
+      "A package price in a public web page when the package is internal."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "guardrail.federal-sensitivity",
+    "title": "Federal sensitivity",
+    "field_rule_type": "sensitivity_rule",
+    "field_rule_text": "Restricted records may appear only in deliverables generated with the ccr:restricted scope. Such output must be marked for human review and never published to a public channel.",
+    "field_severity": "require_human_review",
+    "field_test_examples": [
+      "Restricted past performance in a public page."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

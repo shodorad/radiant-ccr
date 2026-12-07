@@ -1,0 +1,68 @@
+[
+  {
+    "field_ccr_key": "market.federal",
+    "title": "Federal",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "market.state-and-local",
+    "title": "State and Local",
+    "field_ref_segment_term": "market_segment.state-and-local",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "market.commercial",
+    "title": "Commercial",
+    "field_ref_segment_term": "market_segment.commercial",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "market.education",
+    "title": "Education",
+    "field_ref_segment_term": "market_segment.education",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "market.international",
+    "title": "International",
+    "field_ref_segment_term": "market_segment.international",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "market.consumer",
+    "title": "Consumer",
+    "field_ref_segment_term": "market_segment.consumer",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

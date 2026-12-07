@@ -1,0 +1,21 @@
+uuid: 39ac2f15-4cf6-45ad-beca-a96d9c31d119
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pains
+    - node.type.d_persona
+_core:
+  default_config_hash: RTujf5zecmwMg7wZaFgKz_wWTTZWkWG7UJyF5PXMAPk
+id: node.d_persona.field_pains
+field_name: field_pains
+entity_type: node
+bundle: d_persona
+label: Pains
+description: Pains.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

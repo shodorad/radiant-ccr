@@ -1,0 +1,27 @@
+uuid: 40d75894-0115-4231-b0a8-097a1f86c423
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_currency
+    - node.type.d_package
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    schema_org: priceCurrency
+_core:
+  default_config_hash: rEGYiYc8QJLg3r_ogmpbAETdyJsbFZE2J-jAhH7cNk8
+id: node.d_package.field_currency
+field_name: field_currency
+entity_type: node
+bundle: d_package
+label: Currency
+description: 'schema.org priceCurrency.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

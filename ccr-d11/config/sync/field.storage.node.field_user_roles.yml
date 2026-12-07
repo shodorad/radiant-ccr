@@ -1,0 +1,23 @@
+uuid: dd8ffdcb-c982-4472-b0e0-a53a6a6104b2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: GZ8mr2ry1TNeRZFPdyhNvuqWhzdBVUPFy5wTNiTIvPI
+id: node.field_user_roles
+field_name: field_user_roles
+entity_type: node
+type: list_string
+settings:
+  allowed_values: {  }
+  allowed_values_function: ccr_governance_allowed_roles
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

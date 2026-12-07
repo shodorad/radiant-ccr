@@ -1,0 +1,21 @@
+uuid: 712f08cd-9426-46c5-8e9f-027f5f3687a9
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: who
+    schema_org: Place
+    rules: {  }
+_core:
+  default_config_hash: keXJTOudpLHUSfJLjkZYfYN0H80NyjLHj3C-4U5zga4
+name: Location
+type: d_location
+description: 'schema.org Place.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

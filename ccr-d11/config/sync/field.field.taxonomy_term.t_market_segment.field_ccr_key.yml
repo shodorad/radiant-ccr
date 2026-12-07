@@ -1,0 +1,21 @@
+uuid: 815573dc-e25d-4a21-87f7-f93fba918fa0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_ccr_key
+    - taxonomy.vocabulary.t_market_segment
+_core:
+  default_config_hash: v3AYqApwIFrECJr5X41dkuEkuE8KUT3shWHzw0H1RDg
+id: taxonomy_term.t_market_segment.field_ccr_key
+field_name: field_ccr_key
+entity_type: taxonomy_term
+bundle: t_market_segment
+label: 'Stable key'
+description: 'Same rule as nodes: <vocabulary without prefix>.<slug>, locked once set.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

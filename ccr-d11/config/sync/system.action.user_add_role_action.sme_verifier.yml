@@ -1,0 +1,14 @@
+uuid: 76d650fe-f5e8-4dc6-9790-96ca76aa944e
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.sme_verifier
+  module:
+    - user
+id: user_add_role_action.sme_verifier
+label: 'Add the SME verifier role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: sme_verifier

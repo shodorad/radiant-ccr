@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_product_lines
+    - node.type.a_company_overview
+    - node.type.d_product_line
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:productLines'
+id: node.a_company_overview.field_ref_product_lines
+field_name: field_ref_product_lines
+entity_type: node
+bundle: a_company_overview
+label: 'Product lines'
+description: 'Product lines.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_product_line: d_product_line
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

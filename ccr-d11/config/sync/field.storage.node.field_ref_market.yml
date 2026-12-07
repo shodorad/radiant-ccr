@@ -1,0 +1,21 @@
+uuid: 04e79462-78e5-42c1-aed1-21156017fc55
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: owtAexahHychz6LKL5eScRs05lHlUljX3gI2PgQT17w
+id: node.field_ref_market
+field_name: field_ref_market
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

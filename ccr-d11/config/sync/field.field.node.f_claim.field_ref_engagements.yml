@@ -1,0 +1,35 @@
+uuid: dd4677fe-adc2-4cf8-a466-5527c7e5749c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_engagements
+    - node.type.f_claim
+    - node.type.f_engagement
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:supportedBy'
+_core:
+  default_config_hash: rHF69ta0Zh27iq5BKNMLD7qBWc_2AW_uufnF6N3_Puo
+id: node.f_claim.field_ref_engagements
+field_name: field_ref_engagements
+entity_type: node
+bundle: f_claim
+label: 'Supporting engagements'
+description: 'Supporting engagements.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_engagement: f_engagement
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

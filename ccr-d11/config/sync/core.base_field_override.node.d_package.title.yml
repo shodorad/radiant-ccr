@@ -1,0 +1,20 @@
+uuid: a26d1080-9991-4719-a0be-800e397b304f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_package
+_core:
+  default_config_hash: PRriGNDMFMWG_JB_lUU24YtuZGf0xoFesc8OJOovRnI
+id: node.d_package.title
+field_name: title
+entity_type: node
+bundle: d_package
+label: 'Package name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

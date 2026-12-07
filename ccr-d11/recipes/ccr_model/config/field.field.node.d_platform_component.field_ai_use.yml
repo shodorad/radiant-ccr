@@ -1,0 +1,25 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ai_use
+    - node.type.d_platform_component
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+id: node.d_platform_component.field_ai_use
+field_name: field_ai_use
+entity_type: node
+bundle: d_platform_component
+label: 'AI use'
+description: 'Whether the rendering service may use this record at all.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

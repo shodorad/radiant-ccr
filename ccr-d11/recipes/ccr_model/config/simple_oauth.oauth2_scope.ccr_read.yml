@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies: {  }
+id: ccr_read
+name: 'ccr:read'
+description: 'Read approved CCR content through MCP and JSON:API.'
+grant_types:
+  authorization_code:
+    status: true
+    description: ''
+  client_credentials:
+    status: true
+    description: ''
+  refresh_token:
+    status: true
+    description: ''
+umbrella: false
+parent: null
+granularity_id: role
+granularity_configuration:
+  role: ccr_rendering_service

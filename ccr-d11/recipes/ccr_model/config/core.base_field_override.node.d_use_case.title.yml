@@ -1,0 +1,17 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_use_case
+id: node.d_use_case.title
+field_name: title
+entity_type: node
+bundle: d_use_case
+label: 'Use case name'
+description: 'For example "Revenue leakage detection".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

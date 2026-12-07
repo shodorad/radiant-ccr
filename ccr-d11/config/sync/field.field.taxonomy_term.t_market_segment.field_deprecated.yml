@@ -1,0 +1,23 @@
+uuid: 655dcaab-998c-49d9-9a93-69438e0c90ce
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_deprecated
+    - taxonomy.vocabulary.t_market_segment
+_core:
+  default_config_hash: JilPven001NZrEksBV25ksgWfYS2QVy5h27TXB4ZZpg
+id: taxonomy_term.t_market_segment.field_deprecated
+field_name: field_deprecated
+entity_type: taxonomy_term
+bundle: t_market_segment
+label: Deprecated
+description: 'Hides the term from pickers while keeping history.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

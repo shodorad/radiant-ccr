@@ -1,0 +1,20 @@
+uuid: 1140cedb-c2cd-4097-8588-5cf10af18555
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_solution
+_core:
+  default_config_hash: qq6XzThqOi2fgMmaQddEDnQyPkviL5g32BHaeZFuBXk
+id: node.d_solution.title
+field_name: title
+entity_type: node
+bundle: d_solution
+label: 'Solution name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,35 @@
+uuid: a200558d-124c-49c0-bf2c-607303c4059d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_platform
+    - node.type.d_platform
+    - node.type.d_product_line
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:platform'
+_core:
+  default_config_hash: sseSlLiA3j2Zu6QSAey9L7g3C9blPSlPWCRywW2nBnQ
+id: node.d_product_line.field_ref_platform
+field_name: field_ref_platform
+entity_type: node
+bundle: d_product_line
+label: Platform
+description: Platform.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_platform: d_platform
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

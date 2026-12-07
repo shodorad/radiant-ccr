@@ -1,0 +1,27 @@
+uuid: dddca54e-e97a-4d9a-953a-dfef2d900ff5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.f_recognition
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: 0VpymcG6DB84fyyTt5Z_laq1F2JuwxAKFfvAsgqronU
+id: node.f_recognition.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: f_recognition
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

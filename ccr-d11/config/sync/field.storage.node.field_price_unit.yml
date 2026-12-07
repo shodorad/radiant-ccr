@@ -1,0 +1,38 @@
+uuid: a1475198-9a39-4ecb-a20c-605e68cdae1b
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: JcPRB-nGROWz1vYXfSkuIpJZTBUCLm2Isv2iTIRaTxo
+id: node.field_price_unit
+field_name: field_price_unit
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: per_month
+      label: 'per month'
+    -
+      value: per_year
+      label: 'per year'
+    -
+      value: per_device
+      label: 'per device'
+    -
+      value: per_seat
+      label: 'per seat'
+    -
+      value: one_time
+      label: 'one time'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,35 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_lifecycle_stage
+field_name: field_lifecycle_stage
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: concept
+      label: concept
+    -
+      value: pilot
+      label: pilot
+    -
+      value: beta
+      label: beta
+    -
+      value: general_availability
+      label: 'general availability'
+    -
+      value: sunset
+      label: sunset
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

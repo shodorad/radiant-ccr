@@ -1,0 +1,35 @@
+uuid: d0038da1-7793-4c96-afd6-3070aaa51a27
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_scope_product
+    - node.type.d_product
+    - node.type.f_message
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:scopeProduct'
+_core:
+  default_config_hash: v5Ct05rhtqkYdCFoIZPxhEtPpE8EdsjgmtutNbAbe1Y
+id: node.f_message.field_ref_scope_product
+field_name: field_ref_scope_product
+entity_type: node
+bundle: f_message
+label: 'Scope product'
+description: 'Scope product.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_product: d_product
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

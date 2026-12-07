@@ -1,0 +1,35 @@
+uuid: 697a9bed-e891-4f9f-ba57-b52ffe575ed1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_metrics
+    - node.type.f_claim
+    - node.type.f_metric
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:supportedBy'
+_core:
+  default_config_hash: MBFIkrdGcwRLYkCr3vXm5qdReNm9XRYpFJdYKkvCVOM
+id: node.f_claim.field_ref_metrics
+field_name: field_ref_metrics
+entity_type: node
+bundle: f_claim
+label: 'Supporting metrics'
+description: 'Supporting metrics.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_metric: f_metric
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

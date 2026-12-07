@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_region
+    - node.type.d_location
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: addressRegion
+id: node.d_location.field_region
+field_name: field_region
+entity_type: node
+bundle: d_location
+label: 'Region or state'
+description: 'schema.org addressRegion.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

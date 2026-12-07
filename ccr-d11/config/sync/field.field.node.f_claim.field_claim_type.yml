@@ -1,0 +1,23 @@
+uuid: 95147225-6132-48c2-bf89-84a10b370911
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_claim_type
+    - node.type.f_claim
+  module:
+    - options
+_core:
+  default_config_hash: 4oH182x0sRIJnUhIOKycKSHTRC02AmE4CeTioAevZ5g
+id: node.f_claim.field_claim_type
+field_name: field_claim_type
+entity_type: node
+bundle: f_claim
+label: 'Claim type'
+description: 'Claim type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,37 @@
+uuid: 719d2ae6-da9a-4903-aa29-542dddfc58c2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_owner
+    - node.type.f_message
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'ccr:owner'
+_core:
+  default_config_hash: JmTwx8eied2Dzao_P5-17WQ9suQo_hPJMNLZ3iQb_vw
+id: node.f_message.field_owner
+field_name: field_owner
+entity_type: node
+bundle: f_message
+label: Owner
+description: 'The person accountable for keeping this record accurate. Receives review reminders.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ccr_governance_default_owner
+settings:
+  handler: 'default:user'
+  handler_settings:
+    target_bundles: null
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+    filter:
+      type: _none
+    include_anonymous: false
+field_type: entity_reference

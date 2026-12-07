@@ -1,0 +1,17 @@
+uuid: bb44ecf1-e90f-4dff-aeae-0ba24afa0dd1
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: d_market
+_core:
+  default_config_hash: Szj4pYG8PvKnFSrBDAO-lpv5RxyJSJzfoczc1bfTV1U
+name: 'Market segment'
+vid: t_market_segment
+description: 'Used by: d_market. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

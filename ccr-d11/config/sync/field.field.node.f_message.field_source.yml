@@ -1,0 +1,30 @@
+uuid: 269fb865-09d1-49a8-8223-65739c596643
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source
+    - node.type.f_message
+  module:
+    - ccr_governance
+    - link
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:wasDerivedFrom'
+_core:
+  default_config_hash: HEhGZbcFjI1DZn2JKeoadE3o-8YfTAuKDcEbfv9zwdI
+id: node.f_message.field_source
+field_name: field_source
+entity_type: node
+bundle: f_message
+label: Source
+description: 'URL to the source document or record.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

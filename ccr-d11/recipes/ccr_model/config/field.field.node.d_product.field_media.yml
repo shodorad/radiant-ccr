@@ -1,0 +1,30 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_media
+    - media.type.image
+    - node.type.d_product
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: image
+    predicate: 'schema:image'
+id: node.d_product.field_media
+field_name: field_media
+entity_type: node
+bundle: d_product
+label: 'Product media'
+description: 'Screenshots, device photos. schema.org image.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    auto_create: false
+field_type: entity_reference

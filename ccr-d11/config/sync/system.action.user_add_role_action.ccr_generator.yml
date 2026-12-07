@@ -1,0 +1,14 @@
+uuid: a65ad6ff-0ca0-40ab-8397-2ca1cba0bbb8
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_generator
+  module:
+    - user
+id: user_add_role_action.ccr_generator
+label: 'Add the Generator role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: ccr_generator

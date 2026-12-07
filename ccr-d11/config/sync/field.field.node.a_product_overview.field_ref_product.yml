@@ -1,0 +1,35 @@
+uuid: 990ca296-5c38-4f33-bc7c-f365f757a539
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_product
+    - node.type.a_product_overview
+    - node.type.d_product
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:product'
+_core:
+  default_config_hash: pcgUk7PLs7J5SQbTOJYSA1qfBh5dZJ5kkAuZ4a-tNBI
+id: node.a_product_overview.field_ref_product
+field_name: field_ref_product
+entity_type: node
+bundle: a_product_overview
+label: Product
+description: Product.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_product: d_product
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

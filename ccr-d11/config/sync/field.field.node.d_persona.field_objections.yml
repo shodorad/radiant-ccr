@@ -1,0 +1,21 @@
+uuid: 517c27c0-306b-4121-99d0-c043b34c4095
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_objections
+    - node.type.d_persona
+_core:
+  default_config_hash: xN6rHhVyw90fMg9FyfdxmkHMdTR8awY04EuwA-DAyT0
+id: node.d_persona.field_objections
+field_name: field_objections
+entity_type: node
+bundle: d_persona
+label: Objections
+description: Objections.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

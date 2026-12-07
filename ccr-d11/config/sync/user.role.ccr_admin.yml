@@ -1,0 +1,11 @@
+uuid: 81b9a6d3-003a-4c05-a58b-e3778ff47ce5
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 8mlC5d0X7AYb5Llf-emtlqM5jiUK4mwY9TF-TdFppVc
+id: ccr_admin
+label: 'CCR admin'
+weight: 2
+is_admin: true
+permissions: {  }

@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_type
+    - node.type.d_client
+  module:
+    - options
+id: node.d_client.field_client_type
+field_name: field_client_type
+entity_type: node
+bundle: d_client
+label: 'Client type'
+description: 'Client type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

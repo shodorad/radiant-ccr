@@ -1,0 +1,358 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.f_message.field_ai_use
+    - field.field.node.f_message.field_allowed_channels
+    - field.field.node.f_message.field_ccr_key
+    - field.field.node.f_message.field_client_naming
+    - field.field.node.f_message.field_confidence
+    - field.field.node.f_message.field_effective_from
+    - field.field.node.f_message.field_effective_until
+    - field.field.node.f_message.field_governance_notes
+    - field.field.node.f_message.field_message_text
+    - field.field.node.f_message.field_message_type
+    - field.field.node.f_message.field_owner
+    - field.field.node.f_message.field_owning_org
+    - field.field.node.f_message.field_priority
+    - field.field.node.f_message.field_ref_audience
+    - field.field.node.f_message.field_ref_claims
+    - field.field.node.f_message.field_ref_scope_org
+    - field.field.node.f_message.field_ref_scope_product
+    - field.field.node.f_message.field_ref_scope_product_line
+    - field.field.node.f_message.field_ref_theme
+    - field.field.node.f_message.field_review_by
+    - field.field.node.f_message.field_sensitivity
+    - field.field.node.f_message.field_source
+    - field.field.node.f_message.field_source_file
+    - field.field.node.f_message.field_source_type
+    - field.field.node.f_message.field_usage_rights
+    - field.field.node.f_message.field_verified_by
+    - field.field.node.f_message.field_verified_on
+    - node.type.f_message
+    - workflows.workflow.ccr_editorial
+  module:
+    - content_moderation
+    - datetime
+    - field_group
+    - link
+    - media_library
+third_party_settings:
+  field_group:
+    group_tabs:
+      children:
+        - group_core
+        - group_references
+        - group_governance
+      label: Tabs
+      region: content
+      parent_name: ''
+      weight: -10
+      format_type: tabs
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        direction: horizontal
+        width_breakpoint: 640
+    group_core:
+      children:
+        - title
+        - field_message_type
+        - field_message_text
+        - field_priority
+      label: Core
+      region: content
+      parent_name: group_tabs
+      weight: 1
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: open
+        description: ''
+        required_fields: true
+    group_references:
+      children:
+        - field_ref_theme
+        - field_ref_scope_org
+        - field_ref_scope_product_line
+        - field_ref_scope_product
+        - field_ref_audience
+        - field_ref_claims
+      label: References
+      region: content
+      parent_name: group_tabs
+      weight: 2
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+    group_governance:
+      children:
+        - field_ccr_key
+        - field_owning_org
+        - field_owner
+        - field_source_type
+        - field_source
+        - field_source_file
+        - field_verified_by
+        - field_verified_on
+        - field_confidence
+        - field_review_by
+        - field_effective_from
+        - field_effective_until
+        - field_usage_rights
+        - field_allowed_channels
+        - field_client_naming
+        - field_sensitivity
+        - field_ai_use
+        - field_governance_notes
+      label: Governance
+      region: content
+      parent_name: group_tabs
+      weight: 3
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+id: node.f_message.default
+targetEntityType: node
+bundle: f_message
+mode: default
+content:
+  field_ai_use:
+    type: options_select
+    weight: 26
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_allowed_channels:
+    type: options_buttons
+    weight: 23
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ccr_key:
+    type: string_textfield
+    weight: 10
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_client_naming:
+    type: options_select
+    weight: 24
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_confidence:
+    type: options_select
+    weight: 18
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_effective_from:
+    type: datetime_default
+    weight: 20
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_effective_until:
+    type: datetime_default
+    weight: 21
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_governance_notes:
+    type: string_textarea
+    weight: 27
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_message_text:
+    type: string_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 3
+      placeholder: ''
+    third_party_settings: {  }
+  field_message_type:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_owner:
+    type: entity_reference_autocomplete
+    weight: 12
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_owning_org:
+    type: entity_reference_autocomplete
+    weight: 11
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_priority:
+    type: number
+    weight: 9
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_ref_audience:
+    type: options_buttons
+    weight: 7
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ref_claims:
+    type: entity_reference_autocomplete
+    weight: 8
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ref_scope_org:
+    type: entity_reference_autocomplete
+    weight: 4
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ref_scope_product:
+    type: entity_reference_autocomplete
+    weight: 6
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ref_scope_product_line:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_ref_theme:
+    type: entity_reference_autocomplete
+    weight: 3
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_review_by:
+    type: datetime_default
+    weight: 19
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_sensitivity:
+    type: options_select
+    weight: 25
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_source:
+    type: link_default
+    weight: 14
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_source_file:
+    type: media_library_widget
+    weight: 15
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_source_type:
+    type: options_select
+    weight: 13
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_usage_rights:
+    type: options_buttons
+    weight: 22
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_verified_by:
+    type: entity_reference_autocomplete
+    weight: 16
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_verified_on:
+    type: datetime_default
+    weight: 17
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  moderation_state:
+    type: moderation_state_default
+    weight: 100
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  langcode: true
+  path: true
+  promote: true
+  status: true
+  sticky: true
+  uid: true

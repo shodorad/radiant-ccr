@@ -1,0 +1,35 @@
+uuid: 23eb631b-d7e0-4fe5-af4c-ad157c6918d6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_case_category
+    - node.type.a_case_study
+    - taxonomy.vocabulary.t_case_category
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:caseCategory'
+_core:
+  default_config_hash: hLR-kRa9mAb_4By0u6wkfVTfTsp0BrOSu29nCtnAOsM
+id: node.a_case_study.field_ref_case_category
+field_name: field_ref_case_category
+entity_type: node
+bundle: a_case_study
+label: 'Case category'
+description: 'Case category.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_case_category: t_case_category
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

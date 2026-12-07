@@ -1,0 +1,119 @@
+[
+  {
+    "field_ccr_key": "channel_spec.radiant-deck-16-9",
+    "title": "Radiant deck, 16:9",
+    "field_ref_channel": "channel.sales-deck",
+    "field_output_format": "pptx",
+    "field_structure_rules": [
+      "One idea per slide.",
+      "Action titles: each title states the slide's conclusion."
+    ],
+    "field_length_limits": [
+      "Slide title 12 words max."
+    ],
+    "field_required_elements": [
+      "Call to action on the final slide."
+    ],
+    "field_reading_level": "executive",
+    "field_accessibility_rules": [
+      "Every image has alt text (Section 508).",
+      "Text contrast at least 4.5:1 (WCAG 2.2 AA).",
+      "Reading order set on every slide."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Attach the Radiant PowerPoint template as the template asset before approval."
+  },
+  {
+    "field_ccr_key": "channel_spec.radiantdigital-ai-page",
+    "title": "radiantdigital.ai page",
+    "field_ref_channel": "channel.ai-website",
+    "field_output_format": "html",
+    "field_structure_rules": [
+      "One H1 per page.",
+      "Sections in the order the render recipe gives."
+    ],
+    "field_length_limits": [
+      "Meta description 155 characters.",
+      "Title tag 60 characters."
+    ],
+    "field_required_elements": [
+      "A call to action."
+    ],
+    "field_reading_level": "practitioner",
+    "field_accessibility_rules": [
+      "WCAG 2.2 AA.",
+      "Headings in order, no skipped levels.",
+      "Link text describes the destination."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "channel_spec.product-line-web-page",
+    "title": "Product line web page",
+    "field_ref_channel": "channel.product-website",
+    "field_output_format": "html",
+    "field_structure_rules": [
+      "One H1 per page.",
+      "Products, then value propositions, then proof, then FAQs."
+    ],
+    "field_length_limits": [
+      "Meta description 155 characters."
+    ],
+    "field_required_elements": [
+      "A call to action."
+    ],
+    "field_reading_level": "general_public",
+    "field_accessibility_rules": [
+      "WCAG 2.2 AA.",
+      "Headings in order, no skipped levels."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "channel_spec.answer-engine",
+    "title": "Answer engine (FAQ and JSON-LD)",
+    "field_ref_channel": "channel.answer-engine",
+    "field_output_format": "json",
+    "field_structure_rules": [
+      "Emit schema.org FAQPage JSON-LD from approved f_faq records only.",
+      "One Question per FAQ record; acceptedAnswer is the approved answer verbatim."
+    ],
+    "field_reading_level": "general_public",
+    "field_accessibility_rules": [
+      "Answers are plain text, no markup."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

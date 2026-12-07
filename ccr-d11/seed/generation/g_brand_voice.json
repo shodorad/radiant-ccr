@@ -1,0 +1,63 @@
+[
+  {
+    "field_ccr_key": "brand_voice.radiant-digital",
+    "title": "Radiant: Experienced Architect",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_archetype": "Experienced Architect: a senior practitioner who has built and run these systems and explains them plainly.",
+    "field_principles": [
+      "Lead with the outcome for the reader, then the evidence.",
+      "Every figure comes from an approved claim, verbatim, with its qualifier.",
+      "Short sentences. One idea per sentence."
+    ],
+    "field_vocab_prohibited": [
+      "seamlessly",
+      "leverage",
+      "best-in-class"
+    ],
+    "field_style_rules": [
+      "No em dashes.",
+      "No contrast statements (\"not X, but Y\").",
+      "State facts; no adjectives without a claim behind them."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Draft. Brand owner to complete principles and examples from the Radiant solution definitions (v3.0)."
+  },
+  {
+    "field_ccr_key": "brand_voice.tracklynk-ai",
+    "title": "Tracklynk.ai",
+    "field_ref_scope_product_line": "product_line.tracklynk-ai",
+    "field_archetype": "To be supplied by the Tracklynk team (spec 16).",
+    "field_principles": [
+      "To be supplied by the Tracklynk team."
+    ],
+    "field_vocab_prohibited": [
+      "seamlessly",
+      "leverage",
+      "best-in-class"
+    ],
+    "field_style_rules": [
+      "No em dashes.",
+      "No contrast statements (\"not X, but Y\").",
+      "State facts; no adjectives without a claim behind them."
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal",
+    "field_ai_use": "prohibited",
+    "field_governance_notes": "PLACEHOLDER until the Tracklynk team supplies the voice. AI use prohibited until then, so Tracklynk content cannot render in an invented voice."
+  }
+]

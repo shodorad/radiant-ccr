@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies: {  }
+id: ccr_restricted
+name: 'ccr:restricted'
+description: 'Read records with restricted sensitivity. Federal deliverables only.'
+grant_types:
+  authorization_code:
+    status: true
+    description: ''
+  client_credentials:
+    status: true
+    description: ''
+  refresh_token:
+    status: true
+    description: ''
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration:
+  permission: 'access ccr restricted content'

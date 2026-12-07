@@ -1,0 +1,35 @@
+uuid: 0d333016-5b89-41ac-b63e-6885f8b2b9f7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_parent_component
+    - node.type.d_platform_component
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: isPartOf
+    predicate: 'schema:isPartOf'
+_core:
+  default_config_hash: AHyV9-FsAT7fEqtXRbCpASSjkPYdHRAZZLYDy4PSG3U
+id: node.d_platform_component.field_ref_parent_component
+field_name: field_ref_parent_component
+entity_type: node
+bundle: d_platform_component
+label: 'Parent component'
+description: 'schema.org isPartOf.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_platform_component: d_platform_component
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

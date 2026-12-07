@@ -1,0 +1,21 @@
+uuid: afa3380b-ad15-4452-b399-b82a06db1b57
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_claim_qualifier
+    - node.type.f_claim
+_core:
+  default_config_hash: ma4Px0Fc6L-R8Uu9HgI0QT9IkN3k4H6jczrLlt3X4lA
+id: node.f_claim.field_claim_qualifier
+field_name: field_claim_qualifier
+entity_type: node
+bundle: f_claim
+label: Qualifier
+description: 'Conditions that must appear with the claim, for example "across 10 deployments, 2025".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

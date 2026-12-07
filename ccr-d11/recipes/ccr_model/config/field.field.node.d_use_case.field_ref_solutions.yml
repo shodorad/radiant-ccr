@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_solutions
+    - node.type.d_solution
+    - node.type.d_use_case
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:solutions'
+id: node.d_use_case.field_ref_solutions
+field_name: field_ref_solutions
+entity_type: node
+bundle: d_use_case
+label: Solutions
+description: Solutions.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_solution: d_solution
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

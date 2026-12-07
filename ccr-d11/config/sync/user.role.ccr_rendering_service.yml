@@ -1,0 +1,35 @@
+uuid: 729334ed-f618-4fbc-83dd-cbe40f77e195
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_api
+    - ccr_governance
+    - field_permissions
+    - mcp
+    - system
+_core:
+  default_config_hash: yLv2tt5evHOl6Y7FRx58AeOWMelhBvlW6TkzPI47jfE
+id: ccr_rendering_service
+label: 'Rendering service'
+weight: 8
+is_admin: false
+permissions:
+  - 'access ccr content'
+  - 'access content'
+  - 'create ccr_rendition'
+  - 'use mcp server'
+  - 'view ccr_rendition'
+  - 'view field_ai_use'
+  - 'view field_allowed_channels'
+  - 'view field_ccr_key'
+  - 'view field_client_naming'
+  - 'view field_confidence'
+  - 'view field_effective_from'
+  - 'view field_effective_until'
+  - 'view field_governance_notes'
+  - 'view field_review_by'
+  - 'view field_sensitivity'
+  - 'view field_usage_rights'
+  - 'view field_verified_by'
+  - 'view field_verified_on'

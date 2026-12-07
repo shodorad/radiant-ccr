@@ -1,0 +1,21 @@
+uuid: 718763ca-ac9e-4343-993b-9ecf6ff180d9
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: 0RwjO3XEWUUuMA35UDJGdcd2WFaI9QtR5AKAI4_8ZeM
+id: node.field_archetype
+field_name: field_archetype
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

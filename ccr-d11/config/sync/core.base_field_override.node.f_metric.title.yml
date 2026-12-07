@@ -1,0 +1,20 @@
+uuid: a6d0e5c8-6f65-47cc-984b-daa5de544e32
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_metric
+_core:
+  default_config_hash: CdsRqXqlTL1m8tKSdUpMdSVUb6IavKHc_oQQo1QtuwA
+id: node.f_metric.title
+field_name: title
+entity_type: node
+bundle: f_metric
+label: 'Metric label'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

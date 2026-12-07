@@ -1,0 +1,30 @@
+uuid: f2d8ab3d-afa6-447f-a1b9-19f2cb3e0fa3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source
+    - node.type.f_metric
+  module:
+    - ccr_governance
+    - link
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:wasDerivedFrom'
+_core:
+  default_config_hash: IO1k905V32B7x4MyzUSu1Bl_ACinlBbkARb6uMLC1dQ
+id: node.f_metric.field_source
+field_name: field_source
+entity_type: node
+bundle: f_metric
+label: Source
+description: 'URL to the source document or record.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

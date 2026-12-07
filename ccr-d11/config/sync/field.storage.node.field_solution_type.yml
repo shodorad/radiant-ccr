@@ -1,0 +1,29 @@
+uuid: 118a7cce-7413-4429-80ce-d3df87305124
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: tXjzXVII_96ZcRPNGJHm8tn5goSnaNnRLPUDOgMRAaI
+id: node.field_solution_type
+field_name: field_solution_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: platform_solution
+      label: 'platform solution'
+    -
+      value: service_based_solution
+      label: 'service-based solution'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_skill_description
+    - node.type.g_skill
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 1024
+id: node.g_skill.field_skill_description
+field_name: field_skill_description
+entity_type: node
+bundle: g_skill
+label: Description
+description: 'When to use the skill. Claude reads this to decide whether it applies.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

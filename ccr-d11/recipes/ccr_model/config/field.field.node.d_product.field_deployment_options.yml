@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_deployment_options
+    - node.type.d_product
+  module:
+    - options
+id: node.d_product.field_deployment_options
+field_name: field_deployment_options
+entity_type: node
+bundle: d_product
+label: 'Deployment options'
+description: 'Deployment options.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

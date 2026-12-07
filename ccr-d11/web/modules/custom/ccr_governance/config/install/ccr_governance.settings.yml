@@ -1,0 +1,29 @@
+workflow: ccr_editorial
+# Default review window in months, applied on approval when Review by is empty.
+review_months_default: 12
+review_months:
+  - { bundle: f_claim, months: 6 }
+  - { bundle: f_metric, months: 6 }
+review_notice_days: 30
+uri_pattern: 'https://ccr.radiant.digital/id/{bundle}/{key}'
+# Bundles retired automatically once field_valid_until has passed.
+auto_retire_bundles:
+  - d_contract_vehicle
+  - d_credential
+# Maximum JSON:API include depth (spec 14).
+max_include_depth: 2
+# Routes anonymous users may reach (spec 18: no anonymous routes except the
+# OAuth endpoints; the login routes stay so editors can sign in).
+anonymous_route_prefixes:
+  - user.login
+  - user.pass
+  - user.reset
+  - oauth2_token.
+  - simple_oauth.
+  - system.css_asset
+  - system.js_asset
+  - system.401
+  - system.403
+  - system.404
+  - image.style_public
+refusal_log_retention_days: 365

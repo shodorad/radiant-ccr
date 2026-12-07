@@ -1,0 +1,26 @@
+[
+  {
+    "field_ccr_key": "capability.context-grounding",
+    "name": "Context grounding"
+  },
+  {
+    "field_ccr_key": "capability.orchestration",
+    "name": "Orchestration"
+  },
+  {
+    "field_ccr_key": "capability.observability",
+    "name": "Observability"
+  },
+  {
+    "field_ccr_key": "capability.explainability",
+    "name": "Explainability"
+  },
+  {
+    "field_ccr_key": "capability.audit-trails",
+    "name": "Audit trails"
+  },
+  {
+    "field_ccr_key": "capability.anomaly-detection",
+    "name": "Anomaly detection"
+  }
+]

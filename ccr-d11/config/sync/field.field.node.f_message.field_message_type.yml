@@ -1,0 +1,23 @@
+uuid: 590e57ab-ebd7-4c4a-bf46-2504382b0af6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_message_type
+    - node.type.f_message
+  module:
+    - options
+_core:
+  default_config_hash: GcSaWQ-qqVpEbBr1z2H4UaWjdRMPWQMifUWL7QvEfGs
+id: node.f_message.field_message_type
+field_name: field_message_type
+entity_type: node
+bundle: f_message
+label: 'Message type'
+description: 'Message type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

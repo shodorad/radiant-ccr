@@ -1,0 +1,21 @@
+uuid: 58b2ac6c-0013-44bc-b77b-6a976a6803ba
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: croTmghpE-byRO-qam9w2pcXigqafWGbttXsKXVFJTs
+id: node.field_ref_hq
+field_name: field_ref_hq
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

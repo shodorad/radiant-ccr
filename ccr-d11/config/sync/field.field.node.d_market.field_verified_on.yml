@@ -1,0 +1,28 @@
+uuid: 3986e247-5bd9-436d-a07f-251937ea2a9a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verified_on
+    - node.type.d_market
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:generatedAtTime'
+_core:
+  default_config_hash: UMUA_7Ui6FifsfiIbHbXTtyuqgnspq3Qlu6W_kDZQeE
+id: node.d_market.field_verified_on
+field_name: field_verified_on
+entity_type: node
+bundle: d_market
+label: 'Verified on'
+description: 'Date of verification. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

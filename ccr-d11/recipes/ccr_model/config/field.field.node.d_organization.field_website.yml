@@ -1,0 +1,26 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_website
+    - node.type.d_organization
+  module:
+    - ccr_governance
+    - link
+third_party_settings:
+  ccr_governance:
+    schema_org: url
+id: node.d_organization.field_website
+field_name: field_website
+entity_type: node
+bundle: d_organization
+label: Website
+description: 'schema.org url.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

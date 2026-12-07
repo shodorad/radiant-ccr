@@ -1,0 +1,17 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_persona
+id: node.d_persona.title
+field_name: title
+entity_type: node
+bundle: d_persona
+label: 'Role name'
+description: 'For example "Agency CIO", "Fleet operations manager".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,17 @@
+uuid: d12fd74c-8e22-4faf-bed3-820b8f7045e1
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: 'd_persona, messages'
+_core:
+  default_config_hash: 31eU7C1-NubTfTUZJbVw-1Z0QVXY_nAd0NQbnqJJs-w
+name: Audience
+vid: t_audience
+description: 'Used by: d_persona, messages. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

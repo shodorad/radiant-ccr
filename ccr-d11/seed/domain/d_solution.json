@@ -1,0 +1,22 @@
+[
+  {
+    "field_ccr_key": "solution.enterprise-icx",
+    "title": "Enterprise ICX",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "solution.knowledge-hub",
+    "title": "Knowledge Hub",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

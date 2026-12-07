@@ -1,0 +1,17 @@
+uuid: 48fb3025-b2f7-467f-9529-09d4de860e8c
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: 'Governance, channel specs'
+_core:
+  default_config_hash: MmHqs-Ci9M6a8ABowFJpmOBWgYRgs5aQO92h2DT3LiQ
+name: Channel
+vid: t_channel
+description: 'Used by: Governance, channel specs. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_products
+    - node.type.d_product
+    - node.type.f_engagement
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:products'
+id: node.f_engagement.field_ref_products
+field_name: field_ref_products
+entity_type: node
+bundle: f_engagement
+label: Products
+description: Products.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_product: d_product
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

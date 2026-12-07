@@ -1,0 +1,17 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_claim
+id: node.f_claim.title
+field_name: title
+entity_type: node
+bundle: f_claim
+label: 'Claim label'
+description: 'Internal label.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

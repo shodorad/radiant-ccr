@@ -1,0 +1,41 @@
+uuid: 606be382-72d9-4149-80e0-e2840f036390
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: CVCGaMijJ1sBeqGsxiYC2E3IZxeYasQwuidAMps0eGU
+id: node.field_output_format
+field_name: field_output_format
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: pptx
+      label: pptx
+    -
+      value: html
+      label: html
+    -
+      value: markdown
+      label: markdown
+    -
+      value: json
+      label: json
+    -
+      value: pdf
+      label: pdf
+    -
+      value: email
+      label: email
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

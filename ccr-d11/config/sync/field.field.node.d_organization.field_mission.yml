@@ -1,0 +1,21 @@
+uuid: b855524d-c85f-494d-a86e-11643607b8f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_mission
+    - node.type.d_organization
+_core:
+  default_config_hash: TJJpP0J6S_oeddsfMrKjXW6vZR2EfXx2VTk5RPAgz1g
+id: node.d_organization.field_mission
+field_name: field_mission
+entity_type: node
+bundle: d_organization
+label: Mission
+description: 'Approved mission statement.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

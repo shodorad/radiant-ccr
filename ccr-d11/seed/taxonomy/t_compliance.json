@@ -1,0 +1,30 @@
+[
+  {
+    "field_ccr_key": "compliance.section-508",
+    "name": "Section 508"
+  },
+  {
+    "field_ccr_key": "compliance.wcag-2-2-aa",
+    "name": "WCAG 2.2 AA"
+  },
+  {
+    "field_ccr_key": "compliance.fedramp",
+    "name": "FedRAMP"
+  },
+  {
+    "field_ccr_key": "compliance.stateramp",
+    "name": "StateRAMP"
+  },
+  {
+    "field_ccr_key": "compliance.soc-2",
+    "name": "SOC 2"
+  },
+  {
+    "field_ccr_key": "compliance.hipaa",
+    "name": "HIPAA"
+  },
+  {
+    "field_ccr_key": "compliance.cjis",
+    "name": "CJIS"
+  }
+]

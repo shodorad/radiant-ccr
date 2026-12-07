@@ -1,0 +1,22 @@
+[
+  {
+    "field_ccr_key": "location.vienna-va-headquarters",
+    "title": "Vienna, VA headquarters",
+    "field_location_type": "headquarters",
+    "field_city": "Vienna",
+    "field_region": "VA",
+    "field_country": "US",
+    "field_ref_region": "region.americas",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  }
+]

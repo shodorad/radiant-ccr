@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_subject_org
+    - node.type.d_organization
+    - node.type.f_faq
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'schema:about'
+id: node.f_faq.field_ref_subject_org
+field_name: field_ref_subject_org
+entity_type: node
+bundle: f_faq
+label: 'Subject organization'
+description: 'Subject organization.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_organization: d_organization
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

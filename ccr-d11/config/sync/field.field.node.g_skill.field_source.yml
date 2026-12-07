@@ -1,0 +1,30 @@
+uuid: 20b68c58-7bb0-440f-b54f-6dede180e1a1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source
+    - node.type.g_skill
+  module:
+    - ccr_governance
+    - link
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:wasDerivedFrom'
+_core:
+  default_config_hash: bcqa9Gu-Ry0a_8pwsR8Pj6SblAHlnpfw8W9pMf8fnlk
+id: node.g_skill.field_source
+field_name: field_source
+entity_type: node
+bundle: g_skill
+label: Source
+description: 'URL to the source document or record.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

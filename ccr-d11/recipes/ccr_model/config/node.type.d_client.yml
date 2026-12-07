@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: who
+    schema_org: Organization
+    rules: {  }
+name: Client
+type: d_client
+description: 'Customers and agencies. Contact details stay in the CRM. schema.org Organization.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

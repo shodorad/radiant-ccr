@@ -1,0 +1,60 @@
+<?php
+
+/**
+ * @file
+ * Allowed-values callbacks for list fields whose options are not static.
+ *
+ * Hooks live in src/Hook.
+ */
+
+declare(strict_types=1);
+
+use Drupal\Core\Entity\FieldableEntityInterface;
+use Drupal\Core\Field\FieldStorageDefinitionInterface;
+use Drupal\Core\Locale\CountryManager;
+
+/**
+ * Allowed values for d_location field_country: ISO 3166 alpha-2.
+ */
+function ccr_governance_allowed_countries(FieldStorageDefinitionInterface $definition, ?FieldableEntityInterface $entity = NULL, ?bool &$cacheable = NULL): array {
+  $countries = [];
+  foreach (CountryManager::getStandardList() as $code => $name) {
+    $countries[$code] = (string) $name;
+  }
+  return $countries;
+}
+
+/**
+ * Allowed values for g_render_recipe field_assembly_bundle: a_ bundles.
+ */
+function ccr_governance_allowed_assembly_bundles(FieldStorageDefinitionInterface $definition, ?FieldableEntityInterface $entity = NULL, ?bool &$cacheable = NULL): array {
+  $options = [];
+  foreach (\Drupal::entityTypeManager()->getStorage('node_type')->loadMultiple() as $id => $type) {
+    if (str_starts_with($id, 'a_')) {
+      $options[$id] = $id;
+    }
+  }
+  ksort($options);
+  return $options;
+}
+
+/**
+ * Allowed values for g_skill field_user_roles: Drupal roles.
+ */
+function ccr_governance_allowed_roles(FieldStorageDefinitionInterface $definition, ?FieldableEntityInterface $entity = NULL, ?bool &$cacheable = NULL): array {
+  $options = [];
+  foreach (\Drupal::entityTypeManager()->getStorage('user_role')->loadMultiple() as $id => $role) {
+    if (!in_array($id, ['anonymous'], TRUE)) {
+      $options[$id] = $id;
+    }
+  }
+  return $options;
+}
+
+/**
+ * Default value callback for field_owner: the creating user.
+ */
+function ccr_governance_default_owner(FieldableEntityInterface $entity, $definition): array {
+  $uid = (int) \Drupal::currentUser()->id();
+  return $uid ? [['target_id' => $uid]] : [];
+}

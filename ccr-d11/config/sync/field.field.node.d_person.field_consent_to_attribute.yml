@@ -1,0 +1,23 @@
+uuid: 52618fd1-a56a-48db-bc5f-27b70197fc66
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_consent_to_attribute
+    - node.type.d_person
+_core:
+  default_config_hash: 8aCZfGqKzUxqbPzppgyQh88j4YqrtddQGDbnBblCMvA
+id: node.d_person.field_consent_to_attribute
+field_name: field_consent_to_attribute
+entity_type: node
+bundle: d_person
+label: 'Consent to attribute'
+description: 'Consent to attribute.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'Yes'
+  off_label: 'No'
+field_type: boolean

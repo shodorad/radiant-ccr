@@ -1,0 +1,58 @@
+[
+  {
+    "field_ccr_key": "product_line.cockpit-ai",
+    "title": "Cockpit.ai",
+    "field_name_status": "working",
+    "field_name_history": [
+      "Insights Factory",
+      "Radiant.ai"
+    ],
+    "field_definition": "Conversational experience on the Radiant Ultra platform that brings insights and action to users by connecting data sources through semantic integration.",
+    "field_ref_platform": "platform.radiant-ultra",
+    "field_ref_markets": [
+      "market.federal",
+      "market.state-and-local",
+      "market.commercial",
+      "market.education",
+      "market.international"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Working name (also called Insights Factory and Radiant.ai); naming contest running. Must apply to every market Radiant serves (spec 2). Definition is the spec's current understanding; the Cockpit.ai product owner verifies.",
+    "field_lifecycle_stage": "pilot",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "product_line.tracklynk-ai",
+    "title": "Tracklynk.ai",
+    "field_name_status": "working",
+    "field_definition": "AI product line from Tracklynk.",
+    "field_domain": [
+      "tracklynk.ai"
+    ],
+    "field_ref_markets": [
+      "market.consumer"
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Working name; naming contest running (spec 2). Rename is a title change only.",
+    "field_lifecycle_stage": "pilot",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  }
+]

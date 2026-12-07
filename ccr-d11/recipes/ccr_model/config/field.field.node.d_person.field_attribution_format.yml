@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_attribution_format
+    - node.type.d_person
+  module:
+    - options
+id: node.d_person.field_attribution_format
+field_name: field_attribution_format
+entity_type: node
+bundle: d_person
+label: 'Attribution format'
+description: 'Attribution format.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

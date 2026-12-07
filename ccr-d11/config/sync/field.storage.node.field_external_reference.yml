@@ -1,0 +1,32 @@
+uuid: a4671424-e0a0-475a-a0d1-8b424468b78c
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: XP1rP6R6tHdzNjJt0vnJ_BYfWzagI7D3wLTkdgQBVvM
+id: node.field_external_reference
+field_name: field_external_reference
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: marketing_copy
+      label: 'marketing copy'
+    -
+      value: technical_proposals_only
+      label: 'technical proposals only'
+    -
+      value: internal_only
+      label: 'internal only'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

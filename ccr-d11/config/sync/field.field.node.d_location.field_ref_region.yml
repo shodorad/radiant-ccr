@@ -1,0 +1,35 @@
+uuid: 44da16c1-ad0d-4e17-89bf-58643984d1f9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_region
+    - node.type.d_location
+    - taxonomy.vocabulary.t_region
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:region'
+_core:
+  default_config_hash: WPIkc45ukImYyvKuEXNuEmx-best6Ws1VIDh4nlfVA8
+id: node.d_location.field_ref_region
+field_name: field_ref_region
+entity_type: node
+bundle: d_location
+label: 'Region group'
+description: 'Region group.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_region: t_region
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,26 @@
+uuid: 459eb93e-5b72-4e99-a1a6-714f030e1c48
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_benefit
+    - node.type.f_value_prop
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 280
+_core:
+  default_config_hash: VySakH-mDrK1eEcjJqCYyjQcP7ITRyZ8KMLJfJo8JwE
+id: node.f_value_prop.field_benefit
+field_name: field_benefit
+entity_type: node
+bundle: f_value_prop
+label: Benefit
+description: Benefit.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_structure_rules
+    - node.type.g_channel_spec
+id: node.g_channel_spec.field_structure_rules
+field_name: field_structure_rules
+entity_type: node
+bundle: g_channel_spec
+label: 'Structure rules'
+description: 'For example "one idea per slide", "action titles".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

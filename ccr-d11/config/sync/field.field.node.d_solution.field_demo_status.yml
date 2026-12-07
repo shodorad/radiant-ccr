@@ -1,0 +1,23 @@
+uuid: 6a5eca0c-4814-4774-bd69-1b255b27b736
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_demo_status
+    - node.type.d_solution
+  module:
+    - options
+_core:
+  default_config_hash: 9pEr-V_bdltOxC6cwgGRbeP6cB11rGf-LI6it7oWfjo
+id: node.d_solution.field_demo_status
+field_name: field_demo_status
+entity_type: node
+bundle: d_solution
+label: 'Demo status'
+description: 'Demo status.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

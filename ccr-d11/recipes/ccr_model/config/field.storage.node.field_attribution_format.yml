@@ -1,0 +1,29 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_attribution_format
+field_name: field_attribution_format
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: full_name_and_title
+      label: 'full name and title'
+    -
+      value: title_only
+      label: 'title only'
+    -
+      value: anonymous_role
+      label: 'anonymous role'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,23 @@
+uuid: da96f3ba-537e-44b4-be21-c0ad702f2a7a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_research_basis
+    - node.type.d_persona
+  module:
+    - options
+_core:
+  default_config_hash: 23duzZabzWi0YqWy9zUfT1I_rxoHulsQVsMhU3Dhjow
+id: node.d_persona.field_research_basis
+field_name: field_research_basis
+entity_type: node
+bundle: d_persona
+label: 'Research basis'
+description: 'Research basis.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

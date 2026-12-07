@@ -1,0 +1,66 @@
+ccr_api.readiness:
+  type: config_object
+  label: 'Generation target readiness (spec 17)'
+  mapping:
+    targets:
+      type: sequence
+      label: 'Targets'
+      sequence:
+        type: mapping
+        mapping:
+          id:
+            type: string
+            label: 'ID'
+          label:
+            type: label
+            label: 'Label'
+          recipe:
+            type: string
+            label: 'Render recipe'
+          assembly:
+            type: string
+            label: 'Assembly bundle'
+          requirements:
+            type: sequence
+            label: 'Requirements'
+            sequence:
+              type: mapping
+              mapping:
+                label:
+                  type: label
+                  label: 'Label'
+                bundle:
+                  type: string
+                  label: 'Bundle'
+                min:
+                  type: integer
+                  label: 'Minimum approved records'
+                filled:
+                  type: sequence
+                  label: 'Fields that must be filled'
+                  sequence:
+                    type: string
+                value:
+                  type: mapping
+                  label: 'List value condition'
+                  mapping:
+                    field:
+                      type: string
+                    value:
+                      type: string
+                ref_key:
+                  type: mapping
+                  label: 'Reference key condition'
+                  mapping:
+                    field:
+                      type: string
+                    key:
+                      type: string
+                term_key:
+                  type: mapping
+                  label: 'Term key condition'
+                  mapping:
+                    field:
+                      type: string
+                    key:
+                      type: string

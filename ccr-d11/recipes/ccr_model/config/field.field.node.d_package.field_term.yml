@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_term
+    - node.type.d_package
+id: node.d_package.field_term
+field_name: field_term
+entity_type: node
+bundle: d_package
+label: Term
+description: Term.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,17 @@
+uuid: 3579ae65-563a-4ac0-bd89-30220f6e1388
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: taxonomy
+    used_by: d_location
+_core:
+  default_config_hash: IG-6Ppd3EyRybtnuXI2nRpd-Bur4xRxJpQPizBOaXp8
+name: Region
+vid: t_region
+description: 'Used by: d_location. Only CCR admins and content architects add terms.'
+weight: 0
+new_revision: false

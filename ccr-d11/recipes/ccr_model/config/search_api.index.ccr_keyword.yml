@@ -1,0 +1,375 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ai_use
+    - field.storage.node.field_allowed_channels
+    - field.storage.node.field_answer
+    - field.storage.node.field_benefit
+    - field.storage.node.field_buying_process
+    - field.storage.node.field_ccr_key
+    - field.storage.node.field_challenge
+    - field.storage.node.field_claim_statement
+    - field.storage.node.field_definition
+    - field.storage.node.field_effective_from
+    - field.storage.node.field_effective_until
+    - field.storage.node.field_goals
+    - field.storage.node.field_intent
+    - field.storage.node.field_key_points
+    - field.storage.node.field_message_text
+    - field.storage.node.field_method
+    - field.storage.node.field_mission
+    - field.storage.node.field_name_history
+    - field.storage.node.field_owning_org
+    - field.storage.node.field_pains
+    - field.storage.node.field_problem_statement
+    - field.storage.node.field_quote
+    - field.storage.node.field_result_summary
+    - field.storage.node.field_review_by
+    - field.storage.node.field_sensitivity
+    - field.storage.node.field_thesis
+    - field.storage.node.field_usage_rights
+    - field.storage.node.field_work_performed
+    - search_api.server.ccr_db
+  module:
+    - ccr_governance
+    - node
+id: ccr_keyword
+name: 'CCR keyword'
+description: 'Keyword index over approved revisions of d_, f_ and a_ bundles (spec 15). Governance notes are never indexed.'
+read_only: false
+field_settings:
+  field_ai_use:
+    label: field_ai_use
+    datasource_id: 'entity:node'
+    property_path: field_ai_use
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_ai_use
+  field_allowed_channels:
+    label: field_allowed_channels
+    datasource_id: 'entity:node'
+    property_path: field_allowed_channels
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_allowed_channels
+  field_answer:
+    label: Answer
+    datasource_id: 'entity:node'
+    property_path: field_answer
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_answer
+  field_benefit:
+    label: Benefit
+    datasource_id: 'entity:node'
+    property_path: field_benefit
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_benefit
+  field_buying_process:
+    label: 'Buying process'
+    datasource_id: 'entity:node'
+    property_path: field_buying_process
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_buying_process
+  field_ccr_key:
+    label: field_ccr_key
+    datasource_id: 'entity:node'
+    property_path: field_ccr_key
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_ccr_key
+  field_challenge:
+    label: Challenge
+    datasource_id: 'entity:node'
+    property_path: field_challenge
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_challenge
+  field_claim_statement:
+    label: Statement
+    datasource_id: 'entity:node'
+    property_path: field_claim_statement
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_claim_statement
+  field_definition:
+    label: 'Factual definition'
+    datasource_id: 'entity:node'
+    property_path: field_definition
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_definition
+  field_effective_from:
+    label: field_effective_from
+    datasource_id: 'entity:node'
+    property_path: field_effective_from
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_effective_from
+  field_effective_until:
+    label: field_effective_until
+    datasource_id: 'entity:node'
+    property_path: field_effective_until
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_effective_until
+  field_goals:
+    label: Goals
+    datasource_id: 'entity:node'
+    property_path: field_goals
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_goals
+  field_intent:
+    label: Intent
+    datasource_id: 'entity:node'
+    property_path: field_intent
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_intent
+  field_key_points:
+    label: 'Key points'
+    datasource_id: 'entity:node'
+    property_path: field_key_points
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_key_points
+  field_message_text:
+    label: Text
+    datasource_id: 'entity:node'
+    property_path: field_message_text
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_message_text
+  field_method:
+    label: Method
+    datasource_id: 'entity:node'
+    property_path: field_method
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_method
+  field_mission:
+    label: Mission
+    datasource_id: 'entity:node'
+    property_path: field_mission
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_mission
+  field_name_history:
+    label: 'Previous names'
+    datasource_id: 'entity:node'
+    property_path: field_name_history
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_name_history
+  field_owning_org:
+    label: field_owning_org
+    datasource_id: 'entity:node'
+    property_path: field_owning_org
+    type: integer
+    dependencies:
+      config:
+        - field.storage.node.field_owning_org
+  field_pains:
+    label: Pains
+    datasource_id: 'entity:node'
+    property_path: field_pains
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_pains
+  field_problem_statement:
+    label: 'Problem statement'
+    datasource_id: 'entity:node'
+    property_path: field_problem_statement
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_problem_statement
+  field_quote:
+    label: Quote
+    datasource_id: 'entity:node'
+    property_path: field_quote
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_quote
+  field_result_summary:
+    label: 'Result summary'
+    datasource_id: 'entity:node'
+    property_path: field_result_summary
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_result_summary
+  field_review_by:
+    label: field_review_by
+    datasource_id: 'entity:node'
+    property_path: field_review_by
+    type: date
+    dependencies:
+      config:
+        - field.storage.node.field_review_by
+  field_sensitivity:
+    label: field_sensitivity
+    datasource_id: 'entity:node'
+    property_path: field_sensitivity
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_sensitivity
+  field_thesis:
+    label: Thesis
+    datasource_id: 'entity:node'
+    property_path: field_thesis
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_thesis
+  field_usage_rights:
+    label: field_usage_rights
+    datasource_id: 'entity:node'
+    property_path: field_usage_rights
+    type: string
+    dependencies:
+      config:
+        - field.storage.node.field_usage_rights
+  field_work_performed:
+    label: 'Work performed'
+    datasource_id: 'entity:node'
+    property_path: field_work_performed
+    type: text
+    dependencies:
+      config:
+        - field.storage.node.field_work_performed
+  title:
+    label: Title
+    datasource_id: 'entity:node'
+    property_path: title
+    type: text
+    boost: 5.0
+    dependencies:
+      module:
+        - node
+  type:
+    label: Bundle
+    datasource_id: 'entity:node'
+    property_path: type
+    type: string
+    dependencies:
+      module:
+        - node
+datasource_settings:
+  'entity:node':
+    bundles:
+      default: false
+      selected:
+        - a_case_study
+        - a_company_overview
+        - a_product_line_overview
+        - a_product_overview
+        - a_service_overview
+        - a_solution_brief
+        - d_client
+        - d_contract_vehicle
+        - d_credential
+        - d_feature
+        - d_integration
+        - d_location
+        - d_market
+        - d_organization
+        - d_package
+        - d_person
+        - d_persona
+        - d_platform
+        - d_platform_component
+        - d_product
+        - d_product_line
+        - d_service
+        - d_solution
+        - d_use_case
+        - f_claim
+        - f_client_reference
+        - f_engagement
+        - f_faq
+        - f_insight
+        - f_message
+        - f_metric
+        - f_recognition
+        - f_team_role
+        - f_testimonial
+        - f_value_prop
+    languages:
+      default: true
+      selected: {  }
+processor_settings:
+  add_url: {  }
+  aggregated_field: {  }
+  ccr_approved_only:
+    weights:
+      alter_items: 0
+  custom_value: {  }
+  entity_type: {  }
+  ignorecase:
+    weights:
+      preprocess_index: -20
+      preprocess_query: -20
+    all_fields: true
+    fields:
+      - field_ai_use
+      - field_answer
+      - field_benefit
+      - field_buying_process
+      - field_ccr_key
+      - field_challenge
+      - field_claim_statement
+      - field_definition
+      - field_goals
+      - field_intent
+      - field_key_points
+      - field_message_text
+      - field_method
+      - field_mission
+      - field_name_history
+      - field_pains
+      - field_problem_statement
+      - field_quote
+      - field_result_summary
+      - field_sensitivity
+      - field_thesis
+      - field_usage_rights
+      - field_work_performed
+      - title
+      - type
+  language_with_fallback: {  }
+  rendered_item: {  }
+tracker_settings:
+  default:
+    indexing_order: fifo
+options:
+  cron_limit: 50
+  delete_on_fail: true
+  index_directly: true
+  track_changes_in_references: true
+server: ccr_db

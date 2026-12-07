@@ -1,0 +1,21 @@
+uuid: 3e093350-86d9-4c81-b6b1-e66d577772b2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cage_code
+    - node.type.d_organization
+_core:
+  default_config_hash: nVizqPRqUZo2f4ZKcNLmlvKKwjIyEjPqKsZ4PUIf49g
+id: node.d_organization.field_cage_code
+field_name: field_cage_code
+entity_type: node
+bundle: d_organization
+label: 'CAGE code'
+description: 'CAGE code.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

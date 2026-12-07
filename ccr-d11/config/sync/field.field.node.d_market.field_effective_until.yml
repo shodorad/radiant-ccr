@@ -1,0 +1,27 @@
+uuid: 371b0f7c-4bba-4b4f-add1-1f3c462ddedf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_effective_until
+    - node.type.d_market
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: BQmyMMYCHciyZN-orvJbjoGeSkrPa1I1pV_uQckDg58
+id: node.d_market.field_effective_until
+field_name: field_effective_until
+entity_type: node
+bundle: d_market
+label: 'Effective until'
+description: 'End of validity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

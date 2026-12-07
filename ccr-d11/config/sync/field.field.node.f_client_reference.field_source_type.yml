@@ -1,0 +1,27 @@
+uuid: a8174753-ce8c-4460-a80e-6b79872276c0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.f_client_reference
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: wITNzwONZhLgqiAbtclOLzKJzX0ik7Jq8DqKuzNhezQ
+id: node.f_client_reference.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: f_client_reference
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

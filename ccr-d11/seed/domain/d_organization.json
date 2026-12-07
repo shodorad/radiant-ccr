@@ -1,0 +1,54 @@
+[
+  {
+    "field_ccr_key": "organization.radiant-digital",
+    "title": "Radiant Digital",
+    "field_org_type": "parent",
+    "field_ref_hq": "location.vienna-va-headquarters",
+    "field_ref_locations": [
+      "location.vienna-va-headquarters"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "organization.tracklynk",
+    "title": "Tracklynk",
+    "field_org_type": "subsidiary",
+    "field_ref_parent_org": "organization.radiant-digital",
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "organization.beacongov",
+    "title": "BeaconGov",
+    "field_org_type": "subsidiary",
+    "field_ref_parent_org": "organization.radiant-digital",
+    "field_governance_notes": "Holds SLED contract vehicles (spec 8.3).",
+    "field_owning_org": "organization.beacongov",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "organization.radiant-digital-ventures",
+    "title": "Radiant Digital Ventures",
+    "field_org_type": "subsidiary",
+    "field_ref_parent_org": "organization.radiant-digital",
+    "field_owning_org": "organization.radiant-digital-ventures",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

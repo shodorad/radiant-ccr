@@ -1,0 +1,24 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_country
+    - node.type.d_location
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    schema_org: addressCountry
+id: node.d_location.field_country
+field_name: field_country
+entity_type: node
+bundle: d_location
+label: Country
+description: 'ISO 3166 alpha-2. schema.org addressCountry.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

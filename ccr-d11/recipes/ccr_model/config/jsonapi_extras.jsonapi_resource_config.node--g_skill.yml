@@ -1,0 +1,214 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.g_skill
+id: node--g_skill
+disabled: false
+path: ccr/generation/skill
+resourceType: ccr/generation/skill
+resourceFields:
+  field_ccr_key:
+    disabled: false
+    fieldName: field_ccr_key
+    publicName: ccr_key
+    enhancer:
+      id: ''
+  field_owning_org:
+    disabled: false
+    fieldName: field_owning_org
+    publicName: owning_org
+    enhancer:
+      id: ''
+  field_owner:
+    disabled: false
+    fieldName: field_owner
+    publicName: owner
+    enhancer:
+      id: ''
+  field_source_type:
+    disabled: false
+    fieldName: field_source_type
+    publicName: source_type
+    enhancer:
+      id: ''
+  field_source:
+    disabled: false
+    fieldName: field_source
+    publicName: source
+    enhancer:
+      id: ''
+  field_source_file:
+    disabled: false
+    fieldName: field_source_file
+    publicName: source_file
+    enhancer:
+      id: ''
+  field_verified_by:
+    disabled: false
+    fieldName: field_verified_by
+    publicName: verified_by
+    enhancer:
+      id: ''
+  field_verified_on:
+    disabled: false
+    fieldName: field_verified_on
+    publicName: verified_on
+    enhancer:
+      id: ''
+  field_confidence:
+    disabled: false
+    fieldName: field_confidence
+    publicName: confidence
+    enhancer:
+      id: ''
+  field_review_by:
+    disabled: false
+    fieldName: field_review_by
+    publicName: review_by
+    enhancer:
+      id: ''
+  field_effective_from:
+    disabled: false
+    fieldName: field_effective_from
+    publicName: effective_from
+    enhancer:
+      id: ''
+  field_effective_until:
+    disabled: false
+    fieldName: field_effective_until
+    publicName: effective_until
+    enhancer:
+      id: ''
+  field_usage_rights:
+    disabled: false
+    fieldName: field_usage_rights
+    publicName: usage_rights
+    enhancer:
+      id: ''
+  field_allowed_channels:
+    disabled: false
+    fieldName: field_allowed_channels
+    publicName: allowed_channels
+    enhancer:
+      id: ''
+  field_client_naming:
+    disabled: false
+    fieldName: field_client_naming
+    publicName: client_naming
+    enhancer:
+      id: ''
+  field_sensitivity:
+    disabled: false
+    fieldName: field_sensitivity
+    publicName: sensitivity
+    enhancer:
+      id: ''
+  field_ai_use:
+    disabled: false
+    fieldName: field_ai_use
+    publicName: ai_use
+    enhancer:
+      id: ''
+  field_governance_notes:
+    disabled: true
+    fieldName: field_governance_notes
+    publicName: governance_notes
+    enhancer:
+      id: ''
+  field_skill_description:
+    disabled: false
+    fieldName: field_skill_description
+    publicName: skill_description
+    enhancer:
+      id: ''
+  field_skill_body:
+    disabled: false
+    fieldName: field_skill_body
+    publicName: skill_body
+    enhancer:
+      id: ''
+  field_ref_render_recipe:
+    disabled: false
+    fieldName: field_ref_render_recipe
+    publicName: ref_render_recipe
+    enhancer:
+      id: ''
+  field_ref_brand_voice:
+    disabled: false
+    fieldName: field_ref_brand_voice
+    publicName: ref_brand_voice
+    enhancer:
+      id: ''
+  field_ref_channel_spec:
+    disabled: false
+    fieldName: field_ref_channel_spec
+    publicName: ref_channel_spec
+    enhancer:
+      id: ''
+  field_ref_guardrails:
+    disabled: false
+    fieldName: field_ref_guardrails
+    publicName: ref_guardrails
+    enhancer:
+      id: ''
+  field_skill_files:
+    disabled: false
+    fieldName: field_skill_files
+    publicName: skill_files
+    enhancer:
+      id: ''
+  field_required_tools:
+    disabled: false
+    fieldName: field_required_tools
+    publicName: required_tools
+    enhancer:
+      id: ''
+  field_skill_version:
+    disabled: false
+    fieldName: field_skill_version
+    publicName: skill_version
+    enhancer:
+      id: ''
+  field_user_roles:
+    disabled: false
+    fieldName: field_user_roles
+    publicName: user_roles
+    enhancer:
+      id: ''
+  revision_log:
+    disabled: true
+    fieldName: revision_log
+    publicName: revision_log
+    enhancer:
+      id: ''
+  revision_uid:
+    disabled: true
+    fieldName: revision_uid
+    publicName: revision_uid
+    enhancer:
+      id: ''
+  uid:
+    disabled: true
+    fieldName: uid
+    publicName: uid
+    enhancer:
+      id: ''
+  promote:
+    disabled: true
+    fieldName: promote
+    publicName: promote
+    enhancer:
+      id: ''
+  sticky:
+    disabled: true
+    fieldName: sticky
+    publicName: sticky
+    enhancer:
+      id: ''
+  path:
+    disabled: true
+    fieldName: path
+    publicName: path
+    enhancer:
+      id: ''

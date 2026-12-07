@@ -1,0 +1,23 @@
+uuid: 5f5f3f37-accc-4e7b-8c7a-c4f70a7e8381
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: UGX_-lwrC9SMZZo6GfqOoNjzPk10SI77OGUj0NVq1Io
+id: node.field_skill_version
+field_name: field_skill_version
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

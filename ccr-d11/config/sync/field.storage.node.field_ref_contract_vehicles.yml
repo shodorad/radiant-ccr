@@ -1,0 +1,21 @@
+uuid: d122e45d-856a-4c4a-bda4-29a9aa2d8b59
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: USdTL5vv8LLx7GO6IPo3T7Rqlp17fSCgsIDPPeHUeeY
+id: node.field_ref_contract_vehicles
+field_name: field_ref_contract_vehicles
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

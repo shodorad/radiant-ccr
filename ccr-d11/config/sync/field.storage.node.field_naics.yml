@@ -1,0 +1,23 @@
+uuid: 24e177a8-709d-41a8-97e4-4fe0a1b8c277
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: M6Wyv1O-e5_S7LHMULfp1eXVo_FjNyopTYVOiBDInKU
+id: node.field_naics
+field_name: field_naics
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

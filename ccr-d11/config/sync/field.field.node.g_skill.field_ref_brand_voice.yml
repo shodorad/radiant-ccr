@@ -1,0 +1,35 @@
+uuid: b4085727-ed1d-4a9c-adf8-6f433ddcdfc7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_brand_voice
+    - node.type.g_brand_voice
+    - node.type.g_skill
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:brandVoice'
+_core:
+  default_config_hash: E7_gIFbFSgLo4EAxC0_gDZAHH4ybr32wOrGmSb9BtZI
+id: node.g_skill.field_ref_brand_voice
+field_name: field_ref_brand_voice
+entity_type: node
+bundle: g_skill
+label: 'Brand voice'
+description: 'Brand voice.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      g_brand_voice: g_brand_voice
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

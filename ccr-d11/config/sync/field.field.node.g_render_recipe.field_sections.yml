@@ -1,0 +1,21 @@
+uuid: 9cd8b451-e10e-4eec-b083-9d42e543feb6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sections
+    - node.type.g_render_recipe
+_core:
+  default_config_hash: R1R65Hab1LWDz2ZYSU3iSe-izvzF7Rwtp1siqffwQNE
+id: node.g_render_recipe.field_sections
+field_name: field_sections
+entity_type: node
+bundle: g_render_recipe
+label: Sections
+description: 'Ordered. Each value is written as "section_key | what the section shows | source fields", for example "proof | three approved claims with qualifiers | field_ref_claims".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,23 @@
+# Spec section 12. Seed terms are content and live in seed/taxonomy/*.json.
+
+term_fields:
+  field_alt_labels: { label: Alternate labels, type: string, card: unlimited, help: 'SKOS altLabel: synonyms and legacy names.' }
+  field_definition: { label: Definition, type: text, max: 300, help: 'SKOS definition.' }
+  field_exact_match: { label: External match, type: link, card: unlimited, help: 'SKOS exactMatch, for example a schema.org or NAICS URI.' }
+  field_ref_linked_entity: { label: Linked entity, type: ref, target: [d_market, d_persona], help: 'The d_market or d_persona record that matches this term, where one exists.' }
+  field_deprecated: { label: Deprecated, type: boolean, help: 'Hides the term from pickers while keeping history.' }
+  field_ccr_key: { label: Stable key, type: string, max: 128, req: true, help: 'Same rule as nodes: <vocabulary without prefix>.<slug>, locked once set.' }
+
+vocabularies:
+  t_market_segment: { label: Market segment, used_by: d_market }
+  t_industry: { label: Industry, used_by: 'Clients, use cases, case studies' }
+  t_audience: { label: Audience, used_by: 'd_persona, messages' }
+  t_case_category: { label: Impact area (case category), used_by: 'Case studies, services' }
+  t_topic: { label: Topic, used_by: 'Insights, expertise' }
+  t_capability: { label: Capability, used_by: 'Features, components, services' }
+  t_service_family: { label: Service family, used_by: d_service }
+  t_channel: { label: Channel, used_by: 'Governance, channel specs' }
+  t_compliance: { label: Compliance, used_by: 'Products, markets' }
+  t_region: { label: Region, used_by: d_location }
+  t_use_case_group: { label: Use case group, used_by: d_use_case }
+  t_integration_category: { label: Integration category, used_by: d_integration }

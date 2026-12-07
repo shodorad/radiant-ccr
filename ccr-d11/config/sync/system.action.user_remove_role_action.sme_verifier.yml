@@ -1,0 +1,14 @@
+uuid: 3ca049a9-ee32-488a-beb9-60747a6afe9f
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.sme_verifier
+  module:
+    - user
+id: user_remove_role_action.sme_verifier
+label: 'Remove the SME verifier role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: sme_verifier

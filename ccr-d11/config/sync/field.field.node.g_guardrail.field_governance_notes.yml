@@ -1,0 +1,26 @@
+uuid: 6176cd0f-f6a5-43c3-b144-2f0a3733313d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_governance_notes
+    - node.type.g_guardrail
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: dX-y7AmMc0c0uiCYzeazC7KJ1Rw5APEUEdPa_SFFFjM
+id: node.g_guardrail.field_governance_notes
+field_name: field_governance_notes
+entity_type: node
+bundle: g_guardrail
+label: 'Governance notes'
+description: 'Conditions, restrictions and approval context. Never indexed and never sent to the rendering service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

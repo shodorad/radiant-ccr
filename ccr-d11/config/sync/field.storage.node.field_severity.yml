@@ -1,0 +1,32 @@
+uuid: 94b7e784-ce48-409d-b517-ab0c08d1d5f9
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: QOEdM2RQYrxUo1smLxa3AIRD32aY8MBdaeTOaTovduk
+id: node.field_severity
+field_name: field_severity
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: block_output
+      label: 'block output'
+    -
+      value: require_human_review
+      label: 'require human review'
+    -
+      value: warn
+      label: warn
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

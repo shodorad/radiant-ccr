@@ -1,0 +1,27 @@
+uuid: cf27472e-9df8-4c7f-b01b-1afd23fc4d65
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.g_render_recipe
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: M1qa8KK0tdiN1_sADh-mPDOKC3t8xDVzIyn0zz5JNBU
+id: node.g_render_recipe.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: g_render_recipe
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

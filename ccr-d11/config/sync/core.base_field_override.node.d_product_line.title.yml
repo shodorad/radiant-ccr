@@ -1,0 +1,20 @@
+uuid: ae21be70-b130-4d81-b77c-200e5eebbe1e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_product_line
+_core:
+  default_config_hash: kQiLwVRUWy8H0svx-Z-UNTG8liRISaFJIOjaxqyE6_0
+id: node.d_product_line.title
+field_name: title
+entity_type: node
+bundle: d_product_line
+label: 'Current display name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

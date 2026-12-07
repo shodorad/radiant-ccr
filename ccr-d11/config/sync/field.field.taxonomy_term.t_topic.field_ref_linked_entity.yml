@@ -1,0 +1,37 @@
+uuid: ab0ca3fe-2e4b-4e09-9e51-29826176360d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_ref_linked_entity
+    - node.type.d_market
+    - node.type.d_persona
+    - taxonomy.vocabulary.t_topic
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:linkedEntity'
+_core:
+  default_config_hash: mIF9R8ZfEeVduHyl47VouttqBTSx44iv6BOMvSdFozM
+id: taxonomy_term.t_topic.field_ref_linked_entity
+field_name: field_ref_linked_entity
+entity_type: taxonomy_term
+bundle: t_topic
+label: 'Linked entity'
+description: 'The d_market or d_persona record that matches this term, where one exists.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_market: d_market
+      d_persona: d_persona
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

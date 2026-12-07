@@ -1,0 +1,35 @@
+uuid: d966eb3e-a2b6-46cf-96b6-d438449f2604
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: pislY8BRP0gifTrtAW_C2UZXeJVkDK0unC9d-pXgfQw
+id: node.field_reading_level
+field_name: field_reading_level
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: executive
+      label: executive
+    -
+      value: practitioner
+      label: practitioner
+    -
+      value: technical
+      label: technical
+    -
+      value: general_public
+      label: 'general public'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

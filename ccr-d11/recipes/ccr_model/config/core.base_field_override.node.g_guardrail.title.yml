@@ -1,0 +1,17 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.g_guardrail
+id: node.g_guardrail.title
+field_name: title
+entity_type: node
+bundle: g_guardrail
+label: 'Rule name'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

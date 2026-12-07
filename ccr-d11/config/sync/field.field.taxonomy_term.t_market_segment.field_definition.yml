@@ -1,0 +1,26 @@
+uuid: 2ecf029a-3a53-4ddf-9b79-a11072fe6819
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_definition
+    - taxonomy.vocabulary.t_market_segment
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 300
+_core:
+  default_config_hash: ds_l0AT1G1X0lnuuJk62f92WUggfPF-xmsiTUIeTvMw
+id: taxonomy_term.t_market_segment.field_definition
+field_name: field_definition
+entity_type: taxonomy_term
+bundle: t_market_segment
+label: Definition
+description: 'SKOS definition.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,34 @@
+uuid: 810d16a0-cfe6-4e04-9675-254737a34315
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: fragment
+    group: ''
+    schema_org: ''
+    rules:
+      -
+        type: one_of
+        fields:
+          - field_ref_recipient_org
+          - field_ref_client
+      -
+        type: required_if
+        fields:
+          - field_client_naming
+        when_field: field_ref_client
+        operator: filled
+        values: {  }
+        stage: approval
+_core:
+  default_config_hash: Pxhzd9eAm_eyz4PRPYpLHZZ8gRCbVZfxJwrcRJcd9FM
+name: Recognition
+type: f_recognition
+description: 'Awards, rankings and analyst mentions. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

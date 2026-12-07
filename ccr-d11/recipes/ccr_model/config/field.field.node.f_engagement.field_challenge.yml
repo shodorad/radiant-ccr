@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_challenge
+    - node.type.f_engagement
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 500
+id: node.f_engagement.field_challenge
+field_name: field_challenge
+entity_type: node
+bundle: f_engagement
+label: Challenge
+description: Factual.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

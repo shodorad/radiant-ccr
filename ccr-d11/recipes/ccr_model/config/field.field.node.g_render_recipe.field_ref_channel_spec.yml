@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_channel_spec
+    - node.type.g_channel_spec
+    - node.type.g_render_recipe
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:channelSpec'
+id: node.g_render_recipe.field_ref_channel_spec
+field_name: field_ref_channel_spec
+entity_type: node
+bundle: g_render_recipe
+label: 'Channel spec'
+description: 'Channel spec.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      g_channel_spec: g_channel_spec
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

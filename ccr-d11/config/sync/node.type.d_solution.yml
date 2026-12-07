@@ -1,0 +1,21 @@
+uuid: eaab0821-05ea-4633-8373-dc7d6074f983
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: offer
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: RhTMa1j7Il5NUXgfwNGugbKR3zsv8C_NiN8Q03msDIo
+name: Solution
+type: d_solution
+description: 'Packaged offerings not yet graduated to a product, for example Enterprise ICX or Knowledge Hub. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

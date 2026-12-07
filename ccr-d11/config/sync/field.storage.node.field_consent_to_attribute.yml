@@ -1,0 +1,20 @@
+uuid: 5aab5849-30c3-489d-ab97-9af25837758e
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: dPq1ebKMJNdQlmR2Ua-h1L0ubzXuzm8IC7RwsB2GOSE
+id: node.field_consent_to_attribute
+field_name: field_consent_to_attribute
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

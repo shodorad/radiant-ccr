@@ -1,0 +1,20 @@
+uuid: 83370fd6-8a64-4b5b-9a72-95fbce7b6ec5
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_client_reference
+_core:
+  default_config_hash: CW5heACk1IzxQDGVtrxwLRPD6a8Mi6JkX9LfztZQrDM
+id: node.f_client_reference.title
+field_name: title
+entity_type: node
+bundle: f_client_reference
+label: Label
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

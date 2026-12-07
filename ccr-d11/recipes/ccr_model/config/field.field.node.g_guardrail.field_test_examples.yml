@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_test_examples
+    - node.type.g_guardrail
+id: node.g_guardrail.field_test_examples
+field_name: field_test_examples
+entity_type: node
+bundle: g_guardrail
+label: 'Test examples'
+description: 'Inputs that must trigger the rule.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

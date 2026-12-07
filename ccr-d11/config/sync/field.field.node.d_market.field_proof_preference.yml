@@ -1,0 +1,23 @@
+uuid: b68d4a93-0253-4ff4-ab55-6236ce0e34a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_proof_preference
+    - node.type.d_market
+  module:
+    - options
+_core:
+  default_config_hash: sulyU9Tdoo2YkprJK9Yn7OJiWEdS8MYBW02bZUpq164
+id: node.d_market.field_proof_preference
+field_name: field_proof_preference
+entity_type: node
+bundle: d_market
+label: 'Preferred proof'
+description: 'Preferred proof.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,22 @@
+uuid: 6efa46f5-ab51-4136-ac83-4c46ff8ba565
+langcode: en
+status: true
+dependencies:
+  module:
+    - media
+    - node
+_core:
+  default_config_hash: xA6Yn6BAGCEG8BlA13ROgyJFVFwMt_EeX7R4fKoV4CA
+id: node.field_skill_files
+field_name: field_skill_files
+entity_type: node
+type: entity_reference
+settings:
+  target_type: media
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

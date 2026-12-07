@@ -1,0 +1,23 @@
+uuid: 5deb9402-7f1f-47f1-be9c-29134e08866d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: K0UtyoUJ0LqRBZz7oio8g62S-Ghu_eKz_h12a4tA9xI
+id: node.field_recipe_version
+field_name: field_recipe_version
+entity_type: node
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

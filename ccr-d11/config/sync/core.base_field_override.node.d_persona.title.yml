@@ -1,0 +1,20 @@
+uuid: b5c03328-493e-4041-84d2-aafd277cb695
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_persona
+_core:
+  default_config_hash: aHZaTzuLpXkL3HI_b21_8ARlMLGb8Rgs9svTQammpmA
+id: node.d_persona.title
+field_name: title
+entity_type: node
+bundle: d_persona
+label: 'Role name'
+description: 'For example "Agency CIO", "Fleet operations manager".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

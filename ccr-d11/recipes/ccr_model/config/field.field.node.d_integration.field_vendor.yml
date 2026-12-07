@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_vendor
+    - node.type.d_integration
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: manufacturer
+id: node.d_integration.field_vendor
+field_name: field_vendor
+entity_type: node
+bundle: d_integration
+label: Vendor
+description: 'schema.org manufacturer.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

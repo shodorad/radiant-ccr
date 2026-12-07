@@ -1,0 +1,30 @@
+uuid: f3e70098-ae58-4955-9e95-7aef271da99b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source
+    - node.type.g_channel_spec
+  module:
+    - ccr_governance
+    - link
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:wasDerivedFrom'
+_core:
+  default_config_hash: Ft7oThD2PLZJQpCLJgScG7NISQ3LVnMqJ2dkp0TNV7c
+id: node.g_channel_spec.field_source
+field_name: field_source
+entity_type: node
+bundle: g_channel_spec
+label: Source
+description: 'URL to the source document or record.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

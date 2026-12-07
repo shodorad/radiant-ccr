@@ -1,0 +1,76 @@
+uuid: facc12d7-aa1a-43ec-9049-ded1ec466fa5
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.g_brand_voice
+    - node.type.g_channel_spec
+    - node.type.g_guardrail
+    - node.type.g_render_recipe
+    - node.type.g_skill
+    - workflows.workflow.ccr_editorial
+  module:
+    - content_moderation
+    - field_permissions
+    - media
+    - node
+    - system
+    - taxonomy
+    - toolbar
+_core:
+  default_config_hash: 9hJ1qF8SCGOjRZRtuCiYy8h20B9lH1NLk_-5RXKDwVI
+id: generation_editor
+label: 'Generation editor'
+weight: 7
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'access content'
+  - 'access content overview'
+  - 'access media overview'
+  - 'access taxonomy overview'
+  - 'access toolbar'
+  - 'create field_ccr_key'
+  - 'create g_brand_voice content'
+  - 'create g_channel_spec content'
+  - 'create g_guardrail content'
+  - 'create g_render_recipe content'
+  - 'create g_skill content'
+  - 'create media'
+  - 'edit any g_brand_voice content'
+  - 'edit any g_channel_spec content'
+  - 'edit any g_guardrail content'
+  - 'edit any g_render_recipe content'
+  - 'edit any g_skill content'
+  - 'revert g_brand_voice revisions'
+  - 'revert g_channel_spec revisions'
+  - 'revert g_guardrail revisions'
+  - 'revert g_render_recipe revisions'
+  - 'revert g_skill revisions'
+  - 'update any media'
+  - 'use ccr_editorial transition revise'
+  - 'use ccr_editorial transition save_draft'
+  - 'use ccr_editorial transition submit'
+  - 'view all media revisions'
+  - 'view any unpublished content'
+  - 'view field_ai_use'
+  - 'view field_allowed_channels'
+  - 'view field_ccr_key'
+  - 'view field_client_naming'
+  - 'view field_confidence'
+  - 'view field_effective_from'
+  - 'view field_effective_until'
+  - 'view field_governance_notes'
+  - 'view field_review_by'
+  - 'view field_sensitivity'
+  - 'view field_usage_rights'
+  - 'view field_verified_by'
+  - 'view field_verified_on'
+  - 'view g_brand_voice revisions'
+  - 'view g_channel_spec revisions'
+  - 'view g_guardrail revisions'
+  - 'view g_render_recipe revisions'
+  - 'view g_skill revisions'
+  - 'view latest version'
+  - 'view own unpublished content'
+  - 'view the administration theme'

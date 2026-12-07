@@ -1,0 +1,187 @@
+[
+  {
+    "field_ccr_key": "skill.company-overview-deck",
+    "title": "company-overview-deck",
+    "field_skill_description": "Use when someone asks for the Radiant company overview deck, a company introduction deck or capabilities overview slides, for any audience.",
+    "field_skill_body": "# company-overview-deck\n\nGenerate the Radiant company overview deck (.pptx, Radiant template) from the Radiant CCR. Use only what the CCR returns.\n\n## Steps\n\n1. Ask the user for anything you need that is not in the request: the audience (persona or market) and what the output will be used for (`use`: public, proposals, sales, partner or internal). The channel is `sales-deck`.\n2. Call `ccr_get_context_bundle` with the assembly key (company_overview.radiant-digital), `channel: sales-deck` and the `use`. Never take content from memory or the open web.\n3. If the bundle's `status` is `error`, or `excluded` lists a record the deliverable needs, stop and tell the user which record is missing or excluded and why. Do not substitute other content.\n4. Call `ccr_list_claims` for the subject (organization, product or service) to get approved claims. Use every statement verbatim with its qualifier. State no figure that is not in a claim or metric.\n5. Apply the brand voice, channel spec and guardrails in the bundle's `generation` section. They are fetched from the CCR at run time; follow them over any habit.\n6. Check every guardrail before handing anything over. Stop on any rule with severity `block_output`; flag `require_human_review` rules to the user.\n7. Call `ccr_log_rendition` with the assembly key, `meta.records_used` from the bundle, this skill's key and version, the recipe key and version, the channel and use, the model, a hash of your final prompt, the guardrail results and the output location. Then hand the deliverable to the user with the rendition ID.\n",
+    "field_ref_render_recipe": "render_recipe.company-overview-deck",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_channel_spec": "channel_spec.radiant-deck-16-9",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_required_tools": [
+      "ccr_get_context_bundle",
+      "ccr_list_claims",
+      "ccr_get_generation_rules",
+      "ccr_log_rendition"
+    ],
+    "field_skill_version": "0.1.0",
+    "field_user_roles": [
+      "ccr_generator",
+      "ccr_rendering_service"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "skill.radiantdigital-ai-home",
+    "title": "radiantdigital-ai-home",
+    "field_skill_description": "Use when someone asks for the radiantdigital.ai home page content.",
+    "field_skill_body": "# radiantdigital-ai-home\n\nGenerate the radiantdigital.ai home page from the Radiant CCR. Use only what the CCR returns.\n\n## Steps\n\n1. Ask the user for anything you need that is not in the request: the audience (persona or market) and what the output will be used for (`use`: public, proposals, sales, partner or internal). The channel is `ai-website`.\n2. Call `ccr_get_context_bundle` with the assembly key (company_overview.<key> (AI scope)), `channel: ai-website` and the `use`. Never take content from memory or the open web.\n3. If the bundle's `status` is `error`, or `excluded` lists a record the deliverable needs, stop and tell the user which record is missing or excluded and why. Do not substitute other content.\n4. Call `ccr_list_claims` for the subject (organization, product or service) to get approved claims. Use every statement verbatim with its qualifier. State no figure that is not in a claim or metric.\n5. Apply the brand voice, channel spec and guardrails in the bundle's `generation` section. They are fetched from the CCR at run time; follow them over any habit.\n6. Check every guardrail before handing anything over. Stop on any rule with severity `block_output`; flag `require_human_review` rules to the user.\n7. Call `ccr_log_rendition` with the assembly key, `meta.records_used` from the bundle, this skill's key and version, the recipe key and version, the channel and use, the model, a hash of your final prompt, the guardrail results and the output location. Then hand the deliverable to the user with the rendition ID.\n",
+    "field_ref_render_recipe": "render_recipe.radiantdigital-ai-home",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_channel_spec": "channel_spec.radiantdigital-ai-page",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_required_tools": [
+      "ccr_get_context_bundle",
+      "ccr_list_claims",
+      "ccr_get_generation_rules",
+      "ccr_log_rendition"
+    ],
+    "field_skill_version": "0.1.0",
+    "field_user_roles": [
+      "ccr_generator",
+      "ccr_rendering_service"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "skill.service-line-page",
+    "title": "service-line-page",
+    "field_skill_description": "Use when someone asks for a radiantdigital.ai service line page for one AI service line.",
+    "field_skill_body": "# service-line-page\n\nGenerate a radiantdigital.ai service line page from the Radiant CCR. Use only what the CCR returns.\n\n## Steps\n\n1. Ask the user for anything you need that is not in the request: the audience (persona or market) and what the output will be used for (`use`: public, proposals, sales, partner or internal). The channel is `ai-website`.\n2. Call `ccr_get_context_bundle` with the assembly key (service_overview.<service key>), `channel: ai-website` and the `use`. Never take content from memory or the open web.\n3. If the bundle's `status` is `error`, or `excluded` lists a record the deliverable needs, stop and tell the user which record is missing or excluded and why. Do not substitute other content.\n4. Call `ccr_list_claims` for the subject (organization, product or service) to get approved claims. Use every statement verbatim with its qualifier. State no figure that is not in a claim or metric.\n5. Apply the brand voice, channel spec and guardrails in the bundle's `generation` section. They are fetched from the CCR at run time; follow them over any habit.\n6. Check every guardrail before handing anything over. Stop on any rule with severity `block_output`; flag `require_human_review` rules to the user.\n7. Call `ccr_log_rendition` with the assembly key, `meta.records_used` from the bundle, this skill's key and version, the recipe key and version, the channel and use, the model, a hash of your final prompt, the guardrail results and the output location. Then hand the deliverable to the user with the rendition ID.\n",
+    "field_ref_render_recipe": "render_recipe.service-line-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_channel_spec": "channel_spec.radiantdigital-ai-page",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_required_tools": [
+      "ccr_get_context_bundle",
+      "ccr_list_claims",
+      "ccr_get_generation_rules",
+      "ccr_log_rendition"
+    ],
+    "field_skill_version": "0.1.0",
+    "field_user_roles": [
+      "ccr_generator",
+      "ccr_rendering_service"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "skill.product-line-page",
+    "title": "product-line-page",
+    "field_skill_description": "Use when someone asks for the Tracklynk.ai or Cockpit.ai product line page.",
+    "field_skill_body": "# product-line-page\n\nGenerate a product line page from the Radiant CCR. Use only what the CCR returns.\n\n## Steps\n\n1. Ask the user for anything you need that is not in the request: the audience (persona or market) and what the output will be used for (`use`: public, proposals, sales, partner or internal). The channel is `product-website`.\n2. Call `ccr_get_context_bundle` with the assembly key (product_line_overview.<product line key>), `channel: product-website` and the `use`. Never take content from memory or the open web.\n3. If the bundle's `status` is `error`, or `excluded` lists a record the deliverable needs, stop and tell the user which record is missing or excluded and why. Do not substitute other content.\n4. Call `ccr_list_claims` for the subject (organization, product or service) to get approved claims. Use every statement verbatim with its qualifier. State no figure that is not in a claim or metric.\n5. Apply the brand voice, channel spec and guardrails in the bundle's `generation` section. They are fetched from the CCR at run time; follow them over any habit.\n6. Check every guardrail before handing anything over. Stop on any rule with severity `block_output`; flag `require_human_review` rules to the user.\n7. Call `ccr_log_rendition` with the assembly key, `meta.records_used` from the bundle, this skill's key and version, the recipe key and version, the channel and use, the model, a hash of your final prompt, the guardrail results and the output location. Then hand the deliverable to the user with the rendition ID.\n",
+    "field_ref_render_recipe": "render_recipe.product-line-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_channel_spec": "channel_spec.product-line-web-page",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_required_tools": [
+      "ccr_get_context_bundle",
+      "ccr_list_claims",
+      "ccr_get_generation_rules",
+      "ccr_log_rendition"
+    ],
+    "field_skill_version": "0.1.0",
+    "field_user_roles": [
+      "ccr_generator",
+      "ccr_rendering_service"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "skill.product-page",
+    "title": "product-page",
+    "field_skill_description": "Use when someone asks for a product page for one product, for example Tracklynk Lite.",
+    "field_skill_body": "# product-page\n\nGenerate a product page from the Radiant CCR. Use only what the CCR returns.\n\n## Steps\n\n1. Ask the user for anything you need that is not in the request: the audience (persona or market) and what the output will be used for (`use`: public, proposals, sales, partner or internal). The channel is `product-website`.\n2. Call `ccr_get_context_bundle` with the assembly key (product_overview.<product key>), `channel: product-website` and the `use`. Never take content from memory or the open web.\n3. If the bundle's `status` is `error`, or `excluded` lists a record the deliverable needs, stop and tell the user which record is missing or excluded and why. Do not substitute other content.\n4. Call `ccr_list_claims` for the subject (organization, product or service) to get approved claims. Use every statement verbatim with its qualifier. State no figure that is not in a claim or metric.\n5. Apply the brand voice, channel spec and guardrails in the bundle's `generation` section. They are fetched from the CCR at run time; follow them over any habit.\n6. Check every guardrail before handing anything over. Stop on any rule with severity `block_output`; flag `require_human_review` rules to the user.\n7. Call `ccr_log_rendition` with the assembly key, `meta.records_used` from the bundle, this skill's key and version, the recipe key and version, the channel and use, the model, a hash of your final prompt, the guardrail results and the output location. Then hand the deliverable to the user with the rendition ID.\n",
+    "field_ref_render_recipe": "render_recipe.product-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_channel_spec": "channel_spec.product-line-web-page",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity"
+    ],
+    "field_required_tools": [
+      "ccr_get_context_bundle",
+      "ccr_list_claims",
+      "ccr_get_generation_rules",
+      "ccr_log_rendition"
+    ],
+    "field_skill_version": "0.1.0",
+    "field_user_roles": [
+      "ccr_generator",
+      "ccr_rendering_service"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

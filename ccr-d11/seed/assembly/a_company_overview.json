@@ -1,0 +1,42 @@
+[
+  {
+    "field_ccr_key": "company_overview.radiant-digital",
+    "title": "Radiant Digital company overview",
+    "field_intent": "The reader understands what Radiant Digital is, its product lines and services, the markets it serves and the proof behind it, and knows how to engage.",
+    "field_ref_org": "organization.radiant-digital",
+    "field_ref_theme": "message.autonomous-enterprise",
+    "field_ref_orgs_featured": [
+      "organization.tracklynk",
+      "organization.beacongov",
+      "organization.radiant-digital-ventures"
+    ],
+    "field_ref_product_lines": [
+      "product_line.tracklynk-ai",
+      "product_line.cockpit-ai"
+    ],
+    "field_ref_services": [
+      "service.digital-strategy-and-experience",
+      "service.product-development-and-integration",
+      "service.cloud-transformation",
+      "service.analytics-data-science",
+      "service.organizational-transformation",
+      "service.skilled-workforce-solutions"
+    ],
+    "field_ref_markets_featured": [
+      "market.federal",
+      "market.state-and-local",
+      "market.commercial",
+      "market.education"
+    ],
+    "field_ref_locations": [
+      "location.vienna-va-headquarters"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Decided 2026-11-23: Radiant Digital as a whole, with product lines up front (spec 21). Messages, claims and personas are added once supplied."
+  }
+]

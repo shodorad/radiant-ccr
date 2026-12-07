@@ -1,0 +1,21 @@
+uuid: 39192b30-957d-462d-ad68-6c2b20aa0780
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: generation
+    group: ''
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: y6oR8KL7KUGMr-KroH7GjDOuz2ekFraUnzS2RnUDd-0
+name: Guardrail
+type: g_guardrail
+description: 'A rule checked before output is released. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

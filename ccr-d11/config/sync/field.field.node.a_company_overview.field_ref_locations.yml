@@ -1,0 +1,35 @@
+uuid: acb9b853-ffa2-48ba-ba66-9a4d3b62227b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_locations
+    - node.type.a_company_overview
+    - node.type.d_location
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:locations'
+_core:
+  default_config_hash: 1kkkEvaG4XVOoFNut4pC_EtUrRx9IJVDxQw9xf3MRYo
+id: node.a_company_overview.field_ref_locations
+field_name: field_ref_locations
+entity_type: node
+bundle: a_company_overview
+label: Locations
+description: Locations.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_location: d_location
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

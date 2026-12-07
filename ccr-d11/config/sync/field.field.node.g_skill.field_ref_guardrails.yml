@@ -1,0 +1,35 @@
+uuid: 4d5ff994-a135-4e11-ad39-2f29ce8e4d82
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_guardrails
+    - node.type.g_guardrail
+    - node.type.g_skill
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:guardrails'
+_core:
+  default_config_hash: Cere_JQm-SWC-edoWINHF4lkAmjHF6myjYuD2vVQsQo
+id: node.g_skill.field_ref_guardrails
+field_name: field_ref_guardrails
+entity_type: node
+bundle: g_skill
+label: Guardrails
+description: Guardrails.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      g_guardrail: g_guardrail
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

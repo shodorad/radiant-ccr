@@ -1,0 +1,27 @@
+uuid: 96a4f81f-6552-4e7a-b0ba-d938307ede44
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: assembly
+    group: ''
+    schema_org: ''
+    rules:
+      -
+        type: scoped_messages
+        fields:
+          - field_ref_messages
+        scope_field: field_ref_product_line
+        message_scope_field: field_ref_scope_product_line
+_core:
+  default_config_hash: BTg5DGv9UhtnYqSw3YCTgMx4PTR0lHVO1h9Jl2Zjb3c
+name: 'Product line overview'
+type: a_product_line_overview
+description: 'Source for the Tracklynk.ai and Cockpit.ai product line pages and deck sections. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

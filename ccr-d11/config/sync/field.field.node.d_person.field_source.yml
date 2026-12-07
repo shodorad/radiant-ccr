@@ -1,0 +1,30 @@
+uuid: 74d47ae2-6833-4bc8-9e63-a9dee66e196c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source
+    - node.type.d_person
+  module:
+    - ccr_governance
+    - link
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:wasDerivedFrom'
+_core:
+  default_config_hash: nhbTJK7k9q0E7KSELtdrs6LGNywY7EExzkAxL8irRoY
+id: node.d_person.field_source
+field_name: field_source
+entity_type: node
+bundle: d_person
+label: Source
+description: 'URL to the source document or record.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

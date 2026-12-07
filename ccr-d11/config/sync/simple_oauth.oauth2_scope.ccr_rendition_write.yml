@@ -1,0 +1,24 @@
+uuid: dbf40d2a-8fd0-4e47-9bc5-a98539c3a522
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: wWsh1OpDatK5vzos4-a7H5axz0uGN7lZVX3YdWzbX_U
+id: ccr_rendition_write
+name: 'ccr:rendition:write'
+description: 'Write rendition records.'
+grant_types:
+  authorization_code:
+    status: true
+    description: ''
+  client_credentials:
+    status: true
+    description: ''
+  refresh_token:
+    status: true
+    description: ''
+umbrella: false
+parent: null
+granularity_id: permission
+granularity_configuration:
+  permission: 'create ccr_rendition'

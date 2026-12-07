@@ -1,0 +1,34 @@
+uuid: 0f9317fe-84e8-46fe-971b-02ef63b01ffa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_superseded_by
+    - node.type.f_claim
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:supersededBy'
+_core:
+  default_config_hash: iW0gCCinOVSzwbGmLkWZJnORKDK90YHS_XhMaWVOk9Y
+id: node.f_claim.field_ref_superseded_by
+field_name: field_ref_superseded_by
+entity_type: node
+bundle: f_claim
+label: 'Superseded by'
+description: 'Set on the old claim. When the claim named here is approved, this claim is retired automatically.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_claim: f_claim
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

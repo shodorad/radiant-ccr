@@ -1,0 +1,35 @@
+uuid: 194473e1-c1f8-41e1-9f3a-f1ba067f96d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_claims
+    - node.type.f_claim
+    - node.type.f_faq
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:claims'
+_core:
+  default_config_hash: EtxWW1JPo0MJfoWtkx38fLI_hkFpUNcleWcecYfn2Mk
+id: node.f_faq.field_ref_claims
+field_name: field_ref_claims
+entity_type: node
+bundle: f_faq
+label: 'Supporting claims'
+description: 'Supporting claims.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_claim: f_claim
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,27 @@
+uuid: e8d6dabb-e6f9-485c-96c6-e48e49e560bb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.g_channel_spec
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: ULwKJDWCQw3gM_kYEfv42EiVrG6ekT_pN3cfQynlS_E
+id: node.g_channel_spec.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: g_channel_spec
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

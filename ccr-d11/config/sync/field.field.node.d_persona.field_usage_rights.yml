@@ -1,0 +1,30 @@
+uuid: 1dea7e1c-88fa-4755-8da1-cef6d53ef101
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usage_rights
+    - node.type.d_persona
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: FDgglEaRYolpP-883xtX5Hf3eRsFRBR3NM4AGdNt-M0
+id: node.d_persona.field_usage_rights
+field_name: field_usage_rights
+entity_type: node
+bundle: d_persona
+label: 'Usage rights'
+description: 'The uses this record may be put to. A request for a use not listed here never receives the record.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

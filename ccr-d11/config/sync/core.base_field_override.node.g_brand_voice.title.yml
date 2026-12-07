@@ -1,0 +1,20 @@
+uuid: 1a6681ac-ed44-4eee-8f53-c43932f04a09
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.g_brand_voice
+_core:
+  default_config_hash: HwuHOmRcUYwJXkOzLcNviZQKA_bM50LW5b_oybEZ21E
+id: node.g_brand_voice.title
+field_name: title
+entity_type: node
+bundle: g_brand_voice
+label: 'Voice name'
+description: 'For example "Radiant: Experienced Architect".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

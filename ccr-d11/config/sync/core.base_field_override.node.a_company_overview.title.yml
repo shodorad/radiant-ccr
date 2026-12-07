@@ -1,0 +1,20 @@
+uuid: 5725c670-65ad-49ff-b841-81ac78144afa
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.a_company_overview
+_core:
+  default_config_hash: oOuiB4ZOkEbOUD-YyiVdNBV7l3LThjutVxy_1UsOJgY
+id: node.a_company_overview.title
+field_name: title
+entity_type: node
+bundle: a_company_overview
+label: 'Working title'
+description: Internal.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

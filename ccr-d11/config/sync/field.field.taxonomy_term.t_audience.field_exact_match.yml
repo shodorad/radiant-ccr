@@ -1,0 +1,25 @@
+uuid: b2e6159b-666d-49dd-b822-a92ec6a75913
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_exact_match
+    - taxonomy.vocabulary.t_audience
+  module:
+    - link
+_core:
+  default_config_hash: qWEdcvB6TTTOR4WGxJNlk1znXY1z-8iYF7a7fhlYI_E
+id: taxonomy_term.t_audience.field_exact_match
+field_name: field_exact_match
+entity_type: taxonomy_term
+bundle: t_audience
+label: 'External match'
+description: 'SKOS exactMatch, for example a schema.org or NAICS URI.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

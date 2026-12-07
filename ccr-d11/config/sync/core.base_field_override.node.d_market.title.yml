@@ -1,0 +1,20 @@
+uuid: 76410911-e0ac-4b30-974c-4e421e037c59
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_market
+_core:
+  default_config_hash: PW2ZEQkVc65a9X3zTl9bin_jq31RlWee1Fmy7RyHfMM
+id: node.d_market.title
+field_name: title
+entity_type: node
+bundle: d_market
+label: 'Market name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

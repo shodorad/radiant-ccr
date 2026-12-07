@@ -1,0 +1,21 @@
+uuid: 1c6e8605-b69a-4e88-9b5f-48dd5be28058
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_domain
+    - node.type.d_product_line
+_core:
+  default_config_hash: HLEBTjXVTx8oDVRnlDP9iFNkTLyPht0VLCM3jyLrulM
+id: node.d_product_line.field_domain
+field_name: field_domain
+entity_type: node
+bundle: d_product_line
+label: Domain
+description: 'For example tracklynk.ai.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

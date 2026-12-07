@@ -1,0 +1,24 @@
+uuid: 9769ccf5-301b-4a78-abcf-4c285711ff9e
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: TsYnWLnMMbjc6z-w4dBXtf84nw1FrEmqKA2wvh_GCvs
+id: ccr_read_public
+name: 'ccr:read:public'
+description: 'Read approved content with public usage rights only.'
+grant_types:
+  authorization_code:
+    status: true
+    description: ''
+  client_credentials:
+    status: true
+    description: ''
+  refresh_token:
+    status: true
+    description: ''
+umbrella: false
+parent: null
+granularity_id: role
+granularity_configuration:
+  role: ccr_channel_reader

@@ -1,0 +1,30 @@
+_core:
+  default_config_hash: YHvhPFimiP73qnQ1fsCKvaSE4fFbzY_fnydKem-kL4E
+workflow: ccr_editorial
+review_months_default: 12
+review_months:
+  -
+    bundle: f_claim
+    months: 6
+  -
+    bundle: f_metric
+    months: 6
+review_notice_days: 30
+uri_pattern: 'https://ccr.radiant.digital/id/{bundle}/{key}'
+auto_retire_bundles:
+  - d_contract_vehicle
+  - d_credential
+max_include_depth: 2
+anonymous_route_prefixes:
+  - user.login
+  - user.pass
+  - user.reset
+  - oauth2_token.
+  - simple_oauth.
+  - system.css_asset
+  - system.js_asset
+  - system.401
+  - system.403
+  - system.404
+  - image.style_public
+refusal_log_retention_days: 365

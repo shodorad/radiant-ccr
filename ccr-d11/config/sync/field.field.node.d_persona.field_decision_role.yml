@@ -1,0 +1,23 @@
+uuid: e42878c0-17c9-4f7e-a8bd-6f2c15597823
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_decision_role
+    - node.type.d_persona
+  module:
+    - options
+_core:
+  default_config_hash: hpH36SNVZJJ9RQbXJq2fa8gfirn-ltFIS949JfLZwUA
+id: node.d_persona.field_decision_role
+field_name: field_decision_role
+entity_type: node
+bundle: d_persona
+label: 'Decision role'
+description: 'Decision role.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

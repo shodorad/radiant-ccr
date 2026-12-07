@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_reference_permission
+    - node.type.f_client_reference
+  module:
+    - options
+id: node.f_client_reference.field_reference_permission
+field_name: field_reference_permission
+entity_type: node
+bundle: f_client_reference
+label: Permission
+description: Permission.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

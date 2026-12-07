@@ -1,0 +1,26 @@
+uuid: e378a3aa-bbbd-45b7-82cf-b84f709bdebd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_governance_notes
+    - node.type.a_case_study
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: eE03v2alKqFXge8BpbiMsfMAq6oo5mUKof1j_6utUHY
+id: node.a_case_study.field_governance_notes
+field_name: field_governance_notes
+entity_type: node
+bundle: a_case_study
+label: 'Governance notes'
+description: 'Conditions, restrictions and approval context. Never indexed and never sent to the rendering service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

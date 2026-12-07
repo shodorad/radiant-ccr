@@ -1,0 +1,20 @@
+uuid: 6b51b18b-be7a-45ce-bf37-d7528ba10080
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.g_skill
+_core:
+  default_config_hash: xWvUeeRYLNTdGtOg-xjWiYbYNvnVm7SegFgkRf-CR-E
+id: node.g_skill.title
+field_name: title
+entity_type: node
+bundle: g_skill
+label: 'Skill name'
+description: 'Kebab-case, for example company-overview-deck.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

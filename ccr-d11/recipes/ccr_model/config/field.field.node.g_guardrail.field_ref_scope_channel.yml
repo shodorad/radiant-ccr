@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_scope_channel
+    - node.type.g_guardrail
+    - taxonomy.vocabulary.t_channel
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:scopeChannel'
+id: node.g_guardrail.field_ref_scope_channel
+field_name: field_ref_scope_channel
+entity_type: node
+bundle: g_guardrail
+label: 'Scope channels'
+description: 'Scope channels.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_channel: t_channel
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,21 @@
+uuid: c35dae41-b709-415e-88d9-560c9b39ea1b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sins
+    - node.type.d_contract_vehicle
+_core:
+  default_config_hash: JhiclXNsuzIuT_Y2k4g-as1Hcar1XgabGbln1ijJ34o
+id: node.d_contract_vehicle.field_sins
+field_name: field_sins
+entity_type: node
+bundle: d_contract_vehicle
+label: 'SINs or lots'
+description: 'SINs or lots.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

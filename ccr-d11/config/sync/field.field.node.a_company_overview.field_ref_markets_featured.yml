@@ -1,0 +1,35 @@
+uuid: e84c931b-05f9-4417-bfad-226204103b61
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_markets_featured
+    - node.type.a_company_overview
+    - node.type.d_market
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:marketsFeatured'
+_core:
+  default_config_hash: 2Ci18mc7B7V27XtdZTxCOLig5KChWGd-1lok9cA3hMA
+id: node.a_company_overview.field_ref_markets_featured
+field_name: field_ref_markets_featured
+entity_type: node
+bundle: a_company_overview
+label: Markets
+description: Markets.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_market: d_market
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

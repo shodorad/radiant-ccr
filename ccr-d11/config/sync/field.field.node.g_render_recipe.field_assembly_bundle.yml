@@ -1,0 +1,23 @@
+uuid: 4a55fd55-0427-46d1-aeac-470ada2d3095
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_assembly_bundle
+    - node.type.g_render_recipe
+  module:
+    - options
+_core:
+  default_config_hash: Ovf6-rs7F6IuNqlF1NmrwFXxwMEOQrZ3rhlstbyKwTU
+id: node.g_render_recipe.field_assembly_bundle
+field_name: field_assembly_bundle
+entity_type: node
+bundle: g_render_recipe
+label: 'Assembly bundle'
+description: 'Machine name of an a_ bundle.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

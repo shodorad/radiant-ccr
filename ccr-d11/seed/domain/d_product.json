@@ -1,0 +1,44 @@
+[
+  {
+    "field_ccr_key": "product.tracklynk-lite",
+    "title": "Tracklynk Lite",
+    "field_ref_product_line": "product_line.tracklynk-ai",
+    "field_definition": "A consumer OBD vehicle tracking bundle.",
+    "field_product_type": "hardware_bundle",
+    "field_ref_markets": [
+      "market.consumer"
+    ],
+    "field_ref_integrations": [
+      "integration.obd-ii"
+    ],
+    "field_ref_features": [
+      "feature.tracklynk-lite-placeholder"
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "product.cockpit-ai-placeholder",
+    "title": "Cockpit.ai product (placeholder)",
+    "field_ref_product_line": "product_line.cockpit-ai",
+    "field_ref_platform": "platform.radiant-ultra",
+    "field_ref_markets": [
+      "market.commercial"
+    ],
+    "field_ref_features": [
+      "feature.cockpit-ai-placeholder"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_ai_use": "prohibited",
+    "field_governance_notes": "PLACEHOLDER. Not supplied yet; replace from the Cockpit.ai team source (spec 16). AI use is prohibited until then."
+  }
+]

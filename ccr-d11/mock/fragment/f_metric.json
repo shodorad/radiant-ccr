@@ -1,0 +1,54 @@
+[
+  {
+    "field_ccr_key": "metric.mock-radiant-time-to-value",
+    "title": "Radiant time to value (mock)",
+    "field_measure": "time to value",
+    "field_value": 40,
+    "field_unit": "percent",
+    "field_direction": "decrease",
+    "field_period": "[MOCK] 2025",
+    "field_method": "[MOCK] Invented for the demo. No measurement exists.",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://example.com/mock-source"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "metric.mock-tracklynk-fuel-spend",
+    "title": "Tracklynk fuel spend (mock)",
+    "field_measure": "fuel spend",
+    "field_value": 12,
+    "field_unit": "percent",
+    "field_direction": "decrease",
+    "field_period": "[MOCK] 2025",
+    "field_method": "[MOCK] Invented for the demo. No measurement exists.",
+    "field_source_type": "internal_analysis",
+    "field_source": [
+      "https://example.com/mock-source"
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  }
+]

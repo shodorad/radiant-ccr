@@ -1,0 +1,21 @@
+uuid: 485ce680-6bcd-4c7e-a14f-21ac515f72f2
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: offer
+    schema_org: Brand
+    rules: {  }
+_core:
+  default_config_hash: KsRuJp4-GUIXIZAviSltTmK65ANd4WNmXATKRk-MrkU
+name: 'Product line'
+type: d_product_line
+description: 'Tracklynk.ai and Cockpit.ai at launch. schema.org Brand.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

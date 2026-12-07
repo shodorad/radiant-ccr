@@ -1,0 +1,117 @@
+[
+  {
+    "field_ccr_key": "person.mock-jordan-avery",
+    "title": "Jordan Avery (mock)",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Chief Executive Officer",
+    "field_person_status": "active",
+    "field_public_profile": false,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "person.mock-priya-nandakumar",
+    "title": "Priya Nandakumar (mock)",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Chief Technology Officer",
+    "field_person_status": "active",
+    "field_public_profile": false,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "person.mock-marcus-ellison",
+    "title": "Marcus Ellison (mock)",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.radiant-digital",
+    "field_job_title": "Chief Growth Officer",
+    "field_person_status": "active",
+    "field_public_profile": false,
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "person.mock-dana-okafor",
+    "title": "Dana Okafor (mock)",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.tracklynk",
+    "field_job_title": "General Manager",
+    "field_person_status": "active",
+    "field_public_profile": false,
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  },
+  {
+    "field_ccr_key": "person.mock-leo-brandt",
+    "title": "Leo Brandt (mock)",
+    "field_person_type": [
+      "employee"
+    ],
+    "field_ref_org": "organization.tracklynk",
+    "field_job_title": "Head of Product",
+    "field_person_status": "active",
+    "field_public_profile": false,
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  }
+]

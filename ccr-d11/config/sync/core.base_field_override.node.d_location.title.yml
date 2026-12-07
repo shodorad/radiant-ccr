@@ -1,0 +1,20 @@
+uuid: 269b0727-63ea-47d7-b92b-fc96eadce65f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_location
+_core:
+  default_config_hash: YZyP8XI9jmxiydnZV0zXepLBf46DPuxIaNUGNPgRwvY
+id: node.d_location.title
+field_name: title
+entity_type: node
+bundle: d_location
+label: 'Location name'
+description: 'For example "Vienna, VA headquarters".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

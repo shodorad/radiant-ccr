@@ -1,0 +1,27 @@
+uuid: 7b1593a8-f471-42d2-8c71-04d9f3dbc206
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_naming
+    - node.type.f_claim
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: jFRCbofg7wujuP_9mZEsluOz1F28Jn3GmnS0rqDv9-A
+id: node.f_claim.field_client_naming
+field_name: field_client_naming
+entity_type: node
+bundle: f_claim
+label: 'Client naming'
+description: 'Required where a client is referenced. Anonymized replaces the client name with its anonymized label and strips logos; prohibited withholds the client entirely.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

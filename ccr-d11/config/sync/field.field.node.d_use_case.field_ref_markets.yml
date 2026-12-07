@@ -1,0 +1,35 @@
+uuid: 04d0325b-f260-431f-b50d-363256266150
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_markets
+    - node.type.d_market
+    - node.type.d_use_case
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:markets'
+_core:
+  default_config_hash: CBhyKav8--FxcP_tUJ7TexJ3cBVWwPWzg55Blc3t-NQ
+id: node.d_use_case.field_ref_markets
+field_name: field_ref_markets
+entity_type: node
+bundle: d_use_case
+label: Markets
+description: Markets.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_market: d_market
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

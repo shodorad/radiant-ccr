@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_pricing_model
+    - node.type.d_product
+  module:
+    - options
+id: node.d_product.field_pricing_model
+field_name: field_pricing_model
+entity_type: node
+bundle: d_product
+label: 'Pricing model'
+description: 'Pricing model.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

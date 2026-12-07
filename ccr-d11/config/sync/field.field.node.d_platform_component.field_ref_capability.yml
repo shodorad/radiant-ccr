@@ -1,0 +1,35 @@
+uuid: 95c67b5e-40b6-483b-8c6d-22eef8fba51a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_capability
+    - node.type.d_platform_component
+    - taxonomy.vocabulary.t_capability
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:capability'
+_core:
+  default_config_hash: EeKg_NgMsh1Ujya1DuajXXwEmV-h-8y0XeWWZ8IU0iY
+id: node.d_platform_component.field_ref_capability
+field_name: field_ref_capability
+entity_type: node
+bundle: d_platform_component
+label: 'Capability tags'
+description: 'Capability tags.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'ccr:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      t_capability: t_capability
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,35 @@
+uuid: 499132a2-b31c-4fad-ae83-d88aeac6a66f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: DG63FckAYwZ4uY184OTrbLs7zMaVsci2Xe_k5lOmPF4
+id: node.field_org_type
+field_name: field_org_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: parent
+      label: parent
+    -
+      value: subsidiary
+      label: subsidiary
+    -
+      value: division
+      label: division
+    -
+      value: partner
+      label: partner
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

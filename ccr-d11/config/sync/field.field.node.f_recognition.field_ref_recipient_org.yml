@@ -1,0 +1,35 @@
+uuid: 3b0636c9-a1ff-4669-ba7c-f831801b8174
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_recipient_org
+    - node.type.d_organization
+    - node.type.f_recognition
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:recipientOrg'
+_core:
+  default_config_hash: '-OzeOgn-7r4ta2ApugA9v_27B8Oihhb0ZjrJT619xRE'
+id: node.f_recognition.field_ref_recipient_org
+field_name: field_ref_recipient_org
+entity_type: node
+bundle: f_recognition
+label: 'Recipient organization'
+description: 'Recipient organization.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_organization: d_organization
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

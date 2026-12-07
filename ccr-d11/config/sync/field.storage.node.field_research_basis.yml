@@ -1,0 +1,35 @@
+uuid: aad643ad-a26d-42bf-aff0-c8090f14d0af
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: j-gUd3l8SnR2OaagqoGCmJlf10iYo7Uix9xARB_L_X4
+id: node.field_research_basis
+field_name: field_research_basis
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: interviews
+      label: interviews
+    -
+      value: client_data
+      label: 'client data'
+    -
+      value: desk_research
+      label: 'desk research'
+    -
+      value: assumption
+      label: assumption
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

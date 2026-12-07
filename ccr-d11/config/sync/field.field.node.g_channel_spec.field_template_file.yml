@@ -1,0 +1,32 @@
+uuid: 1ce1eac5-1444-4516-a49d-c4a84e9ba094
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_template_file
+    - media.type.document
+    - node.type.g_channel_spec
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:templateFile'
+_core:
+  default_config_hash: hTZhpwcgdZzeghs89C9mCnc_U5-tDBTQY52jJsZ4_8M
+id: node.g_channel_spec.field_template_file
+field_name: field_template_file
+entity_type: node
+bundle: g_channel_spec
+label: 'Template asset'
+description: 'For example the Radiant PowerPoint template.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      document: document
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,26 @@
+uuid: 7c9e88fa-e53d-4e27-aaa9-f860db2deb67
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_work_performed
+    - node.type.f_engagement
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 1000
+_core:
+  default_config_hash: ystmv3FsQpPjgDZbmmPZ0f1YbLqEsmMZKFQJqJbOYEY
+id: node.f_engagement.field_work_performed
+field_name: field_work_performed
+entity_type: node
+bundle: f_engagement
+label: 'Work performed'
+description: Factual.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: market
+    schema_org: ''
+    rules: {  }
+name: 'Use case'
+type: d_use_case
+description: 'A client problem solved by combining products, solutions and services. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

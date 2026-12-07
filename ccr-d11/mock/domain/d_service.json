@@ -1,0 +1,74 @@
+[
+  {
+    "field_ccr_key": "service.digital-strategy-and-experience",
+    "title": "Digital Strategy and Experience",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_definition": "[MOCK] Strategy, research and design for digital services and customer experience.",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "service.cloud-transformation",
+    "title": "Cloud Transformation",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_definition": "[MOCK] Migration and modernization of applications and infrastructure to the cloud.",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "service.analytics-data-science",
+    "title": "Analytics, Data Science",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_sensitivity": "internal",
+    "field_definition": "[MOCK] Data platforms, analytics and machine learning that turn data into decisions.",
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed"
+  },
+  {
+    "field_ccr_key": "service.mock-tracklynk-fleet-onboarding",
+    "title": "Fleet onboarding (mock)",
+    "field_ref_service_family": "service_family.onboarding",
+    "field_definition": "[MOCK] Device rollout, account setup and driver training for fleets adopting Tracklynk.",
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales"
+    ],
+    "field_allowed_channels": [
+      "channel.sales-deck"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "MOCK DATA for the local demo (see mock/README.md). Text marked [MOCK] is invented; replace from approved sources before any real use."
+  }
+]

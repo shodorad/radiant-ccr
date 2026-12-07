@@ -1,0 +1,21 @@
+uuid: b0ceb86b-22fa-421d-95ff-b2c0624fb956
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: fragment
+    group: ''
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: aExZgOatRY8OBw_tHM4ksa3xFxRbz_lcOZHO-cK33IE
+name: 'Team role'
+type: f_team_role
+description: "A person's role on an engagement. Custom type (no schema.org type fits)."
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

@@ -1,0 +1,12 @@
+services:
+  _defaults:
+    autowire: true
+
+  Drupal\ccr_mcp\SkillCatalog: ~
+  ccr_mcp.skills:
+    alias: Drupal\ccr_mcp\SkillCatalog
+    public: true
+
+  Drupal\ccr_mcp\EventSubscriber\PromptsCapabilitySubscriber:
+    tags:
+      - { name: event_subscriber }

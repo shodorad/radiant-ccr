@@ -1,0 +1,21 @@
+uuid: 76e8503a-da0d-4cb0-9457-d3f68bd1b8e6
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: dJi6EVSxhUEPsRGyObwhcg8U_pp2JsGj912lSiDxqQQ
+id: node.field_method
+field_name: field_method
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

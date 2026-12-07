@@ -1,0 +1,20 @@
+uuid: 985c758d-9970-4578-8a13-b5e700fbb900
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_faq
+_core:
+  default_config_hash: hKX9Ah14JKManIYgWp6L65OSWtPg367EYdHKHYntycw
+id: node.f_faq.title
+field_name: title
+entity_type: node
+bundle: f_faq
+label: Question
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

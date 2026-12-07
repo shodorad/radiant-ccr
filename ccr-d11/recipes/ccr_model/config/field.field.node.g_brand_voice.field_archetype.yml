@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_archetype
+    - node.type.g_brand_voice
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 300
+id: node.g_brand_voice.field_archetype
+field_name: field_archetype
+entity_type: node
+bundle: g_brand_voice
+label: Archetype
+description: Archetype.
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

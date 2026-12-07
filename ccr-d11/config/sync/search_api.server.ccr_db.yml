@@ -1,0 +1,17 @@
+uuid: 73b854bc-8495-4cb6-a2b9-0a316f7b0ab0
+langcode: en
+status: true
+dependencies:
+  module:
+    - search_api_db
+_core:
+  default_config_hash: H7q0o5N01Qx1tQbdYPJAmCP1a1QSdr6HJwPp_IMpOVc
+id: ccr_db
+name: 'CCR database'
+description: ''
+backend: search_api_db
+backend_config:
+  database: 'default:default'
+  min_chars: 3
+  matching: words
+  phrase: bigram

@@ -1,0 +1,21 @@
+uuid: c2f58cb6-a7cf-4e18-be8e-3cc899590173
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: QWjjoguvjlLunomoEVi0I158xAfq3wg-JY9qDL6Tyu8
+id: node.field_ref_scope_market
+field_name: field_ref_scope_market
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,25 @@
+uuid: 4b81cb42-c9fe-4728-972c-6e52816c1db1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_exact_match
+    - taxonomy.vocabulary.t_industry
+  module:
+    - link
+_core:
+  default_config_hash: iQcYTDrLqsMIa88mun_sSmF2VnTvM_ueT7nSgKWdjk4
+id: taxonomy_term.t_industry.field_exact_match
+field_name: field_exact_match
+entity_type: taxonomy_term
+bundle: t_industry
+label: 'External match'
+description: 'SKOS exactMatch, for example a schema.org or NAICS URI.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 0
+  link_type: 16
+field_type: link

@@ -1,0 +1,21 @@
+uuid: 1233b266-fa48-4ff0-b2be-f3b3e9ccac3a
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: offer
+    schema_org: ''
+    rules: {  }
+_core:
+  default_config_hash: 7balM2FQBVQZ3A1uVGdltLO_Nv4UuF5yMIt5tYVJRDM
+name: Integration
+type: d_integration
+description: 'Third-party systems products connect to, for example Salesforce, Genesys or OBD-II. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

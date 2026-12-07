@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: offer
+    schema_org: Offer
+    rules: {  }
+name: Package
+type: d_package
+description: 'An edition plus included services, the unit of product-led consulting sales. schema.org Offer.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

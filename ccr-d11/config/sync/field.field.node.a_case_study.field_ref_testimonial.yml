@@ -1,0 +1,35 @@
+uuid: 171b25c4-cdec-4af8-8c3d-75ac9840479d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_testimonial
+    - node.type.a_case_study
+    - node.type.f_testimonial
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:testimonial'
+_core:
+  default_config_hash: yOYRjG4Sq8WEt4Wemyq89Ezo4KE-8PWF7WeKk2tTRQw
+id: node.a_case_study.field_ref_testimonial
+field_name: field_ref_testimonial
+entity_type: node
+bundle: a_case_study
+label: Testimonial
+description: Testimonial.
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_testimonial: f_testimonial
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

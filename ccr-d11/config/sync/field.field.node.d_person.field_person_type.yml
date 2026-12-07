@@ -1,0 +1,23 @@
+uuid: d3abf583-0263-4094-b00e-aa72b27def83
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_person_type
+    - node.type.d_person
+  module:
+    - options
+_core:
+  default_config_hash: TvCfuweXezlr3Bfmo_bPRRMUo-41T2VLzPfY-Nrcqiw
+id: node.d_person.field_person_type
+field_name: field_person_type
+entity_type: node
+bundle: d_person
+label: 'Person type'
+description: 'Person type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

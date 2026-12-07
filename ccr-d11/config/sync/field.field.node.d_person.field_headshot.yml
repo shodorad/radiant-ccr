@@ -1,0 +1,33 @@
+uuid: e50d4da5-3c2b-4158-8f75-6250452e1c57
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_headshot
+    - media.type.image
+    - node.type.d_person
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: image
+    predicate: 'schema:image'
+_core:
+  default_config_hash: DA2lWe2_NvWS_-VZl_6C9fT52Ahl3Vh8OVVmR_MtweM
+id: node.d_person.field_headshot
+field_name: field_headshot
+entity_type: node
+bundle: d_person
+label: Headshot
+description: 'Only with public profile allowed. schema.org image.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    auto_create: false
+field_type: entity_reference

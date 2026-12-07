@@ -1,0 +1,17 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.g_render_recipe
+id: node.g_render_recipe.title
+field_name: title
+entity_type: node
+bundle: g_render_recipe
+label: 'Recipe name'
+description: 'For example "Company overview deck, 12 slides".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

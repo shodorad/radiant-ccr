@@ -1,0 +1,41 @@
+uuid: 48a20d6b-84f4-49da-a039-0dc967ac24f2
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: jv5pBah3mzxm9aRVGuD2WrEstPuHntx236G-I1JkoIQ
+id: node.field_client_type
+field_name: field_client_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: federal_agency
+      label: 'federal agency'
+    -
+      value: state_agency
+      label: 'state agency'
+    -
+      value: local_government
+      label: 'local government'
+    -
+      value: education
+      label: education
+    -
+      value: commercial_enterprise
+      label: 'commercial enterprise'
+    -
+      value: nonprofit
+      label: nonprofit
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

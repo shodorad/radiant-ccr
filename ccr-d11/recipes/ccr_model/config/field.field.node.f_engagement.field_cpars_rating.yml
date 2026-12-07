@@ -1,0 +1,20 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_cpars_rating
+    - node.type.f_engagement
+  module:
+    - options
+id: node.f_engagement.field_cpars_rating
+field_name: field_cpars_rating
+entity_type: node
+bundle: f_engagement
+label: 'CPARS rating'
+description: 'CPARS rating.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

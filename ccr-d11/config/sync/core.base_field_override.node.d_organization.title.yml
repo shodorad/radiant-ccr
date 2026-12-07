@@ -1,0 +1,20 @@
+uuid: 296f572d-4f3b-4787-8f3a-924415a32099
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_organization
+_core:
+  default_config_hash: 1OLrq_NSWkG_0T8qSePMQ9sbp4CnYO06bzi8MNF26CQ
+id: node.d_organization.title
+field_name: title
+entity_type: node
+bundle: d_organization
+label: 'Brand name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,20 @@
+uuid: 6d1f967f-d9d3-4800-94bb-cc4bafba6c78
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_feature
+_core:
+  default_config_hash: ovd9f4x0oCu1jnafKso4wzqw3v5Xl2CEKmuCZNYs_tk
+id: node.d_feature.title
+field_name: title
+entity_type: node
+bundle: d_feature
+label: 'Feature name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

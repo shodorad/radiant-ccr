@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_subject_service
+    - node.type.d_service
+    - node.type.f_faq
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'schema:about'
+id: node.f_faq.field_ref_subject_service
+field_name: field_ref_subject_service
+entity_type: node
+bundle: f_faq
+label: 'Subject service'
+description: 'Subject service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_service: d_service
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,20 @@
+uuid: 3c99e777-53c6-4ed3-91c7-394f8133bfe1
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_value_prop
+_core:
+  default_config_hash: _qinlJXkDgeUkI-4vj5Azx7spCFAdsgxvIFnZ2k8HAc
+id: node.f_value_prop.title
+field_name: title
+entity_type: node
+bundle: f_value_prop
+label: Label
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

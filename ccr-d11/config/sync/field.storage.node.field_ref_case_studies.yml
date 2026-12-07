@@ -1,0 +1,21 @@
+uuid: 7239169b-9b49-4d0c-bfca-0b45bb8d0d17
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: eUUzyk46P5-INbBQLIr6mZuOuxmuMZ8fJnIvz3fUJRY
+id: node.field_ref_case_studies
+field_name: field_ref_case_studies
+entity_type: node
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

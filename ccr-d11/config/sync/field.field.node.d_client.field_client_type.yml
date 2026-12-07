@@ -1,0 +1,23 @@
+uuid: f57dc6ba-eed7-4906-b87f-0af02cb3e941
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_client_type
+    - node.type.d_client
+  module:
+    - options
+_core:
+  default_config_hash: _hxCAry9L3dpI7_wpRQsw_ZthbFoH3pC-aS1vrlhLmU
+id: node.d_client.field_client_type
+field_name: field_client_type
+entity_type: node
+bundle: d_client
+label: 'Client type'
+description: 'Client type.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

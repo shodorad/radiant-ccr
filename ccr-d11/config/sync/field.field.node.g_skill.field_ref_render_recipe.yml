@@ -1,0 +1,35 @@
+uuid: 67c221d8-88d2-4de2-80fc-786d8d2c1df5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_render_recipe
+    - node.type.g_render_recipe
+    - node.type.g_skill
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:renderRecipe'
+_core:
+  default_config_hash: QCt7iYv5BlEkfQhTyHzUNis5zYsyuP79ZH8aYyEL5j4
+id: node.g_skill.field_ref_render_recipe
+field_name: field_ref_render_recipe
+entity_type: node
+bundle: g_skill
+label: 'Render recipe'
+description: 'Render recipe.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      g_render_recipe: g_render_recipe
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

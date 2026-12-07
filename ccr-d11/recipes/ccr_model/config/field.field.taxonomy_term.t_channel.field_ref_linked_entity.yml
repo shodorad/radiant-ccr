@@ -1,0 +1,34 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_ref_linked_entity
+    - node.type.d_market
+    - node.type.d_persona
+    - taxonomy.vocabulary.t_channel
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:linkedEntity'
+id: taxonomy_term.t_channel.field_ref_linked_entity
+field_name: field_ref_linked_entity
+entity_type: taxonomy_term
+bundle: t_channel
+label: 'Linked entity'
+description: 'The d_market or d_persona record that matches this term, where one exists.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_market: d_market
+      d_persona: d_persona
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

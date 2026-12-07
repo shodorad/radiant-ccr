@@ -1,0 +1,30 @@
+uuid: 02cc50ba-b315-4270-9c76-2a4ea11c6f8e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sensitivity
+    - node.type.g_render_recipe
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: 2m8F6c8VJd1yYKPHFlQm9gSn1dnTSnxzbMSwFN7JxHg
+id: node.g_render_recipe.field_sensitivity
+field_name: field_sensitivity
+entity_type: node
+bundle: g_render_recipe
+label: Sensitivity
+description: 'Restricted records are reachable only with the ccr:restricted scope.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

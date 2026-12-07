@@ -1,0 +1,28 @@
+uuid: c24c2dc7-53d5-4a19-b65e-911d41072925
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_verified_on
+    - node.type.g_skill
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'prov:generatedAtTime'
+_core:
+  default_config_hash: dulZ3LBF1WYzBfFrDRY4lghvePVMnzQXUIyYzjymZNQ
+id: node.g_skill.field_verified_on
+field_name: field_verified_on
+entity_type: node
+bundle: g_skill
+label: 'Verified on'
+description: 'Date of verification. Required before approval on fragments.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

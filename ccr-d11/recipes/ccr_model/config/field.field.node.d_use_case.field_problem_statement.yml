@@ -1,0 +1,23 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_problem_statement
+    - node.type.d_use_case
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    max_length: 500
+id: node.d_use_case.field_problem_statement
+field_name: field_problem_statement
+entity_type: node
+bundle: d_use_case
+label: 'Problem statement'
+description: 'Problem only, no solution language.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

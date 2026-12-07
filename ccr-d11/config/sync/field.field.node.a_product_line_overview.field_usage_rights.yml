@@ -1,0 +1,30 @@
+uuid: b81ac31d-2b04-4276-866d-c6335e159bc7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usage_rights
+    - node.type.a_product_line_overview
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: QRw6JbhzKGA0T66qAPUbUcPyRHeT5yBrtXhelQ2nhO8
+id: node.a_product_line_overview.field_usage_rights
+field_name: field_usage_rights
+entity_type: node
+bundle: a_product_line_overview
+label: 'Usage rights'
+description: 'The uses this record may be put to. A request for a use not listed here never receives the record.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

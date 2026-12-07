@@ -1,0 +1,20 @@
+uuid: 038c3e46-f446-4903-b350-58035a619752
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_team_role
+_core:
+  default_config_hash: SmSXVx2XYT2MxsD0dKqhsceYC03iS8esgZt6mynJ_gA
+id: node.f_team_role.title
+field_name: title
+entity_type: node
+bundle: f_team_role
+label: Label
+description: 'Generated from person, role and engagement when left empty.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

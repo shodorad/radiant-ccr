@@ -1,0 +1,21 @@
+uuid: dc070b2a-a592-43da-8198-926608b57d75
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_vocab_prohibited
+    - node.type.g_brand_voice
+_core:
+  default_config_hash: yOQYYektX591xLy0w6FXm7G-oHtlq92FrC4ezLaiWe8
+id: node.g_brand_voice.field_vocab_prohibited
+field_name: field_vocab_prohibited
+entity_type: node
+bundle: g_brand_voice
+label: 'Prohibited vocabulary'
+description: 'For example "seamlessly", "leverage", "best-in-class".'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

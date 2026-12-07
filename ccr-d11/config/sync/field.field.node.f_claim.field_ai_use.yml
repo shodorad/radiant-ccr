@@ -1,0 +1,28 @@
+uuid: 1f78b914-e04b-461d-b98c-8e989d7534ee
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ai_use
+    - node.type.f_claim
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: _Tza5TQAENmTm7EahZqn8lwLLbzjzLcXxBTMwBbQbBY
+id: node.f_claim.field_ai_use
+field_name: field_ai_use
+entity_type: node
+bundle: f_claim
+label: 'AI use'
+description: 'Whether the rendering service may use this record at all.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

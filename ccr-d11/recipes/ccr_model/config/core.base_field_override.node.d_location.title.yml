@@ -1,0 +1,17 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_location
+id: node.d_location.title
+field_name: title
+entity_type: node
+bundle: d_location
+label: 'Location name'
+description: 'For example "Vienna, VA headquarters".'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

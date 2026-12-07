@@ -1,0 +1,27 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+    - field_permissions
+    - system
+id: ccr_channel_reader
+label: 'Channel reader'
+weight: 9
+is_admin: false
+permissions:
+  - 'access ccr public content'
+  - 'access content'
+  - 'view field_ai_use'
+  - 'view field_allowed_channels'
+  - 'view field_ccr_key'
+  - 'view field_client_naming'
+  - 'view field_confidence'
+  - 'view field_effective_from'
+  - 'view field_effective_until'
+  - 'view field_governance_notes'
+  - 'view field_review_by'
+  - 'view field_sensitivity'
+  - 'view field_usage_rights'
+  - 'view field_verified_by'
+  - 'view field_verified_on'

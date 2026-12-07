@@ -1,0 +1,20 @@
+uuid: a2b7bbe4-26a1-43e2-b36f-b107e825efbe
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.d_platform_component
+_core:
+  default_config_hash: TMbQRM7Ql7Fy9DOWfPKlEz5HOefKORBvClo-QmXM8bA
+id: node.d_platform_component.title
+field_name: title
+entity_type: node
+bundle: d_platform_component
+label: 'Component name'
+description: 'schema.org name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

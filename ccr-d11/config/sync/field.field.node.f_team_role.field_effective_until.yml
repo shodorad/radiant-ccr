@@ -1,0 +1,27 @@
+uuid: 9c8346eb-ce38-4158-9495-a80b604ee365
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_effective_until
+    - node.type.f_team_role
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: gjMFSoSXiPRLQEYZ4Mjt07meqSjqQ3UAxCVt9s9_4iU
+id: node.f_team_role.field_effective_until
+field_name: field_effective_until
+entity_type: node
+bundle: f_team_role
+label: 'Effective until'
+description: 'End of validity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

@@ -1,0 +1,34 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_owner
+    - node.type.f_team_role
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+    predicate: 'ccr:owner'
+id: node.f_team_role.field_owner
+field_name: field_owner
+entity_type: node
+bundle: f_team_role
+label: Owner
+description: 'The person accountable for keeping this record accurate. Receives review reminders.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ccr_governance_default_owner
+settings:
+  handler: 'default:user'
+  handler_settings:
+    target_bundles: null
+    sort:
+      field: name
+      direction: ASC
+    auto_create: false
+    filter:
+      type: _none
+    include_anonymous: false
+field_type: entity_reference

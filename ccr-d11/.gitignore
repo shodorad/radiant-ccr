@@ -1,0 +1,38 @@
+# Composer-managed code
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+/drush/Commands/contrib/
+
+# Scaffold files
+/web/.csslintrc
+/web/.eslintignore
+/web/.eslintrc.json
+/web/.ht.router.php
+/web/.htaccess
+/web/INSTALL.txt
+/web/README.md
+/web/autoload.php
+/web/example.gitignore
+/web/index.php
+/web/robots.txt
+/web/update.php
+/web/web.config
+
+# Site-specific
+/web/sites/*/settings*.php
+/web/sites/*/services*.yml
+/web/sites/*/files/
+/web/sites/simpletest/
+
+# Secrets: OAuth signing keys never enter version control (spec 18)
+/keys/
+.env
+
+# Build and test scratch
+/.build-reference/
+/.recipe-built/
+/.phpunit.cache/

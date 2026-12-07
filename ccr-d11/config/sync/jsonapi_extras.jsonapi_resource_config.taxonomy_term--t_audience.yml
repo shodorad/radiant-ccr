@@ -1,0 +1,49 @@
+uuid: 5c7270ed-c4e8-4d41-9069-e6a4d532c949
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.t_audience
+_core:
+  default_config_hash: kChXW4INeVRzIMMHvPE4PnAcrlNOCI__4Z3Z_3SLyRU
+id: taxonomy_term--t_audience
+disabled: false
+path: ccr/taxonomy/audience
+resourceType: ccr/taxonomy/audience
+resourceFields:
+  field_alt_labels:
+    disabled: false
+    fieldName: field_alt_labels
+    publicName: alt_labels
+    enhancer:
+      id: ''
+  field_definition:
+    disabled: false
+    fieldName: field_definition
+    publicName: definition
+    enhancer:
+      id: ''
+  field_exact_match:
+    disabled: false
+    fieldName: field_exact_match
+    publicName: exact_match
+    enhancer:
+      id: ''
+  field_ref_linked_entity:
+    disabled: false
+    fieldName: field_ref_linked_entity
+    publicName: ref_linked_entity
+    enhancer:
+      id: ''
+  field_deprecated:
+    disabled: false
+    fieldName: field_deprecated
+    publicName: deprecated
+    enhancer:
+      id: ''
+  field_ccr_key:
+    disabled: false
+    fieldName: field_ccr_key
+    publicName: ccr_key
+    enhancer:
+      id: ''

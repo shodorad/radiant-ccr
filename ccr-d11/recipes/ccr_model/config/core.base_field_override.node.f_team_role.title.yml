@@ -1,0 +1,17 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_team_role
+id: node.f_team_role.title
+field_name: title
+entity_type: node
+bundle: f_team_role
+label: Label
+description: 'Generated from person, role and engagement when left empty.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

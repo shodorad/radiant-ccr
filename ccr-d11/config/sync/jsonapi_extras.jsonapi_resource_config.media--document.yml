@@ -1,0 +1,13 @@
+uuid: 411c1aed-694f-42e8-ba71-7dea35a14db6
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.document
+_core:
+  default_config_hash: ptPmhT7NR3EIeV8XcFStNyrniNhA713Y9462hJTTHss
+id: media--document
+disabled: false
+path: ccr/media/document
+resourceType: ccr/media/document
+resourceFields: {  }

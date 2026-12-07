@@ -1,0 +1,74 @@
+[
+  {
+    "field_ccr_key": "service.digital-strategy-and-experience",
+    "title": "Digital Strategy and Experience",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "service.product-development-and-integration",
+    "title": "Product Development and Integration",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "service.cloud-transformation",
+    "title": "Cloud Transformation",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "service.analytics-data-science",
+    "title": "Analytics, Data Science",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "service.organizational-transformation",
+    "title": "Organizational Transformation",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  },
+  {
+    "field_ccr_key": "service.skilled-workforce-solutions",
+    "title": "Skilled Workforce Solutions",
+    "field_ref_service_family": "service_family.enabler",
+    "field_governance_notes": "One of the six enablers listed on radiant.digital. Factual definition to be written by Marketing; the site copy is positioning and was not reused.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal"
+  }
+]

@@ -1,0 +1,27 @@
+uuid: 720705f5-56d2-47a5-ab67-c48a42a5204b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_effective_until
+    - node.type.f_metric
+  module:
+    - ccr_governance
+    - datetime
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: pIdbwX4SbZSTpZYuAcuKJcXRqgdO3lhr_bjmiSlUEZk
+id: node.f_metric.field_effective_until
+field_name: field_effective_until
+entity_type: node
+bundle: f_metric
+label: 'Effective until'
+description: 'End of validity.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

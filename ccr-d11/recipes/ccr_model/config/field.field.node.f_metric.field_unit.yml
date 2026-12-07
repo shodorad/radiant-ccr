@@ -1,0 +1,24 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_unit
+    - node.type.f_metric
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    schema_org: unitText
+id: node.f_metric.field_unit
+field_name: field_unit
+entity_type: node
+bundle: f_metric
+label: Unit
+description: 'schema.org unitText.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,26 @@
+uuid: 657f334e-dad9-4bd4-8525-af9f84835cfb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_governance_notes
+    - node.type.d_market
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    governance: true
+_core:
+  default_config_hash: WbOehUbG-550SezkTcE6xIm8PHEiB1vgNndIjjdI33Q
+id: node.d_market.field_governance_notes
+field_name: field_governance_notes
+entity_type: node
+bundle: d_market
+label: 'Governance notes'
+description: 'Conditions, restrictions and approval context. Never indexed and never sent to the rendering service.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

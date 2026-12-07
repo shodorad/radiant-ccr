@@ -1,0 +1,10 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - media.type.image
+id: media--image
+disabled: false
+path: ccr/media/image
+resourceType: ccr/media/image
+resourceFields: {  }

@@ -1,0 +1,30 @@
+uuid: 75fa64e4-05c7-4e6e-97de-c04291f20047
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_usage_rights
+    - node.type.f_testimonial
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: bcy8cH5KPcUgPFXcfSk9uQH5izO34R22b-xaelq6zLg
+id: node.f_testimonial.field_usage_rights
+field_name: field_usage_rights
+entity_type: node
+bundle: f_testimonial
+label: 'Usage rights'
+description: 'The uses this record may be put to. A request for a use not listed here never receives the record.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

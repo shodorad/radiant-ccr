@@ -1,0 +1,30 @@
+uuid: 617ecc5a-f6c0-4cfb-b15e-2d3208713fff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_sensitivity
+    - node.type.d_persona
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    required_for_approval: true
+    governance: true
+_core:
+  default_config_hash: y1EPp1ENzzx68qH3xKN_2lXWIFgltQdj83swWpZkJv0
+id: node.d_persona.field_sensitivity
+field_name: field_sensitivity
+entity_type: node
+bundle: d_persona
+label: Sensitivity
+description: 'Restricted records are reachable only with the ccr:restricted scope.'
+required: false
+translatable: true
+default_value:
+  -
+    value: internal
+default_value_callback: ''
+settings: {  }
+field_type: list_string

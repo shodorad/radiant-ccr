@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_crm_id
+    - node.type.d_client
+id: node.d_client.field_crm_id
+field_name: field_crm_id
+entity_type: node
+bundle: d_client
+label: 'CRM ID'
+description: 'Pipedrive organization ID.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,38 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.field_required_tools
+field_name: field_required_tools
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: ccr_get_context_bundle
+      label: ccr_get_context_bundle
+    -
+      value: ccr_get_record
+      label: ccr_get_record
+    -
+      value: ccr_search
+      label: ccr_search
+    -
+      value: ccr_list_claims
+      label: ccr_list_claims
+    -
+      value: ccr_get_generation_rules
+      label: ccr_get_generation_rules
+    -
+      value: ccr_log_rendition
+      label: ccr_log_rendition
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

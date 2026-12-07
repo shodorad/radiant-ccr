@@ -1,0 +1,149 @@
+ccr_governance.settings:
+  type: config_object
+  label: 'CCR governance settings'
+  mapping:
+    workflow:
+      type: string
+      label: 'Workflow ID'
+    review_months_default:
+      type: integer
+      label: 'Default review window (months)'
+    review_months:
+      type: sequence
+      label: 'Review window per bundle'
+      sequence:
+        type: mapping
+        mapping:
+          bundle:
+            type: string
+            label: 'Bundle'
+          months:
+            type: integer
+            label: 'Months'
+    review_notice_days:
+      type: integer
+      label: 'Days before review date to notify the owner'
+    uri_pattern:
+      type: string
+      label: 'Stable identifier URI pattern'
+    auto_retire_bundles:
+      type: sequence
+      label: 'Bundles retired when field_valid_until passes'
+      sequence:
+        type: string
+    max_include_depth:
+      type: integer
+      label: 'Maximum JSON:API include depth'
+    anonymous_route_prefixes:
+      type: sequence
+      label: 'Route name prefixes anonymous users may reach'
+      sequence:
+        type: string
+    refusal_log_retention_days:
+      type: integer
+      label: 'Refusal log retention (days)'
+
+ccr_governance.rule:
+  type: mapping
+  label: 'CCR validation rule'
+  mapping:
+    type:
+      type: string
+      label: 'Rule type'
+    fields:
+      type: sequence
+      label: 'Fields'
+      sequence:
+        type: string
+    when_field:
+      type: string
+      label: 'Condition field'
+    operator:
+      type: string
+      label: 'Operator'
+    values:
+      type: sequence
+      label: 'Values'
+      sequence:
+        type: string
+    count:
+      type: integer
+      label: 'Count'
+    stage:
+      type: string
+      label: 'Stage (submit or approval)'
+    scope_field:
+      type: string
+      label: 'Scope field on this record'
+    message_scope_field:
+      type: string
+      label: 'Scope field on the referenced record'
+
+node.type.*.third_party.ccr_governance:
+  type: mapping
+  label: 'CCR bundle metadata'
+  mapping:
+    layer:
+      type: string
+      label: 'Layer'
+    group:
+      type: string
+      label: 'Group'
+    schema_org:
+      type: string
+      label: 'schema.org type'
+    rules:
+      type: sequence
+      label: 'Rules'
+      sequence:
+        type: ccr_governance.rule
+
+taxonomy.vocabulary.*.third_party.ccr_governance:
+  type: mapping
+  label: 'CCR vocabulary metadata'
+  mapping:
+    layer:
+      type: string
+      label: 'Layer'
+    used_by:
+      type: string
+      label: 'Used by'
+
+field.field.*.*.*.third_party.ccr_governance:
+  type: mapping
+  label: 'CCR field metadata'
+  mapping:
+    max_length:
+      type: integer
+      label: 'Maximum characters'
+    max_values:
+      type: integer
+      label: 'Maximum values on this bundle'
+    required_for_approval:
+      type: boolean
+      label: 'Required before approval'
+    governance:
+      type: boolean
+      label: 'Shared governance field'
+    schema_org:
+      type: string
+      label: 'schema.org property'
+    predicate:
+      type: string
+      label: 'Predicate (registry)'
+    ref_filter:
+      type: mapping
+      label: 'Referenced records must match'
+      mapping:
+        field:
+          type: string
+          label: 'Field on the referenced record'
+        values:
+          type: sequence
+          label: 'Allowed values'
+          sequence:
+            type: string
+
+entity_reference_selection.ccr:taxonomy_term:
+  type: entity_reference_selection.default:taxonomy_term
+  label: 'CCR term selection handler settings (hides deprecated terms)'

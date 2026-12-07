@@ -1,0 +1,45 @@
+services:
+  _defaults:
+    autowire: true
+
+  Drupal\ccr_api\RecordLookup: ~
+  Drupal\ccr_api\RecordNormalizer: ~
+  Drupal\ccr_api\GenerationRules: ~
+  Drupal\ccr_api\ContextBundle: ~
+  Drupal\ccr_api\ClaimList: ~
+  Drupal\ccr_api\CcrSearch: ~
+  Drupal\ccr_api\RenditionWriter: ~
+  Drupal\ccr_api\Readiness: ~
+  Drupal\ccr_api\JsonLd: ~
+  Drupal\ccr_api\SeedRunner: ~
+
+  ccr_api.lookup:
+    alias: Drupal\ccr_api\RecordLookup
+    public: true
+  ccr_api.normalizer:
+    alias: Drupal\ccr_api\RecordNormalizer
+    public: true
+  ccr_api.generation_rules:
+    alias: Drupal\ccr_api\GenerationRules
+    public: true
+  ccr_api.context_bundle:
+    alias: Drupal\ccr_api\ContextBundle
+    public: true
+  ccr_api.claims:
+    alias: Drupal\ccr_api\ClaimList
+    public: true
+  ccr_api.search:
+    alias: Drupal\ccr_api\CcrSearch
+    public: true
+  ccr_api.rendition_writer:
+    alias: Drupal\ccr_api\RenditionWriter
+    public: true
+  ccr_api.readiness:
+    alias: Drupal\ccr_api\Readiness
+    public: true
+  ccr_api.jsonld:
+    alias: Drupal\ccr_api\JsonLd
+    public: true
+  ccr_api.seed_runner:
+    alias: Drupal\ccr_api\SeedRunner
+    public: true

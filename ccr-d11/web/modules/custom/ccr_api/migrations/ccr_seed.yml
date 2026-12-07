@@ -1,0 +1,13 @@
+# Base definition; one migration is derived per seed file
+# (seed/<layer>/<bundle>.json), see CcrSeedDeriver. Run with: drush ccr:seed
+id: ccr_seed
+label: 'CCR seed'
+migration_tags:
+  - ccr_seed
+deriver: Drupal\ccr_api\Plugin\migrate\CcrSeedDeriver
+source:
+  plugin: ccr_seed_json
+  track_changes: true
+process: {}
+destination:
+  plugin: 'entity:node'

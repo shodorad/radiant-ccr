@@ -1,0 +1,181 @@
+uuid: 61d89458-89df-4837-aba4-b5ffa7f75bbe
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.a_case_study
+    - node.type.a_company_overview
+    - node.type.a_product_line_overview
+    - node.type.a_product_overview
+    - node.type.a_service_overview
+    - node.type.a_solution_brief
+    - node.type.d_client
+    - node.type.d_contract_vehicle
+    - node.type.d_credential
+    - node.type.d_feature
+    - node.type.d_integration
+    - node.type.d_location
+    - node.type.d_market
+    - node.type.d_organization
+    - node.type.d_package
+    - node.type.d_person
+    - node.type.d_persona
+    - node.type.d_platform
+    - node.type.d_platform_component
+    - node.type.d_product
+    - node.type.d_product_line
+    - node.type.d_service
+    - node.type.d_solution
+    - node.type.d_use_case
+    - node.type.f_claim
+    - node.type.f_client_reference
+    - node.type.f_engagement
+    - node.type.f_faq
+    - node.type.f_insight
+    - node.type.f_message
+    - node.type.f_metric
+    - node.type.f_recognition
+    - node.type.f_team_role
+    - node.type.f_testimonial
+    - node.type.f_value_prop
+    - node.type.g_brand_voice
+    - node.type.g_channel_spec
+    - node.type.g_guardrail
+    - node.type.g_render_recipe
+    - node.type.g_skill
+  module:
+    - content_moderation
+_core:
+  default_config_hash: eE30IDnwFgIIP-iz1u4aDhrdSWWaZCf6mxIsWktEkvU
+id: ccr_editorial
+label: 'CCR editorial'
+type: content_moderation
+type_settings:
+  states:
+    approved:
+      label: Approved
+      weight: 2
+      published: true
+      default_revision: true
+    draft:
+      label: Draft
+      weight: 0
+      published: false
+      default_revision: false
+    in_review:
+      label: 'In review'
+      weight: 1
+      published: false
+      default_revision: false
+    needs_refresh:
+      label: 'Needs refresh'
+      weight: 3
+      published: true
+      default_revision: true
+    retired:
+      label: Retired
+      weight: 4
+      published: false
+      default_revision: true
+  transitions:
+    approve:
+      label: Approve
+      from:
+        - in_review
+      to: approved
+      weight: 4
+    flag_for_refresh:
+      label: 'Flag for refresh'
+      from:
+        - approved
+      to: needs_refresh
+      weight: 5
+    re_approve:
+      label: Re-approve
+      from:
+        - needs_refresh
+      to: approved
+      weight: 6
+    retire:
+      label: Retire
+      from:
+        - draft
+        - in_review
+        - approved
+        - needs_refresh
+      to: retired
+      weight: 8
+    revise:
+      label: Revise
+      from:
+        - approved
+        - needs_refresh
+      to: draft
+      weight: 7
+    save_draft:
+      label: 'Save draft'
+      from:
+        - draft
+      to: draft
+      weight: 0
+    send_back:
+      label: 'Send back'
+      from:
+        - in_review
+      to: draft
+      weight: 3
+    submit:
+      label: Submit
+      from:
+        - draft
+      to: in_review
+      weight: 2
+    update_review:
+      label: 'Update in review'
+      from:
+        - in_review
+      to: in_review
+      weight: 1
+  entity_types:
+    node:
+      - d_organization
+      - d_person
+      - d_client
+      - d_location
+      - d_credential
+      - d_product_line
+      - d_product
+      - d_feature
+      - d_package
+      - d_platform
+      - d_platform_component
+      - d_solution
+      - d_service
+      - d_integration
+      - d_market
+      - d_use_case
+      - d_persona
+      - d_contract_vehicle
+      - f_claim
+      - f_metric
+      - f_engagement
+      - f_team_role
+      - f_testimonial
+      - f_message
+      - f_value_prop
+      - f_insight
+      - f_recognition
+      - f_client_reference
+      - f_faq
+      - a_company_overview
+      - a_product_line_overview
+      - a_product_overview
+      - a_service_overview
+      - a_solution_brief
+      - a_case_study
+      - g_brand_voice
+      - g_channel_spec
+      - g_guardrail
+      - g_render_recipe
+      - g_skill
+  default_moderation_state: draft

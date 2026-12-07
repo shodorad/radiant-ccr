@@ -1,0 +1,38 @@
+uuid: e1dfa786-0bda-4263-93ba-eb56231df867
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+_core:
+  default_config_hash: 2HtasJcVp0v_lsFSK_-ryYhQOqgz86Icox-MNIN9CqU
+id: node.field_product_type
+field_name: field_product_type
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: saas_application
+      label: 'SaaS application'
+    -
+      value: platform_application
+      label: 'platform application'
+    -
+      value: hardware_bundle
+      label: 'hardware bundle'
+    -
+      value: mobile_application
+      label: 'mobile application'
+    -
+      value: service_enabled_product
+      label: 'service-enabled product'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

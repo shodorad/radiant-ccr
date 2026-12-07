@@ -1,0 +1,20 @@
+access ccr content:
+  title: 'Read approved CCR content through governed interfaces'
+  description: 'MCP, JSON:API and the context bundle endpoint, filtered by the section 7 retrievability rules. Scope ccr:read.'
+access ccr public content:
+  title: 'Read approved CCR content with public usage rights only'
+  description: 'Channel readers. Requests for any use other than public are refused. Scope ccr:read:public.'
+access ccr restricted content:
+  title: 'Read records with restricted sensitivity'
+  description: 'Only through the ccr:restricted scope, issued for federal deliverables. Every access is audited.'
+  restrict access: true
+administer ccr keys:
+  title: 'Change stable keys after approval'
+  restrict access: true
+bypass ccr governance:
+  title: 'Bypass the CCR governance filter on governed interfaces'
+  description: 'For platform administrators only. Never grant to an OAuth client.'
+  restrict access: true
+administer ccr governance:
+  title: 'Administer CCR governance settings and view the refusal log'
+  restrict access: true

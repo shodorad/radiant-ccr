@@ -1,0 +1,21 @@
+uuid: 38de3d05-c03d-44dc-8754-fc401c08d024
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+_core:
+  default_config_hash: o47_2irA-19fRoHdy-Y_S_SI_xoUVYzzs-WPOMXXQdc
+id: node.field_skill_description
+field_name: field_skill_description
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

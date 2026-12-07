@@ -1,0 +1,26 @@
+uuid: 4edbe791-d3ae-428d-9c95-ca33d69706a4
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: generation
+    group: ''
+    schema_org: ''
+    rules:
+      -
+        type: one_of
+        fields:
+          - field_ref_scope_org
+          - field_ref_scope_product_line
+_core:
+  default_config_hash: Mqn-1oXvF0ZKiB1x7mvYaTG30EGvgo6-woJspwj_ykc
+name: 'Brand voice'
+type: g_brand_voice
+description: 'One per organization or product line that renders in its own voice. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

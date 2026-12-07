@@ -1,0 +1,21 @@
+uuid: 06d41498-46d4-4368-bb32-bf0bdb337c4b
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: offer
+    schema_org: Product
+    rules: {  }
+_core:
+  default_config_hash: '-INYUfJDxLOF_fgZkQLALGyanfpU7M_a4crGZ6fttuM'
+name: Product
+type: d_product
+description: 'Sellable products, for example Tracklynk Lite. schema.org Product, SoftwareApplication where applicable. schema.org Product.'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

@@ -1,0 +1,20 @@
+uuid: 786fe7c2-09ab-414d-9bb8-cf499be4e0f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.f_engagement
+_core:
+  default_config_hash: pSpUBIRUZDG1PUdO51S0zaLnE_rNs2LDBxPWurkV4Po
+id: node.f_engagement.title
+field_name: title
+entity_type: node
+bundle: f_engagement
+label: 'Engagement name'
+description: 'Internal name.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

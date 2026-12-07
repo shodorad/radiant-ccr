@@ -1,0 +1,26 @@
+uuid: c34aa18f-21c0-4d19-a9f0-4087652dce8f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_job_title
+    - node.type.d_person
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    schema_org: jobTitle
+_core:
+  default_config_hash: J-VUdVWSMTXALGF1dqFsPw1AdMJ-ySNxSHnAZWwbNyU
+id: node.d_person.field_job_title
+field_name: field_job_title
+entity_type: node
+bundle: d_person
+label: 'Job title'
+description: 'schema.org jobTitle.'
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,23 @@
+uuid: 0b3ab487-dba7-4a88-bc58-26af9db41809
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_value_range
+    - node.type.f_engagement
+  module:
+    - options
+_core:
+  default_config_hash: 6uqvFDHRZkgqgfoWSWDLJH3Xthm4pGnpKsfeYMR4sGE
+id: node.f_engagement.field_value_range
+field_name: field_value_range
+entity_type: node
+bundle: f_engagement
+label: 'Contract value range'
+description: 'Contract value range.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string
