@@ -1,0 +1,452 @@
+[
+  {
+    "field_ccr_key": "market.federal-defense",
+    "title": "Defense",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_ref_parent_market": "market.federal",
+    "field_definition": "The Department of Defense (DoD) is charged with protecting the United States from threats at home and abroad. Radiant Digital's DoD capabilities are Innovation & Emerging Tech, Systems Modernization, Data Integration & Analytics, Cloud Migration, Systems Integration, Warfighter Experience Design.",
+    "field_ref_compliance": [
+      "compliance.fedramp"
+    ],
+    "field_source": [
+      "https://radiant.digital/market/dod"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.federal-defense and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.federal-defense."
+  },
+  {
+    "field_ccr_key": "market.federal-health-and-human-services",
+    "title": "Health and Human Services",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_ref_parent_market": "market.federal",
+    "field_definition": "The Department of Health and Human Services (HHS) is a U.S. federal department. It manages the CDC, NIH and FDA and administers Medicare and Medicaid. Radiant Digital's HHS page names IT process improvement, data management interfaces, data analytics and CMMI assessments.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/hhs"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.federal-health-and-human-services and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.federal-health-and-human-services."
+  },
+  {
+    "field_ccr_key": "market.federal-homeland-security",
+    "title": "Homeland Security",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_ref_parent_market": "market.federal",
+    "field_definition": "The Department of Homeland Security (DHS) is a federal agency covering terrorism, border security, immigration, disaster response and critical infrastructure. Radiant Digital's DHS page names AI-powered automation tools, data-sharing platforms, blockchain technology and predictive analytics tools.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/dhs"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.federal-homeland-security and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.federal-homeland-security."
+  },
+  {
+    "field_ccr_key": "market.federal-treasury",
+    "title": "Treasury",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_ref_parent_market": "market.federal",
+    "field_definition": "The Treasury is a federal agency whose bureaus administer federal funds, produce currency, regulate taxes and oversee the financial sector. Radiant Digital states that it customizes and overhauls legacy Government systems. Its Treasury page names automation, AI-driven chatbots and data analytics.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/treasury"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.federal-treasury and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.federal-treasury."
+  },
+  {
+    "field_ccr_key": "market.federal-commerce",
+    "title": "Commerce",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_ref_parent_market": "market.federal",
+    "field_definition": "The U.S. Department of Commerce (DOC) is a federal agency responsible for promoting economic growth, job creation and sustainable development. Its areas of focus include the Census Bureau, NOAA and the USPTO. Radiant Digital's page names custom applications for managing broadband funding.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/commerce-federal"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.federal-commerce and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.federal-commerce."
+  },
+  {
+    "field_ccr_key": "market.federal-interior",
+    "title": "Interior",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_ref_parent_market": "market.federal",
+    "field_definition": "The Department of the Interior stewards the nation's natural resources, cultural heritage and public lands. It manages national parks, wildlife refuges and energy resources. Radiant Digital's Interior page lists geographic information systems (GIS), data analytics and compliance management systems.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/interior"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.federal-interior and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.federal-interior."
+  },
+  {
+    "field_ccr_key": "market.state-and-local-transportation",
+    "title": "Transportation",
+    "field_ref_segment_term": "market_segment.state-and-local",
+    "field_ref_parent_market": "market.state-and-local",
+    "field_definition": "State and local transportation agencies develop and maintain infrastructure; their activities include road construction, public transit expansion and technology integration. Radiant Digital's page names integration tools, cloud platforms, automation, analytics tools and grant management tools.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/transportation"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.state-and-local-transportation and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.state-and-local-transportation."
+  },
+  {
+    "field_ccr_key": "market.state-and-local-children-and-families",
+    "title": "Children and Families",
+    "field_ref_segment_term": "market_segment.state-and-local",
+    "field_ref_parent_market": "market.state-and-local",
+    "field_definition": "State and Local Children and Family Departments in the United States provide services such as early childhood education, healthcare, child welfare and family support. Radiant Digital's page names data interoperability and integration, modernized IT systems and cybersecurity measures.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/children-families"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.state-and-local-children-and-families and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.state-and-local-children-and-families."
+  },
+  {
+    "field_ccr_key": "market.state-and-local-commerce",
+    "title": "Commerce",
+    "field_ref_segment_term": "market_segment.state-and-local",
+    "field_ref_parent_market": "market.state-and-local",
+    "field_definition": "Commerce at the state and local levels covers the economic activities, regulations and policies of regions within the United States. Radiant Digital's page names transition of government agencies to digital platforms, training for the adoption of new technologies and custom software solutions.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/commerce"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.state-and-local-commerce and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.state-and-local-commerce."
+  },
+  {
+    "field_ccr_key": "market.education-school-systems",
+    "title": "School Systems",
+    "field_ref_segment_term": "market_segment.education",
+    "field_ref_parent_market": "market.education",
+    "field_definition": "The U.S. K-12 education system comprises public, private and charter schools. Radiant Digital states that it brings its knowledge and skills to school systems. Its page names IT infrastructure, personalized learning, integrated systems, predictive analytics and change management.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/school-systems"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.education-school-systems and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.education-school-systems."
+  },
+  {
+    "field_ccr_key": "market.education-universities",
+    "title": "Universities",
+    "field_ref_segment_term": "market_segment.education",
+    "field_ref_parent_market": "market.education",
+    "field_definition": "Universities in the United States are governed by individual states and offer undergraduate and graduate programs. Radiant Digital states that it works with universities on integrated systems. Its page names AI-driven adaptive learning, RPA, ERP and SIS systems, cloud services and custom software.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/universities"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.education-universities and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.education-universities."
+  },
+  {
+    "field_ccr_key": "market.commercial-information-and-communication-technology",
+    "title": "Information and Communication Technology",
+    "field_ref_segment_term": "market_segment.commercial",
+    "field_ref_parent_market": "market.commercial",
+    "field_definition": "Information and Communications Technology (ICT) spans cloud computing, mobile networks, IoT, virtual reality, 5G, Web3 and quantum computing. Radiant Digital's ICT page names automation, data analytics and AI-driven tools, cloud computing and digital collaboration tools.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/information-communication-technology"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.commercial-information-and-communication-technology and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.commercial-information-and-communication-technology."
+  },
+  {
+    "field_ccr_key": "market.commercial-financial",
+    "title": "Financial",
+    "field_ref_segment_term": "market_segment.commercial",
+    "field_ref_parent_market": "market.commercial",
+    "field_definition": "The financial industry includes credit unions, mortgage companies, wealth management firms, insurers, banks, Fintech and payment processors. Radiant Digital states that it designs, develops, deploys and manages custom web and mobile applications. Its page names User Experience (UX) design services.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/financial"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.commercial-financial and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.commercial-financial."
+  },
+  {
+    "field_ccr_key": "market.commercial-health",
+    "title": "Health",
+    "field_ref_segment_term": "market_segment.commercial",
+    "field_ref_parent_market": "market.commercial",
+    "field_definition": "The Health segment covers the global health industry, including hospitals and healthcare facilities. Radiant Digital states that it partners with customers on healthcare challenges. Its page names research, software development, data analytics, compliance management systems and change management.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/health"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.commercial-health and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.commercial-health."
+  },
+  {
+    "field_ccr_key": "market.commercial-oil-and-gas",
+    "title": "Oil and Gas",
+    "field_ref_segment_term": "market_segment.commercial",
+    "field_ref_parent_market": "market.commercial",
+    "field_definition": "The Oil and Gas segment covers oil and gas companies. Radiant Digital states that it provides digital solutions to the industry and that its capabilities include strategy and analytics. Its page names modernization of IT infrastructure, data analytics, collaboration tools and change management.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/oil-gas"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.commercial-oil-and-gas and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.commercial-oil-and-gas."
+  },
+  {
+    "field_ccr_key": "market.commercial-entertainment",
+    "title": "Entertainment",
+    "field_ref_segment_term": "market_segment.commercial",
+    "field_ref_parent_market": "market.commercial",
+    "field_definition": "The Entertainment industry covers film, TV, music, gaming, sports and live performances. Radiant Digital states that it works to understand the needs of entertainment companies, including streamers. Its page names UX research and testing, automation, Agile methodologies and rapid prototyping.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/entertainment"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "RETIRED 2 Dec 2026. Sub-markets became their own content type (d_sub_market, build notes departure 18). This child Market record is replaced by sub_market.commercial-entertainment and is no longer retrievable. Kept for history.",
+    "moderation_state": "retired",
+    "_approve": false,
+    "_reason": "Retired: replaced by the Sub-market record sub_market.commercial-entertainment."
+  }
+]

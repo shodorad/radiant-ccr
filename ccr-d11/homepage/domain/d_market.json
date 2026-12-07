@@ -1,0 +1,255 @@
+[
+  {
+    "field_ccr_key": "market.federal",
+    "title": "Federal",
+    "field_ref_segment_term": "market_segment.federal",
+    "field_definition": "The Federal market comprises the sub-markets Defense, Health and Human Services, Homeland Security, Treasury, Commerce and Interior. Radiant Digital states that it supports a portfolio of federal agencies spanning defense, civilian and regulatory missions.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/dod",
+      "https://radiant.digital/who-we-are",
+      "https://radiant.digital/markets-international-americas",
+      "https://radiant.digital/market/hhs",
+      "https://radiant.digital/market/dhs",
+      "https://radiant.digital/market/treasury",
+      "https://radiant.digital/market/commerce-federal",
+      "https://radiant.digital/market/interior"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. None of the pages read lists these segments under one Federal heading; the grouping follows the site's market structure as given in the build brief, and each segment page describes a federal department. Its sub-markets are d_sub_market records that reference this market.",
+    "_evidence": [
+      {
+        "supports": "customers: federal agencies with defense, civilian and regulatory missions",
+        "file": "market__dod.txt",
+        "quote": "Radiant Digital supports a diverse portfolio of federal agencies, spanning defense, civilian, and regulatory missions"
+      },
+      {
+        "supports": "customers: federal government agencies",
+        "file": "who-we-are.txt",
+        "quote": "We work in diverse environments, from large Fortune 500 companies to middle-market clients and federal government agencies."
+      },
+      {
+        "supports": "federal governments named among the customers of the Americas region",
+        "file": "markets-international-americas.txt",
+        "quote": "The Americas bring together federal, state and local governments, commercial enterprises, and major education and research institutions operating on a significant scale."
+      },
+      {
+        "supports": "segment Defense: the page places its Department of Defense work within its federal agency work",
+        "file": "market__dod.txt",
+        "quote": "20 years of proven performance across federal agencies, delivering results in high-stakes, high-complexity environments."
+      },
+      {
+        "supports": "segment Health and Human Services is a federal department",
+        "file": "market__hhs.txt",
+        "quote": "The Department of Health and Human Services (HHS) is a department of the U.S. Federal Government"
+      },
+      {
+        "supports": "segment Homeland Security is a federal agency",
+        "file": "market__dhs.txt",
+        "quote": "The Department of Homeland Security (DHS) is a pivotal federal agency"
+      },
+      {
+        "supports": "segment Treasury is a federal agency",
+        "file": "market__treasury.txt",
+        "quote": "The Federal Treasury agency plays a central role"
+      },
+      {
+        "supports": "segment Commerce is a federal agency",
+        "file": "market__commerce-federal.txt",
+        "quote": "The U.S. Department of Commerce (DOC) is a federal agency"
+      },
+      {
+        "supports": "segment Interior is a federal agency",
+        "file": "market__interior.txt",
+        "quote": "The Federal Interior Agency plays a crucial role"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "market.state-and-local",
+    "title": "State and Local",
+    "field_ref_segment_term": "market_segment.state-and-local",
+    "field_definition": "The State and Local market comprises the sub-markets Transportation, Children and Families, and Commerce. Radiant Digital acquired Beacon Systems, Inc. (BeaconGov), which provides technology, engineering and business solutions with a focus on state and local government agencies.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/beacongov",
+      "https://radiant.digital/market/transportation",
+      "https://radiant.digital/market/children-families",
+      "https://radiant.digital/market/commerce",
+      "https://radiant.digital/markets-international-americas"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The BeaconGov page calls the acquisition recent and gives no date; none of the state and local pages names StateRAMP or CJIS, and the grouping of segments follows the build brief. Its sub-markets are d_sub_market records that reference this market.",
+    "_evidence": [
+      {
+        "supports": "BeaconGov acquired by Radiant Digital",
+        "file": "beacongov.txt",
+        "quote": "Radiant Digital’s recent acquisition of Beacon Systems, Inc. (BeaconGov)"
+      },
+      {
+        "supports": "BeaconGov solutions and focus on state and local government agencies",
+        "file": "beacongov.txt",
+        "quote": "BeaconGov is a small business firm that provides technology, engineering, and business solutions to customers in the commercial and public sectors, focusing on state and local government agencies."
+      },
+      {
+        "supports": "segment Transportation concerns state and local agencies",
+        "file": "market__transportation.txt",
+        "quote": "State and local transportation agencies play a vital role in our communities and economies"
+      },
+      {
+        "supports": "segment Children and Families concerns state and local departments",
+        "file": "market__children-families.txt",
+        "quote": "The State and Local Children and Family Departments in the United States play a vital role"
+      },
+      {
+        "supports": "segment Commerce concerns state and local commerce",
+        "file": "market__commerce.txt",
+        "quote": "Commerce at the state and local levels involves the economic activities, regulations, and policies"
+      },
+      {
+        "supports": "state and local governments named among the customers of the Americas region",
+        "file": "markets-international-americas.txt",
+        "quote": "The Americas bring together federal, state and local governments, commercial enterprises, and major education and research institutions operating on a significant scale."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "market.education",
+    "title": "Education",
+    "field_ref_segment_term": "market_segment.education",
+    "field_definition": "The Education market comprises the sub-markets School Systems and Universities. School Systems refers to the U.S. K-12 education system of public, private and charter schools. Radiant Digital states that it works with school systems and with universities.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/market/school-systems",
+      "https://radiant.digital/market/universities",
+      "https://radiant.digital/markets-international-americas"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. None of the pages read names an education customer of Radiant Digital; the Americas page mentions education and research institutions only as part of the region, and the grouping of segments follows the build brief. Its sub-markets are d_sub_market records that reference this market.",
+    "_evidence": [
+      {
+        "supports": "School Systems: U.S. K-12 system of public, private and charter schools",
+        "file": "market__school-systems.txt",
+        "quote": "The U.S. K-12 education system comprises three primary types of schools: public, private, and charter."
+      },
+      {
+        "supports": "Radiant Digital works with school systems",
+        "file": "market__school-systems.txt",
+        "quote": "We bring our knowledge and skills to school systems"
+      },
+      {
+        "supports": "Radiant Digital works with universities",
+        "file": "market__universities.txt",
+        "quote": "We work with universities"
+      },
+      {
+        "supports": "education institutions named for the Americas region",
+        "file": "markets-international-americas.txt",
+        "quote": "The Americas bring together federal, state and local governments, commercial enterprises, and major education and research institutions operating on a significant scale."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "market.commercial",
+    "title": "Commercial",
+    "field_ref_segment_term": "market_segment.commercial",
+    "field_definition": "The Commercial market comprises the sub-markets Information and Communication Technology, Financial, Health, Oil and Gas, and Entertainment. Radiant Digital states that it works with large Fortune 500 companies and middle-market clients.",
+    "field_ref_compliance": null,
+    "field_source": [
+      "https://radiant.digital/who-we-are",
+      "https://radiant.digital/markets-international-americas",
+      "https://radiant.digital/market/information-communication-technology",
+      "https://radiant.digital/market/financial",
+      "https://radiant.digital/market/health",
+      "https://radiant.digital/market/oil-gas",
+      "https://radiant.digital/market/entertainment"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. None of the pages read lists these segments under one Commercial heading; the grouping follows the build brief, and each segment page describes an industry. Its sub-markets are d_sub_market records that reference this market.",
+    "_evidence": [
+      {
+        "supports": "customers: Fortune 500 companies and middle-market clients",
+        "file": "who-we-are.txt",
+        "quote": "We work in diverse environments, from large Fortune 500 companies to middle-market clients and federal government agencies."
+      },
+      {
+        "supports": "commercial enterprises named for the Americas region",
+        "file": "markets-international-americas.txt",
+        "quote": "The Americas bring together federal, state and local governments, commercial enterprises, and major education and research institutions operating on a significant scale."
+      },
+      {
+        "supports": "segment Information and Communication Technology is an industry",
+        "file": "market__information-communication-technology.txt",
+        "quote": "Rapid technological change, cybersecurity threats, and talent shortages are some of the issues the ICT industry is facing"
+      },
+      {
+        "supports": "segment Financial is an industry",
+        "file": "market__financial.txt",
+        "quote": "The financial industry incorporates various specialized institutions"
+      },
+      {
+        "supports": "segment Health is an industry",
+        "file": "market__health.txt",
+        "quote": "global health industry is rapidly transforming"
+      },
+      {
+        "supports": "segment Oil and Gas is an industry",
+        "file": "market__oil-gas.txt",
+        "quote": "the Oil and Gas industry faces significant labour challenges"
+      },
+      {
+        "supports": "segment Entertainment is an industry",
+        "file": "market__entertainment.txt",
+        "quote": "The Entertainment Industry brings audiences together"
+      }
+    ]
+  }
+]

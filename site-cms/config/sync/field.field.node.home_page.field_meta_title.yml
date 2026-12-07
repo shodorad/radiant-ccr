@@ -1,0 +1,19 @@
+uuid: 40a1dba7-0a86-4942-9f73-0f1fac9e9f64
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_title
+    - node.type.home_page
+id: node.home_page.field_meta_title
+field_name: field_meta_title
+entity_type: node
+bundle: home_page
+label: 'Title tag'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

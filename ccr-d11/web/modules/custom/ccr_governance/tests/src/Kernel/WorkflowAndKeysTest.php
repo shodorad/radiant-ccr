@@ -90,6 +90,17 @@ final class WorkflowAndKeysTest extends CcrKernelTestBase {
     $this->assertSame($today->modify('+12 months')->format('Y-m-d'), $market->get('field_review_by')->value);
   }
 
+  public function testApprovalDoesNotAskForAReviewDate(): void {
+    // An approver leaves Review by empty: validation passes, and the save
+    // fills in the default.
+    $nid = $this->record('d_market', 'Education', ['field_review_by' => NULL], state: 'in_review', key: 'market.education');
+    $node = $this->load($nid);
+    $node->set('moderation_state', 'approved');
+    $this->assertSame([], array_values(array_filter($this->violations($node), fn($v) => str_contains($v, 'field_review_by'))));
+    $node->save();
+    $this->assertSame(date('Y-m-d', strtotime('+12 months')), $this->load($nid)->get('field_review_by')->value);
+  }
+
   public function testPastReviewDateMovesToNeedsRefresh(): void {
     $nid = $this->record('d_market', 'Stale', key: 'market.stale');
     $node = $this->load($nid);

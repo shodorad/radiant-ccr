@@ -115,6 +115,14 @@ final class CcrRecordConstraintValidator extends ConstraintValidator implements 
       return;
     }
     foreach ($this->model->fieldConfigs('node', $node->bundle()) as $name => $field) {
+      // Review by defaults on approval (EntityHooks::ensureReviewDate, spec 7:
+      // "defaults to the approval date plus 6 or 12 months"). The default is
+      // set on save, after validation, so an empty value is not a violation
+      // here; without this an approver had to type a date the form says is
+      // filled in for them.
+      if ($name === 'field_review_by') {
+        continue;
+      }
       if (!empty($field->getThirdPartySetting('ccr_governance', 'required_for_approval')) && $node->get($name)->isEmpty()) {
         $this->context->buildViolation('%field is required before approval.', ['%field' => $field->getLabel()])
           ->atPath($name)->addViolation();

@@ -1,0 +1,19 @@
+uuid: 89342871-8698-4a30-9f9e-b204b249eddb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_careers_heading
+    - node.type.home_page
+id: node.home_page.field_careers_heading
+field_name: field_careers_heading
+entity_type: node
+bundle: home_page
+label: 'Careers heading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

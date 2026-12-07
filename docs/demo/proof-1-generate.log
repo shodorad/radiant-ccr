@@ -1,0 +1,30 @@
+[  0s] 1. Spec loaded: specs/home.md v1.0, 25 sections, 6 messaging rules, 6 banned phrases.
+[  1s] 2. Facts pulled through the CCR MCP: home_page.radiant-digital rev 1017, 66 records resolved, 7 withheld by governance, recipe render_recipe.radiant-digital-home v0.3.0. Page model from the site MCP.
+[  1s]    gap: stat: no approved record: claim.telecom-service-capacity is withheld (failed test: state)
+[  1s]    gap: clients: the CCR holds no approved f_client_reference or d_client for this page
+[  1s] 3. Writing (attempt 1 of 3)...
+[274s]    written by claude-opus-5-5 in 274s.
+[274s] 4. Trace and spec checks: 43 factual sentences, 25 problems.
+[274s]    - meta_title: "Radiant Digital: The Autonomous Enterprise" names "The", which none of its cited values contain.
+[274s]    - use_cases.items[0].summary: sources list sub_market.federal-defense, but no sentence in the trace states anything from it. Cite only what the text uses.
+[274s]    - use_cases.items[0].summary: sources list market.federal, but no sentence in the trace states anything from it. Cite only what the text uses.
+[274s]    - use_cases.items[1].summary: sources list sub_market.federal-health-and-human-services, but no sentence in the trace states anything from it. Cite only what the text uses.
+[274s]    - use_cases.items[1].summary: sources list market.federal, but no sentence in the trace states anything from it. Cite only what the text uses.
+[274s]    - use_cases.items[2].summary: sources list sub_market.federal-homeland-security, but no sentence in the trace states anything from it. Cite only what the text uses.
+[274s]    - use_cases.items[2].summary: sources list market.federal, but no sentence in the trace states anything from it. Cite only what the text uses.
+[274s]    - use_cases.items[3].summary: sources list sub_market.state-and-local-transportation, but no sentence in the trace states anything from it. Cite only what the text uses.
+[274s]    ... and 17 more.
+[274s] 3. Writing (attempt 2 of 3), with 25 problems from the last attempt...
+[363s]    written by claude-opus-5-5 in 88s.
+[363s] 4. Trace and spec checks: 43 factual sentences, 0 problems.
+[384s]    fact judge (claude-opus-5-5): 42 of 43 factual sentences supported by the values they cite.
+[384s]    - careers.heading: "Work at Radiant Digital on cloud, data and AI" is not supported by the values it cites ("Work at Radiant Digital"). Say only what they state, or cite the record that states it.
+[384s] 3. Writing (attempt 3 of 3), with 1 problems from the last attempt...
+[476s]    written by claude-opus-5-5 in 92s.
+[476s] 4. Trace and spec checks: 43 factual sentences, 0 problems.
+[498s]    fact judge (claude-opus-5-5): 43 of 43 factual sentences supported by the values they cite.
+[498s] 5. site_check_home_page: would_publish (11 checks passed, 1 not applicable or for review).
+[498s]    traceability: 43 of 43 factual sentences traced to CCR records, 57 copied values, 1 non-factual sentences, 0 unsourced claims.
+[510s] 6. Published to the preview site: http://localhost:3010/ (review notes: http://localhost:3010/?notes=1).
+[511s]    rendition logged in the CCR: #10
+[511s] Done. Page, traceability map and gaps: /Users/shobhit/Downloads/Assets/Radiant-CCR-MCP/Radiant-CCR-MCP/demo-bridge/generated/home/2026-12-07T13-06-33-787Z

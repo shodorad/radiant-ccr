@@ -1,0 +1,19 @@
+uuid: fd424d28-c600-456c-82a6-51bb4195074a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_markets_text
+    - node.type.home_page
+id: node.home_page.field_markets_text
+field_name: field_markets_text
+entity_type: node
+bundle: home_page
+label: 'Markets paragraph'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

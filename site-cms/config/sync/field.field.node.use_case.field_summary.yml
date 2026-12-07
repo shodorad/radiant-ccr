@@ -1,0 +1,19 @@
+uuid: 93865fb3-b66b-4245-8d60-606d7bd0a143
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.use_case
+id: node.use_case.field_summary
+field_name: field_summary
+entity_type: node
+bundle: use_case
+label: Summary
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

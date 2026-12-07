@@ -1,0 +1,61 @@
+uuid: a7cab734-7752-4845-8537-81e17a559ff5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.solution.field_ccr_key
+    - field.field.node.solution.field_ccr_revision
+    - field.field.node.solution.field_link_label
+    - field.field.node.solution.field_link_target
+    - field.field.node.solution.field_placeholder
+    - field.field.node.solution.field_summary
+    - node.type.solution
+  module:
+    - user
+id: node.solution.default
+targetEntityType: node
+bundle: solution
+mode: default
+content:
+  field_ccr_key:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_ccr_revision:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_link_label:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_link_target:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_placeholder:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_summary:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

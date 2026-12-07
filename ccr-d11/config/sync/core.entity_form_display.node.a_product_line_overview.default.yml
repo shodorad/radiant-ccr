@@ -213,14 +213,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_owning_org:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 15
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_ref_claims:
     type: inline_entity_form_complex
@@ -307,14 +303,10 @@ content:
       placeholder: ''
     third_party_settings: {  }
   field_ref_product_line:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 5
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_ref_products:
     type: entity_reference_autocomplete

@@ -1,0 +1,73 @@
+uuid: b9585463-90a1-4437-9064-dec632fbf80b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.use_case.field_ccr_key
+    - field.field.node.use_case.field_ccr_revision
+    - field.field.node.use_case.field_market_name
+    - field.field.node.use_case.field_summary
+    - node.type.use_case
+id: node.use_case.default
+targetEntityType: node
+bundle: use_case
+mode: default
+content:
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ccr_key:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ccr_revision:
+    type: number
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_market_name:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_summary:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  promote: true
+  sticky: true

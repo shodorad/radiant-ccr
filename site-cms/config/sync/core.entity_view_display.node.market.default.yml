@@ -1,0 +1,40 @@
+uuid: b8a817c8-3a43-484a-992c-c6fe40ab486f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.market.field_ccr_key
+    - field.field.node.market.field_ccr_revision
+    - field.field.node.market.field_segments
+    - node.type.market
+  module:
+    - user
+id: node.market.default
+targetEntityType: node
+bundle: market
+mode: default
+content:
+  field_ccr_key:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_ccr_revision:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_segments:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

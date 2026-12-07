@@ -1,0 +1,19 @@
+uuid: cb5e4e79-cae6-4656-beea-883ad88f7bc4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_link_label
+    - node.type.solution
+id: node.solution.field_link_label
+field_name: field_link_label
+entity_type: node
+bundle: solution
+label: 'Link label'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

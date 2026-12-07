@@ -40,6 +40,14 @@ final class CcrCommands extends DrushCommands {
       'grants' => ['client_credentials'],
       'confidential' => TRUE,
     ],
+    'fact-editor' => [
+      'label' => 'Fact editor (agents changing facts through the MCP)',
+      'user' => 'svc-fact-editor',
+      'role' => 'ccr_fact_editor',
+      'scopes' => ['ccr_facts_write'],
+      'grants' => ['client_credentials'],
+      'confidential' => TRUE,
+    ],
     'channel-reader' => [
       'label' => 'Channel reader',
       'user' => 'svc-channel-reader',

@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    layer: domain
+    group: market
+    schema_org: ''
+    rules: {  }
+name: Sub-market
+type: d_sub_market
+description: 'A segment of a market: a federal department, a state and local sector, an education sector or a commercial industry. Each belongs to one market. Custom type (no schema.org type fits).'
+help: null
+new_revision: true
+preview_mode: 0
+display_submitted: false

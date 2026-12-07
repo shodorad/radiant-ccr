@@ -1,0 +1,46 @@
+[
+  {
+    "field_ccr_key": "channel_spec.radiant-digital-page",
+    "title": "radiant.digital page",
+    "field_ref_channel": "channel.corporate-website",
+    "field_output_format": "json",
+    "field_structure_rules": [
+      "One H1 per page: the generated headline.",
+      "Body sections in the order the render recipe lists them.",
+      "A section whose records are missing or excluded is left out. Never fill it from memory.",
+      "Output is structured content for the website CMS, not HTML. The front end owns layout, navigation and button labels.",
+      "Every generated text lists the CCR records it was written from."
+    ],
+    "field_length_limits": [
+      "The website CMS owns the limits and enforces them: call site_get_home_page_model.",
+      "As measured from the page design: headline 70 characters; section heading 60; section paragraph 180; lead-in line 120.",
+      "Solution, service and use case summary 160 characters.",
+      "Title tag 60 characters. Meta description 155 characters."
+    ],
+    "field_required_elements": [
+      "A closing call to action.",
+      "The CCR key and revision of every record behind every line.",
+      "The render recipe followed, by key and revision."
+    ],
+    "field_reading_level": "general_public",
+    "field_accessibility_rules": [
+      "WCAG 2.2 AA.",
+      "Headings in order, no skipped levels.",
+      "Plain text only in every field: no markup, no emoji."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Approved locally for the demo only (homepage/README.md). Drafted from the spec and from the 1 Dec 2026 review; the brand and channel owners have not approved it. Length limits are measured from the design of the new home page and are enforced by the website CMS publish step; they are repeated here for the writer."
+  }
+]

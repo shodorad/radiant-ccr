@@ -1,0 +1,31 @@
+[
+  {
+    "field_ccr_key": "product.tracklynk-lite",
+    "title": "Tracklynk Lite",
+    "field_ref_product_line": "product_line.tracklynk-ai",
+    "field_definition": "A consumer OBD vehicle tracking bundle.",
+    "field_product_type": "hardware_bundle",
+    "field_ref_markets": [
+      "market.consumer"
+    ],
+    "field_ref_integrations": [
+      "integration.obd-ii"
+    ],
+    "field_ref_features": [
+      "feature.tracklynk-lite-placeholder"
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_lifecycle_stage": "pilot",
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). No owner or SME has verified it. Name and definition are the spec's. Its one feature record is a placeholder and no public source read describes the product, so features, use cases and pricing are gaps. Lifecycle stage \"pilot\" is assumed."
+  }
+]

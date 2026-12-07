@@ -1,0 +1,47 @@
+uuid: dcfb2d44-4d99-47a1-8af8-65aa8b1b92c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.leader.field_ccr_key
+    - field.field.node.leader.field_ccr_revision
+    - field.field.node.leader.field_job_title
+    - field.field.node.leader.field_leader_group
+    - node.type.leader
+  module:
+    - user
+id: node.leader.default
+targetEntityType: node
+bundle: leader
+mode: default
+content:
+  field_ccr_key:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_ccr_revision:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_job_title:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_leader_group:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

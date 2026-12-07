@@ -1,0 +1,94 @@
+[
+  {
+    "field_ccr_key": "metric.telecom-service-capacity",
+    "title": "Telecom service capacity",
+    "field_measure": "service capacity",
+    "field_value": 5,
+    "field_unit": "multiplier",
+    "field_direction": "increase",
+    "field_baseline": null,
+    "field_source": [
+      "https://radiant.digital/scaling-telecom-service-capacity-5x-intelligent-automation"
+    ],
+    "field_source_type": "public_record",
+    "_approve": false,
+    "_reason": "The designer's preview shows \"5×\" service capacity for a Fortune 15 telecom. The published case study (source link, read 2 Dec 2026) carries \"5x\" in its title only: its body states a 50% increase in monthly ticket processing capacity and 10x faster processing speed, and gives no baseline, period or method for 5x. A metric needs a method before approval, so the statistic stays in draft and the page states no figure.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "LOCAL DEMO CONTENT, left in draft (homepage/README.md): The designer's preview shows \"5×\" service capacity for a Fortune 15 telecom. The published case study (source link, read 2 Dec 2026) carries \"5x\" in its title only: its body states a 50% increase in monthly ticket processing capacity and 10x faster processing speed, and gives no baseline, period or method for 5x. A metric needs a method before approval, so the statistic stays in draft and the page states no figure.",
+    "_evidence": [
+      {
+        "supports": "the figure appears in the page title only",
+        "file": null,
+        "quote": "Scaling Telecom Service Capacity 5x with Intelligent Automation"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "metric.telecom-monthly-ticket-capacity",
+    "title": "Telecom monthly ticket processing capacity",
+    "field_measure": "monthly ticket processing capacity",
+    "field_value": 50,
+    "field_unit": "percent",
+    "field_direction": "increase",
+    "field_baseline": null,
+    "field_source": [
+      "https://radiant.digital/scaling-telecom-service-capacity-5x-intelligent-automation"
+    ],
+    "field_source_type": "public_record",
+    "_approve": false,
+    "_reason": "Stated in the body of the published case study (source link, read 2 Dec 2026), with no baseline, period or method. A metric needs a method and an SME verification before approval. Approving this claim, with a method, and making it the home page's featured claim puts it on the page.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "LOCAL DEMO CONTENT, left in draft (homepage/README.md): Stated in the body of the published case study (source link, read 2 Dec 2026), with no baseline, period or method. A metric needs a method and an SME verification before approval. Approving this claim, with a method, and making it the home page's featured claim puts it on the page.",
+    "_evidence": [
+      {
+        "supports": "figure",
+        "file": null,
+        "quote": "50% increase in monthly ticket processing capacity"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "metric.industrial-iot-feature-launch-time",
+    "title": "Industrial IoT new feature launch time",
+    "field_measure": "new feature launch time",
+    "field_value": 60,
+    "field_unit": "percent",
+    "field_direction": "decrease",
+    "field_baseline": "Development cycles of 3 to 5 weeks before; 4 to 8 days after",
+    "field_source": [
+      "https://radiant.digital/advancing-industrial-iot-ai-accelerated-product-delivery"
+    ],
+    "field_source_type": "public_record",
+    "_approve": false,
+    "_reason": "Stated in the published case study (source link, read 2 Dec 2026), which gives the development cycle before and after. No SME has verified it and the method field is empty. The client described is an industrial IoT company supported by Radiant Digital; check brand separation before use.",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "LOCAL DEMO CONTENT, left in draft (homepage/README.md): Stated in the published case study (source link, read 2 Dec 2026), which gives the development cycle before and after. No SME has verified it and the method field is empty. The client described is an industrial IoT company supported by Radiant Digital; check brand separation before use.",
+    "_evidence": [
+      {
+        "supports": "figure",
+        "file": null,
+        "quote": "60% reduction in new feature launch time"
+      },
+      {
+        "supports": "baseline",
+        "file": null,
+        "quote": "Before: Development cycles spanned 3–5 weeks and relied heavily on manual processes and custom coding."
+      }
+    ]
+  }
+]

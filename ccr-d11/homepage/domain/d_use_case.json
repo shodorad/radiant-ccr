@@ -1,0 +1,1344 @@
+[
+  {
+    "field_ccr_key": "use_case.federal-defense-legacy-systems",
+    "title": "Legacy systems in defense",
+    "field_ref_markets": [
+      "sub_market.federal-defense"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Aging systems with high sustainment costs and limited agility hamper defense modernization. Aligning modernization roadmaps with mission timelines is a significant barrier.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/dod"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page names a 'Systems Modernization' capability and the service page names 'System Modernization'; the names differ by one letter, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__dod.txt",
+        "quote": "Aging systems with high sustainment costs and limited agility hamper modernization efforts. Aligning modernization roadmaps with mission timelines remains a significant barrier."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__dod.txt",
+        "quote": "[rd-545] ## Legacy Systems Threaten Long-Term Superiority"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-defense-fragmented-data",
+    "title": "Fragmented data and situational awareness in defense",
+    "field_ref_markets": [
+      "sub_market.federal-defense"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Defense data sits in siloed or unstructured sources. Real-time decision-making and situational awareness depend on extracting intelligence from them at speed and scale.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/dod"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page names a 'Data Integration & Analytics' capability, which matches no capability name on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__dod.txt",
+        "quote": "Extracting actionable intelligence from siloed or unstructured data sources—at speed and scale—is essential to enable real-time decision-making and situational awareness."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__dod.txt",
+        "quote": "[rd-546] ## Fragmented Data, Incomplete Situational Awareness"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-health-and-human-services-data-interoperability",
+    "title": "Data management and interoperability at HHS",
+    "field_ref_markets": [
+      "sub_market.federal-health-and-human-services"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "HHS manages vast amounts of data. Integrating systems across its agencies is needed for decision-making and service delivery and is an ongoing challenge.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/hhs"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__hhs.txt",
+        "quote": "Data Management and Interoperability: HHS faces the ongoing challenge of managing vast amounts of data, as integrating systems across agencies is essential for effective decision-making and service delivery"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-health-and-human-services-care-oversight",
+    "title": "Oversight of managed care and nursing home care at HHS",
+    "field_ref_markets": [
+      "sub_market.federal-health-and-human-services"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Agencies struggle to balance safeguarding vulnerable populations with oversight of managed care and with protecting nursing home care from fraud and abuse.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/hhs"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__hhs.txt",
+        "quote": "Agencies struggle to balance safeguarding vulnerable populations with enhancing oversight of managed care and protecting nursing home care from fraud and abuse."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__hhs.txt",
+        "quote": "[rd-335] ## Strengthening Care Oversight"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-homeland-security-component-silos",
+    "title": "DHS components working in isolation",
+    "field_ref_markets": [
+      "sub_market.federal-homeland-security"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "DHS components such as the Federal Emergency Management Agency (FEMA), Transportation Security Administration (TSA) and Customs and Border Protection (CBP) often work in isolation. This limits collaboration and information sharing and hampers coordinated responses.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/dhs"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__dhs.txt",
+        "quote": "Fragmented Operations Structures: Different DHS components (Federal Emergency Management Agency (FEMA), Transportation Security Administration (TSA), Customs and Border Protection (CBP), etc. often work in isolation, limiting collaboration and information sharing"
+      },
+      {
+        "supports": "effect on coordinated responses",
+        "file": "market__dhs.txt",
+        "quote": "which hampers efficiency and coordinated responses."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-homeland-security-critical-infrastructure-cyber",
+    "title": "Cyber threats to critical infrastructure (DHS)",
+    "field_ref_markets": [
+      "sub_market.federal-homeland-security"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Critical infrastructure has significant vulnerabilities to sophisticated cyber threats, which risks disruption of essential services and harm to national security.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/dhs"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__dhs.txt",
+        "quote": "Significant vulnerabilities exist in safeguarding critical infrastructure against sophisticated cyber threats, which risks disrupting essential services and undermining national security."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__dhs.txt",
+        "quote": "[rd-356] ## Secure Cyberspace and Critical Infrastructure"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-treasury-irs-tax-complexity",
+    "title": "Tax regulation complexity at the IRS",
+    "field_ref_markets": [
+      "sub_market.federal-treasury"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Complex tax regulations create inefficiencies and delays at the Internal Revenue Service (IRS), making it hard to raise taxpayer satisfaction while maintaining compliance.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/treasury"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__treasury.txt",
+        "quote": "The ongoing complexity of tax regulations creates inefficiencies and delays, making it difficult for the agency to improve taxpayer satisfaction while maintaining compliance."
+      },
+      {
+        "supports": "challenge block heading (names the IRS)",
+        "file": "market__treasury.txt",
+        "quote": "[rd-372] ## IRS Operational Hurdles and Taxpayer Impact - Internal Revenue Service (IRS)"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-treasury-ttb-cross-border-enforcement",
+    "title": "Cross-border alcohol and tobacco trade enforcement (TTB)",
+    "field_ref_markets": [
+      "sub_market.federal-treasury"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Intricate international regulations make it hard for the Alcohol and Tobacco Tax and Trade Bureau (TTB) to enforce U.S. laws in the global alcohol and tobacco trade, straining its enforcement.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/treasury"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__treasury.txt",
+        "quote": "The intricacy of international regulations creates a significant challenge in enforcing U.S. laws in the global alcohol and tobacco trade, severely straining the agency’s enforcement capabilities."
+      },
+      {
+        "supports": "challenge block heading (names the TTB)",
+        "file": "market__treasury.txt",
+        "quote": "[rd-373] ## Cross-border Enforcement - Alcohol and Tobacco Tax and Trade Bureau (TTB)"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-commerce-broadband-access",
+    "title": "Broadband access and grant administration at Commerce",
+    "field_ref_markets": [
+      "sub_market.federal-commerce"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Increasing access to broadband is a national challenge. The Department of Commerce navigates complex policymaking while administering broadband and digital equity grant programs.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/commerce-federal"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__commerce-federal.txt",
+        "quote": "Increasing access to broadband remains a critical national challenge as the agency navigates complex policymaking while effectively administering various broadband and digital equity grant programs."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__commerce-federal.txt",
+        "quote": "[rd-392] ## Broadband Expansion"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-commerce-cloud-migration",
+    "title": "Cloud migration at the Department of Commerce",
+    "field_ref_markets": [
+      "sub_market.federal-commerce"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Moving to cloud platforms involves migrating data from legacy to new systems and keeping the ability to retain data when cloud service contracts are terminated.",
+    "field_ref_services": [
+      "service.cloud-transformation"
+    ],
+    "field_source": [
+      "https://radiant.digital/market/commerce-federal",
+      "https://radiant.digital/service/cloud-transformation"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The challenge block is headed 'Cloud Migration', the same name as a capability on the Cloud Transformation service page; the market page itself does not state that Radiant Digital performs cloud migration for the DOC.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__commerce-federal.txt",
+        "quote": "The inherent challenges of moving to cloud platforms include migrating data from legacy to new systems and ensuring the ability to retain data when cloud service contracts are terminated."
+      },
+      {
+        "supports": "field_ref_services: service.cloud-transformation (market page names Cloud Migration)",
+        "file": "market__commerce-federal.txt",
+        "quote": "[rd-395] ## Cloud Migration"
+      },
+      {
+        "supports": "field_ref_services: service.cloud-transformation (service page names Cloud Migration)",
+        "file": "service__cloud-transformation.txt",
+        "quote": "Cloud Migration involves moving your existing digital assets, services, and applications to a cloud environment."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-interior-regulatory-complexity",
+    "title": "Regulations across Interior agencies",
+    "field_ref_markets": [
+      "sub_market.federal-interior"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Navigating differing regulations across agencies such as the National Park Service, Bureau of Land Management and U.S. Fish and Wildlife Service can lead to inefficiencies.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/interior"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__interior.txt",
+        "quote": "Navigating diverse regulations across multiple agencies like the National Park Service, Bureau of Land Management, and U.S. Fish and Wildlife Service can lead to inefficiencies."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__interior.txt",
+        "quote": "[rd-410] ## Regulatory Complexity"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.federal-interior-limited-data-analytics",
+    "title": "Limited data analytics across Interior agencies",
+    "field_ref_markets": [
+      "sub_market.federal-interior"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Limited access to advanced data analytics and digital tools hampers resource management, environmental monitoring and decision-making across the Interior's agencies.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/interior"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__interior.txt",
+        "quote": "Restricted Data Analytics: Limited access to advanced data analytics and digital tools hampers efforts to improve resource management, environmental monitoring, and decision-making processes across its diverse agencies."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.state-and-local-transportation-legacy-systems",
+    "title": "Legacy systems in transportation agencies",
+    "field_ref_markets": [
+      "sub_market.state-and-local-transportation"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Many transportation agencies rely on outdated legacy systems, which complicates the integration of new technologies. These systems often lack the flexibility and scalability for real-time data analytics, smart transportation technologies and advanced cybersecurity measures.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/transportation"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__transportation.txt",
+        "quote": "Many transportation agencies continue to rely on outdated legacy systems, which complicates the integration of new technologies and hinders overall efficiency."
+      },
+      {
+        "supports": "what the legacy systems lack",
+        "file": "market__transportation.txt",
+        "quote": "These systems often lack the flexibility and scalability needed to adapt to modern requirements, such as real-time data analytics, smart transportation technologies, and advanced cybersecurity measures."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.state-and-local-transportation-traffic-congestion",
+    "title": "Traffic congestion for transportation agencies",
+    "field_ref_markets": [
+      "sub_market.state-and-local-transportation"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Increasing vehicle ownership and urbanization have led to severe traffic congestion in many areas, with lost productivity, higher fuel consumption and increased emissions. Implementing intelligent transportation systems (ITS) needs significant investment and coordination across jurisdictions.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/transportation"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__transportation.txt",
+        "quote": "Increasing vehicle ownership and urbanization have led to severe traffic congestion in many areas, resulting in lost productivity, higher fuel consumption, and increased emissions."
+      },
+      {
+        "supports": "difficulty of implementing ITS",
+        "file": "market__transportation.txt",
+        "quote": "Advanced IT solutions, such as intelligent transportation systems (ITS) can optimize traffic flow. However, implementing these technologies can be challenging due to the need for significant investments and coordination across jurisdictions."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.state-and-local-children-and-families-interagency-collaboration",
+    "title": "Interagency collaboration in children and family services",
+    "field_ref_markets": [
+      "sub_market.state-and-local-children-and-families"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Coordination between state and local agencies is often hindered by incompatible IT systems and differing data standards. These barriers complicate the delivery of integrated services to children and families.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/children-families"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__children-families.txt",
+        "quote": "Effective coordination between state and local agencies is often hindered by incompatible IT systems and differing data standards."
+      },
+      {
+        "supports": "effect on service delivery",
+        "file": "market__children-families.txt",
+        "quote": "These barriers complicate efforts to deliver seamless and integrated services to children and families, affecting overall service quality and efficiency."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.state-and-local-children-and-families-outdated-it-systems",
+    "title": "Outdated IT systems in children and family agencies",
+    "field_ref_markets": [
+      "sub_market.state-and-local-children-and-families"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Many state and local agencies rely on outdated IT systems, which can be inefficient and prone to failure, and they need stronger cybersecurity measures. Budgetary constraints and the need for extensive staff training complicate modernization.",
+    "field_ref_services": [
+      "service.product-development-and-integration"
+    ],
+    "field_source": [
+      "https://radiant.digital/market/children-families",
+      "https://radiant.digital/service/product-development-and-integration"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The challenge block is headed 'Obstacles in System Modernization', and 'System Modernization' is a capability named on the Product Development and Integration service page; the market page itself names no Radiant Digital service.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__children-families.txt",
+        "quote": "Many state and local agencies rely on outdated IT systems, which can be inefficient and prone to failure. They also need to enhance their cybersecurity measures."
+      },
+      {
+        "supports": "what complicates modernization",
+        "file": "market__children-families.txt",
+        "quote": "Modernizing these systems is often complicated by budgetary constraints and the need for extensive staff training, further impeding progress."
+      },
+      {
+        "supports": "field_ref_services: service.product-development-and-integration (market page names System Modernization)",
+        "file": "market__children-families.txt",
+        "quote": "[rd-468] ## Obstacles in System Modernization"
+      },
+      {
+        "supports": "field_ref_services: service.product-development-and-integration (service page names System Modernization)",
+        "file": "service__product-development-and-integration.txt",
+        "quote": "With System Modernization, we upgrade outdated systems to be compatible with modern technologies, improving performance and security."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.state-and-local-commerce-outdated-technology",
+    "title": "Outdated technology in state and local commerce agencies",
+    "field_ref_markets": [
+      "sub_market.state-and-local-commerce"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Many state and local commerce agencies rely on outdated technology, which brings inefficiencies and security risks. Moving to modern IT systems can be challenging without adequate support.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/commerce"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__commerce.txt",
+        "quote": "Many state and local commerce agencies rely on outdated technology, resulting in inefficiencies and security risks. Transitioning to modern IT systems can be challenging without adequate support."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__commerce.txt",
+        "quote": "[rd-429] ## Legacy Systems and Outdated Technology"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.state-and-local-commerce-resistance-to-change",
+    "title": "Staff resistance to IT change in commerce agencies",
+    "field_ref_markets": [
+      "sub_market.state-and-local-commerce"
+    ],
+    "field_ref_industry": [
+      "industry.public-sector"
+    ],
+    "field_problem_statement": "Comfort with legacy systems and fears about job security hinder IT adoption in state and local commerce agencies.",
+    "field_ref_services": [
+      "service.organizational-transformation"
+    ],
+    "field_source": [
+      "https://radiant.digital/market/commerce",
+      "https://radiant.digital/service/organizational-transformation"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The challenge block names 'change management' in lower case, matching the 'Change Management' capability on the Organizational Transformation service page; the market page does not name the service itself.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__commerce.txt",
+        "quote": "Resistance to Change: Comfort with legacy systems and fears about job security hinder IT adoption."
+      },
+      {
+        "supports": "field_ref_services: service.organizational-transformation (market page names change management)",
+        "file": "market__commerce.txt",
+        "quote": "Effective change management and training are essential."
+      },
+      {
+        "supports": "field_ref_services: service.organizational-transformation (service page names Change Management)",
+        "file": "service__organizational-transformation.txt",
+        "quote": "Change Management is crucial for ensuring that new initiatives are adopted smoothly and effectively across your organization."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.education-school-systems-digital-divide",
+    "title": "Digital divide among school students",
+    "field_ref_markets": [
+      "sub_market.education-school-systems"
+    ],
+    "field_ref_industry": [
+      "industry.education"
+    ],
+    "field_problem_statement": "Many students, particularly in rural or economically disadvantaged areas, lack the devices and internet connectivity needed for learning, which widens the digital and educational gap.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/school-systems"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__school-systems.txt",
+        "quote": "Many students, particularly those in rural or economically disadvantaged areas, lack access to the necessary devices and internet connectivity for effective learning, widening the digital and educational gap."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__school-systems.txt",
+        "quote": "[rd-483] ## Digital Divide"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.education-school-systems-teacher-shortages",
+    "title": "Teacher shortages in school systems",
+    "field_ref_markets": [
+      "sub_market.education-school-systems"
+    ],
+    "field_ref_industry": [
+      "industry.education"
+    ],
+    "field_problem_statement": "Teacher shortages are widespread, particularly in STEM, special education and bilingual education, and place additional strain on schools in meeting academic needs and student diversity.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/school-systems"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__school-systems.txt",
+        "quote": "There are widespread shortages of teachers, particularly in critical areas such as STEM, special education, and bilingual education, placing additional strain on schools to meet academic needs and student diversity."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__school-systems.txt",
+        "quote": "[rd-484] ## Teacher Shortages"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.education-universities-legacy-systems",
+    "title": "Legacy systems in universities",
+    "field_ref_markets": [
+      "sub_market.education-universities"
+    ],
+    "field_ref_industry": [
+      "industry.education"
+    ],
+    "field_problem_statement": "Many educational institutions carry legacy systems that do not keep pace with digital demands. Outdated technology limits the efficiency of administrative operations and holds back the introduction of new learning tools.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/universities"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__universities.txt",
+        "quote": "Many educational institutions are burdened with legacy systems that fail to keep pace with evolving digital demands."
+      },
+      {
+        "supports": "effect of outdated technology",
+        "file": "market__universities.txt",
+        "quote": "Outdated technology not only limits the efficiency of administrative operations but also stifles the introduction of innovative learning tools, leading to a suboptimal educational experience."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__universities.txt",
+        "quote": "[rd-502] ## Obsolete Technology"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.education-universities-system-integration",
+    "title": "Lack of integration between university platforms",
+    "field_ref_markets": [
+      "sub_market.education-universities"
+    ],
+    "field_ref_industry": [
+      "industry.education"
+    ],
+    "field_problem_statement": "Learning management systems (LMS), student information systems (SIS) and administrative tools are not integrated, which fragments operations, disrupts data flow and gives educators and students inconsistent experiences across systems.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/universities"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page names RPA (also a capability on the Product Development and Integration service page) only for automating routine tasks, so no service is referenced for this integration problem.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__universities.txt",
+        "quote": "A lack of integration between various platforms, including learning management systems (LMS), student information systems (SIS), and administrative tools, creates fragmented operations."
+      },
+      {
+        "supports": "effect of the fragmentation",
+        "file": "market__universities.txt",
+        "quote": "This fragmentation disrupts data flow and results in inconsistent user experiences, making it challenging for educators and students to navigate seamlessly across different systems."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-information-and-communication-technology-legacy-systems",
+    "title": "Legacy systems and technical expertise gaps in ICT",
+    "field_ref_markets": [
+      "sub_market.commercial-information-and-communication-technology"
+    ],
+    "field_ref_industry": [
+      "industry.technology-media-and-telecom"
+    ],
+    "field_problem_statement": "Legacy systems and a lack of technical expertise can slow progress. Companies reliant on outdated software may find it difficult to integrate modern solutions, and resistance to technologies like AI or blockchain holds back innovation.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/information-communication-technology"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__information-communication-technology.txt",
+        "quote": "Legacy systems and lack of technical expertise can slow progress. Companies reliant on outdated software may find it difficult to integrate modern solutions, while resistance to new technologies like AI or blockchain stifles innovation."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-information-and-communication-technology-siloed-departments",
+    "title": "Siloed departments in ICT projects",
+    "field_ref_markets": [
+      "sub_market.commercial-information-and-communication-technology"
+    ],
+    "field_ref_industry": [
+      "industry.technology-media-and-telecom"
+    ],
+    "field_problem_statement": "Ineffective communication and siloed departments often hinder collaboration in ICT projects. Without alignment between IT and business units, a cloud platform implementation may face delays from misaligned goals and unclear roles.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/information-communication-technology"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__information-communication-technology.txt",
+        "quote": "Ineffective communication and siloed departments often hinder collaboration in ICT projects. For example, without alignment between IT and business units, a cloud platform implementation may face delays due to misaligned goals and unclear roles."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-financial-legacy-systems",
+    "title": "Legacy systems in financial institutions",
+    "field_ref_markets": [
+      "sub_market.commercial-financial"
+    ],
+    "field_ref_industry": [
+      "industry.financial-services"
+    ],
+    "field_problem_statement": "Financial institutions face operational inefficiencies due to outdated legacy systems, which lead to manual workloads, errors and delays.",
+    "field_ref_services": [
+      "service.cloud-transformation"
+    ],
+    "field_source": [
+      "https://radiant.digital/market/financial",
+      "https://radiant.digital/service/cloud-transformation"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The challenge block names 'cloud computing' in lower case, matching the 'Cloud Computing' capability on the Cloud Transformation service page; the market page does not name the service itself.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__financial.txt",
+        "quote": "Financial institutions face operational inefficiencies due to outdated legacy systems, leading to manual workloads, errors, and delays."
+      },
+      {
+        "supports": "field_ref_services: service.cloud-transformation (market page names cloud computing)",
+        "file": "market__financial.txt",
+        "quote": "Modernizing IT infrastructure, including adopting cloud computing, is essential to streamline operations and enhance efficiency."
+      },
+      {
+        "supports": "field_ref_services: service.cloud-transformation (service page names Cloud Computing)",
+        "file": "service__cloud-transformation.txt",
+        "quote": "Cloud Computing allows businesses to leverage vast computing resources on-demand, enabling rapid scaling and innovation."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-financial-data-security",
+    "title": "Sensitive data security in financial institutions",
+    "field_ref_markets": [
+      "sub_market.commercial-financial"
+    ],
+    "field_ref_industry": [
+      "industry.financial-services"
+    ],
+    "field_problem_statement": "Managing vast amounts of sensitive data presents significant risks for financial institutions. Rising costs of data breaches threaten the sector's capabilities and competitiveness.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/financial"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page states an average data breach cost figure for 2023 without naming a source; the figure is left out of the problem statement.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__financial.txt",
+        "quote": "Managing vast amounts of sensitive data presents significant risks."
+      },
+      {
+        "supports": "rising costs of data breaches",
+        "file": "market__financial.txt",
+        "quote": "The rising costs of data breaches reaching an average of $4.45 million in 2023 pose serious threats to the financial sector’s capabilities and competitiveness."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__financial.txt",
+        "quote": "[rd-264] ## Ensure Data Security"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-health-legacy-medical-devices",
+    "title": "Legacy medical devices in healthcare organizations",
+    "field_ref_markets": [
+      "sub_market.commercial-health"
+    ],
+    "field_ref_industry": [
+      "industry.health"
+    ],
+    "field_problem_statement": "Many healthcare organizations still depend on legacy medical devices, a reliance that creates vulnerabilities to cyber threats.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/health"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__health.txt",
+        "quote": "Many healthcare organizations still depend on legacy medical devices, and this reliance creates vulnerabilities to cyber threats."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__health.txt",
+        "quote": "[rd-279] ## Outdated Technology"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-health-ehr-interoperability",
+    "title": "Incompatible electronic health record systems",
+    "field_ref_markets": [
+      "sub_market.commercial-health"
+    ],
+    "field_ref_industry": [
+      "industry.health"
+    ],
+    "field_problem_statement": "Many electronic health record (EHR) systems are incompatible, which complicates data sharing and care coordination.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/health"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__health.txt",
+        "quote": "Interoperability Issues and Cybersecurity Risks: Many electronic health record (EHR) systems are incompatible, complicating data sharing and care coordination."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-oil-and-gas-legacy-systems",
+    "title": "Legacy systems in oil and gas",
+    "field_ref_markets": [
+      "sub_market.commercial-oil-and-gas"
+    ],
+    "field_ref_industry": [
+      "industry.energy-oil-and-gas"
+    ],
+    "field_problem_statement": "Reliance on outdated systems makes it difficult to adopt new technologies, creates operational inefficiencies and raises the risk of costly downtime during integration.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/oil-gas"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__oil-gas.txt",
+        "quote": "The reliance on outdated systems makes it difficult to adopt new technologies, creating operational inefficiencies and increasing the risk of costly downtime during integration."
+      },
+      {
+        "supports": "challenge block heading",
+        "file": "market__oil-gas.txt",
+        "quote": "[rd-298] ## Digital Transformation & Legacy Systems"
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-oil-and-gas-workforce-skills",
+    "title": "Workforce skills and collaboration in oil and gas",
+    "field_ref_markets": [
+      "sub_market.commercial-oil-and-gas"
+    ],
+    "field_ref_industry": [
+      "industry.energy-oil-and-gas"
+    ],
+    "field_problem_statement": "The oil and gas industry needs to develop a skilled workforce able to operate in a rapidly changing and technologically advanced landscape. Siloed organizations and a lack of cross-functional collaboration are a significant barrier.",
+    "field_ref_services": [
+      "service.organizational-transformation"
+    ],
+    "field_source": [
+      "https://radiant.digital/market/oil-gas",
+      "https://radiant.digital/service/organizational-transformation"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The challenge block is labelled 'Training and Development', the same name as a capability on the Organizational Transformation service page; the market page does not name the service itself.",
+    "_evidence": [
+      {
+        "supports": "problem statement (also: market page names Training and Development, for field_ref_services: service.organizational-transformation)",
+        "file": "market__oil-gas.txt",
+        "quote": "Training and Development: The industry is grappling with the need to develop a skilled workforce capable of operating in a rapidly changing and technologically advanced landscape."
+      },
+      {
+        "supports": "silos and lack of cross-functional collaboration",
+        "file": "market__oil-gas.txt",
+        "quote": "Siloed organizations and a lack of cross-functional collaboration to improve decision-making and innovation is a significant barrier."
+      },
+      {
+        "supports": "field_ref_services: service.organizational-transformation (service page names Training and Development)",
+        "file": "service__organizational-transformation.txt",
+        "quote": "Ongoing Training and Development are essential for keeping your team’s skills sharp and aligned with industry trends."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-entertainment-ux-deprioritized",
+    "title": "User experience design deprioritized in entertainment",
+    "field_ref_markets": [
+      "sub_market.commercial-entertainment"
+    ],
+    "field_ref_industry": [
+      "industry.entertainment-and-hospitality"
+    ],
+    "field_problem_statement": "In fast-moving markets, user experience design sometimes takes a backseat to priorities such as feature development. This can lead to unpolished, difficult-to-use interfaces that alienate audiences.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/entertainment"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The page names 'UX research', which is close to but not the same as the 'CX/UX Research' capability on the Digital Strategy and Experience service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__entertainment.txt",
+        "quote": "User Experience Design Often Deprioritized: In fast-moving markets, user experience design sometimes takes a backseat to other priorities like feature development."
+      },
+      {
+        "supports": "effect on interfaces and audiences",
+        "file": "market__entertainment.txt",
+        "quote": "This can lead to unpolished, difficult-to-use interfaces, alienating audiences who expect frictionless interaction with content."
+      }
+    ]
+  },
+  {
+    "field_ccr_key": "use_case.commercial-entertainment-fragmented-application-stacks",
+    "title": "Fragmented application stacks in entertainment",
+    "field_ref_markets": [
+      "sub_market.commercial-entertainment"
+    ],
+    "field_ref_industry": [
+      "industry.entertainment-and-hospitality"
+    ],
+    "field_problem_statement": "The entertainment industry involves complex processes such as content production, distribution and licensing. Each segment often requires its own applications and technical stacks, creating a fragmented ecosystem that is difficult to optimize for user experience.",
+    "field_ref_services": null,
+    "field_source": [
+      "https://radiant.digital/market/entertainment"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. No capability named in this challenge block shares an exact name with a capability on a service page, so no service is referenced.",
+    "_evidence": [
+      {
+        "supports": "problem statement",
+        "file": "market__entertainment.txt",
+        "quote": "Complex and Industry-Specific Processes: The entertainment industry involves complex processes such as content production, distribution, and licensing."
+      },
+      {
+        "supports": "fragmented ecosystem",
+        "file": "market__entertainment.txt",
+        "quote": "Each segment often requires its own set of applications and technical stacks, creating a fragmented ecosystem that's difficult to optimize for user experience."
+      }
+    ]
+  }
+]

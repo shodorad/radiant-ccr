@@ -1,0 +1,88 @@
+[
+  {
+    "field_ccr_key": "skill.radiant-digital-home",
+    "title": "radiant-digital-home",
+    "field_skill_description": "Use when someone asks to write, generate, refresh or publish the radiant.digital home page from the CCR.",
+    "field_skill_body": "# radiant-digital-home\n\nWrite the radiant.digital home page from the facts in the Radiant CCR and publish it to the website CMS. You write the copy; the CCR supplies the facts and the rules. Use only what the CCR returns in this conversation.\n\n## Ground rules\n\n- Do not use the open web, files, memory of any earlier page, or any design or mockup. If the user pastes page copy, do not use it.\n- Every sentence you write must rest on a record in the context bundle. If no record states a fact, the fact is not on the page.\n- The publish server looks up every record you cite in the CCR and refuses a page that cites a record it cannot find, cites the wrong kind of record for a field, or changes a copied value.\n\n## Steps\n\n1. The assembly is `home_page.radiant-digital`, the channel is `corporate-website` and the use is `public`. Do not ask the user for them.\n2. Call `ccr_get_context_bundle` with `assembly_key`, `channel` and `use` set to those values.\n3. If the bundle's `status` is `error`, stop and tell the user which record failed and why. Do not substitute other content.\n4. Read `excluded`. Each entry is a record the page may not use, with the test it failed: `state` means it is not approved, `channel` or `use` that it is not allowed here. An excluded record no longer appears among the assembly's references. Note the section it belongs to; you report these at the end.\n5. Call `ccr_list_claims` with `subject_key` set to `organization.radiant-digital`, and the same `channel` and `use`. State no figure that is not in an approved claim. If the assembly's featured claim is excluded (an `f_claim` under `excluded`, referenced by the assembly), leave the statistic out.\n6. Call `ccr_get_generation_rules` with `scope_key` set to `organization.radiant-digital`, and the same `channel` and `use`. Together with the bundle's `generation` section this gives you the brand voice, the channel spec and every guardrail for this channel.\n7. Call `site_get_home_page_model` for the fields and character limits the website CMS expects.\n8. Read the render recipe in `generation.render_recipe`: its instructions, then its sections. Each section line reads `field | what to write | which kinds of record may feed it`.\n9. Write the page, one recipe line at a time.\n   - A generated field: write it new, from the records its line names, in the brand voice. Put every record you drew on in its `sources`, with the revision. The revision of a record is its `revision_id`.\n   - A copied field: copy the record's value exactly, and keep the assembly's order.\n   - A market's `segments` are the sub-market records (`d_sub_market`) whose `ref_market` is that market, in the order of the assembly's `ref_sub_markets`.\n   - A use case names its sub-market in `ref_markets`. Its `market` on the page is the title of that sub-market's `ref_market` (Federal for a Defense use case).\n   - Send `recipe` (the recipe's key and revision) and `section_order` (the body sections in the order the recipe lists them).\n   - Send `generated_by.model` with the name of the model you are.\n10. Check what you wrote against each guardrail and the brand voice's style rules, and count the characters of each line against its limit. Then call `site_check_home_page` with the page: it runs every check the publish runs and writes nothing. Fix what it lists.\n11. Call `site_publish_home_page` with the page. If it answers `refused`, fix exactly the problems it lists and call it again. Never remove a citation to get past a check: if a line cannot be written from its records, leave the section out and list it under `omitted`.\n12. Call `ccr_log_rendition` with these arguments: `assembly_key`; `records_used` (`meta.records_used` from the bundle); `skill_key` (`skill.radiant-digital-home`) and `skill_version` (`generation.skill.version`); `recipe_key` and `recipe_version` (the recipe's `fields.recipe_version`); `channel` and `use`; `model` (the name of the model you are) and `provider` (the application you are running in); `prompt_hash` (the `page_hash` the publish returned); `guardrail_results` (exactly as the publish returned them); `output_location` (the page URL).\n13. Tell the user: the page URL and the review URL; the rendition ID; each section you left out and why; every guardrail result that is not \"passed\"; and each fact you wanted for a line that no record states.\n",
+    "field_ref_render_recipe": "render_recipe.radiant-digital-home",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_channel_spec": "channel_spec.radiant-digital-page",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity",
+      "guardrail.web-statistics-link-to-source"
+    ],
+    "field_required_tools": [
+      "ccr_get_context_bundle",
+      "ccr_list_claims",
+      "ccr_get_generation_rules",
+      "ccr_log_rendition"
+    ],
+    "field_skill_version": "0.2.0",
+    "field_user_roles": [
+      "ccr_generator",
+      "ccr_rendering_service"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Approved locally for the demo only (homepage/README.md). Drafted from the spec and from the 1 Dec 2026 review; the brand and channel owners have not approved it. Version 0.2.0 (2 Dec 2026): the copy is generated from fact records and every line cites them; 0.1.0 copied stored messages. Steps 7 and 11 call the website CMS publish tools, which are a separate MCP server (demo-bridge/site)."
+  },
+  {
+    "field_ccr_key": "skill.radiant-digital-home-markets-first",
+    "title": "radiant-digital-home-markets-first",
+    "field_skill_description": "Use when someone asks for the markets-first version of the radiant.digital home page: the same CCR facts as radiant-digital-home, written to a second recipe with a different section order.",
+    "field_skill_body": "# radiant-digital-home-markets-first\n\nWrite the radiant.digital home page from the facts in the Radiant CCR and publish it to the website CMS. You write the copy; the CCR supplies the facts and the rules. Use only what the CCR returns in this conversation.\n\n## Ground rules\n\n- Do not use the open web, files, memory of any earlier page, or any design or mockup. If the user pastes page copy, do not use it.\n- Every sentence you write must rest on a record in the context bundle. If no record states a fact, the fact is not on the page.\n- The publish server looks up every record you cite in the CCR and refuses a page that cites a record it cannot find, cites the wrong kind of record for a field, or changes a copied value.\n\n## Steps\n\n1. The assembly is `home_page.radiant-digital`, the channel is `corporate-website` and the use is `public`. Do not ask the user for them. The render recipe is `render_recipe.radiant-digital-home-markets-first`.\n2. Call `ccr_get_context_bundle` with `assembly_key`, `channel` and `use` set to those values, and `recipe_key` set to `render_recipe.radiant-digital-home-markets-first`.\n3. If the bundle's `status` is `error`, stop and tell the user which record failed and why. Do not substitute other content.\n4. Read `excluded`. Each entry is a record the page may not use, with the test it failed: `state` means it is not approved, `channel` or `use` that it is not allowed here. An excluded record no longer appears among the assembly's references. Note the section it belongs to; you report these at the end.\n5. Call `ccr_list_claims` with `subject_key` set to `organization.radiant-digital`, and the same `channel` and `use`. State no figure that is not in an approved claim. If the assembly's featured claim is excluded (an `f_claim` under `excluded`, referenced by the assembly), leave the statistic out.\n6. Call `ccr_get_generation_rules` with `scope_key` set to `organization.radiant-digital`, and the same `channel` and `use`. Together with the bundle's `generation` section this gives you the brand voice, the channel spec and every guardrail for this channel.\n7. Call `site_get_home_page_model` for the fields and character limits the website CMS expects.\n8. Read the render recipe in `generation.render_recipe`: its instructions, then its sections. Each section line reads `field | what to write | which kinds of record may feed it`.\n9. Write the page, one recipe line at a time.\n   - A generated field: write it new, from the records its line names, in the brand voice. Put every record you drew on in its `sources`, with the revision. The revision of a record is its `revision_id`.\n   - A copied field: copy the record's value exactly, and keep the assembly's order.\n   - A market's `segments` are the sub-market records (`d_sub_market`) whose `ref_market` is that market, in the order of the assembly's `ref_sub_markets`.\n   - A use case names its sub-market in `ref_markets`. Its `market` on the page is the title of that sub-market's `ref_market` (Federal for a Defense use case).\n   - Send `recipe` (the recipe's key and revision) and `section_order` (the body sections in the order the recipe lists them).\n   - Send `generated_by.model` with the name of the model you are.\n10. Check what you wrote against each guardrail and the brand voice's style rules, and count the characters of each line against its limit. Then call `site_check_home_page` with the page: it runs every check the publish runs and writes nothing. Fix what it lists.\n11. Call `site_publish_home_page` with the page. If it answers `refused`, fix exactly the problems it lists and call it again. Never remove a citation to get past a check: if a line cannot be written from its records, leave the section out and list it under `omitted`.\n12. Call `ccr_log_rendition` with these arguments: `assembly_key`; `records_used` (`meta.records_used` from the bundle); `skill_key` (`skill.radiant-digital-home-markets-first`) and `skill_version` (`generation.skill.version`); `recipe_key` and `recipe_version` (the recipe's `fields.recipe_version`); `channel` and `use`; `model` (the name of the model you are) and `provider` (the application you are running in); `prompt_hash` (the `page_hash` the publish returned); `guardrail_results` (exactly as the publish returned them); `output_location` (the page URL).\n13. Tell the user: the page URL and the review URL; the rendition ID; each section you left out and why; every guardrail result that is not \"passed\"; and each fact you wanted for a line that no record states.\n",
+    "field_ref_render_recipe": "render_recipe.radiant-digital-home-markets-first",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_channel_spec": "channel_spec.radiant-digital-page",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity",
+      "guardrail.web-statistics-link-to-source"
+    ],
+    "field_required_tools": [
+      "ccr_get_context_bundle",
+      "ccr_list_claims",
+      "ccr_get_generation_rules",
+      "ccr_log_rendition"
+    ],
+    "field_skill_version": "0.1.0",
+    "field_user_roles": [
+      "ccr_generator",
+      "ccr_rendering_service"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Approved locally for the demo only (homepage/README.md). Drafted from the spec and from the 1 Dec 2026 review; the brand and channel owners have not approved it. Added 2 Dec 2026 with the markets-first recipe: the second home page promised on 1 Dec, from the same facts."
+  }
+]

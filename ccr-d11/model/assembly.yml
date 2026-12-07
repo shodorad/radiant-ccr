@@ -33,6 +33,36 @@ bundles:
     rules:
       - { type: min_count, fields: [field_ref_claims], count: 3 }
 
+  # Not in spec 10.1. Added 30 Nov 2026 for the radiant.digital home page
+  # (docs/build-notes.md, departure 15). a_company_overview cannot carry the
+  # page: it has no leadership fields, it needs three claims, and its
+  # offerings field takes product lines only.
+  #
+  # Changed 2 Dec 2026 after the 1 Dec review: the page copy is generated
+  # from fact records, so stored wording is optional here. Messages and the
+  # positioning theme are no longer required on this bundle (the theme stays
+  # required on every other assembly). Sub-markets have their own ordered
+  # field (d_sub_market, departure 18).
+  a_home_page:
+    label: Home page
+    description: 'Source for a corporate website home page: offerings, markets and their segments, proof and leadership, in page order. Page copy is generated from these fact records.'
+    overrides:
+      field_ref_theme: { req: false, help: 'Optional on a home page. Fill it only when approved wording is to be reused on the page.' }
+    fields:
+      field_ref_org: { label: Organization, type: ref, target: [d_organization], req: true }
+      field_ref_messages: { label: Messages, type: ref, target: [f_message], card: unlimited, help: 'Optional. Approved wording to reuse as written. Leave empty when the page copy is generated from facts.' }
+      field_ref_featured_claim: { label: Featured claim, type: ref, target: [f_claim], help: 'The one proof statistic the page leads with.' }
+      field_ref_solutions: { label: Solutions, type: ref, target: [d_product_line, d_product, d_solution], card: unlimited, req: true, help: 'Product lines, products and solutions, in page order.' }
+      field_ref_services: { label: Services, type: ref, target: [d_service], card: unlimited, req: true, help: 'In page order.' }
+      field_ref_markets_featured: { label: Markets, type: ref, target: [d_market], card: unlimited, req: true, help: 'In page order.' }
+      field_ref_sub_markets: { label: Sub-markets, type: ref, target: [d_sub_market], card: unlimited, help: 'The sub-markets to show under their markets, in page order.' }
+      field_ref_executives: { label: Executive leaders, type: ref, target: [d_person], card: unlimited, help: 'In page order.' }
+      field_ref_senior_leaders: { label: Senior and business leaders, type: ref, target: [d_person], card: unlimited, help: 'In page order.' }
+      field_ref_practice_leaders: { label: Practice leaders, type: ref, target: [d_person], card: unlimited, help: 'In page order.' }
+      field_ref_client_refs: { label: Client references, type: ref, target: [f_client_reference], card: unlimited, ref_filter: { field: field_reference_permission, values: [logo_display] }, help: 'Client references with logo display permission.' }
+      field_ref_use_cases: { label: Use cases, type: ref, target: [d_use_case], card: unlimited }
+      field_ref_locations: { label: Locations, type: ref, target: [d_location], card: unlimited }
+
   a_product_line_overview:
     label: Product line overview
     description: 'Source for the Tracklynk.ai and Cockpit.ai product line pages and deck sections.'

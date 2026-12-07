@@ -1,0 +1,22 @@
+uuid: cd01f5d6-f539-4ab9-9c86-9911094c89e2
+langcode: en
+status: true
+dependencies: {  }
+id: ccr_facts_write
+name: 'ccr:facts:write'
+description: 'Change facts through ccr_propose_fact_update and ccr_apply_fact_update, with a source, and approve the change.'
+grant_types:
+  authorization_code:
+    status: true
+    description: ''
+  client_credentials:
+    status: true
+    description: ''
+  refresh_token:
+    status: true
+    description: ''
+umbrella: false
+parent: null
+granularity_id: role
+granularity_configuration:
+  role: ccr_fact_editor

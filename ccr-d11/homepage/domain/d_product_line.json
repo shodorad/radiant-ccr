@@ -1,0 +1,87 @@
+[
+  {
+    "field_ccr_key": "product_line.tracklynk-ai",
+    "title": "Tracklynk.ai",
+    "field_name_status": "working",
+    "field_definition": "AI product line from Tracklynk. Tracklynk provides industrial IoT hardware and software for real-time personnel and asset tracking in harsh industrial environments, for industries such as oil and gas.",
+    "field_domain": [
+      "tracklynk.ai"
+    ],
+    "field_ref_markets": [
+      "market.consumer"
+    ],
+    "field_owning_org": "organization.tracklynk",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). No owner or SME has verified it. First sentence is the spec's definition. The second restates what radiant.digital/product/tracklynk (27 Jul 2026) says about Tracklynk; the page does not use the name \"Tracklynk.ai\", so the Tracklynk product owner must confirm it describes this product line. Lifecycle stage \"pilot\" is assumed; it is required and no source states it. Seed note: Working name; naming contest running (spec 2).",
+    "field_lifecycle_stage": "pilot",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_source": [
+      "https://radiant.digital/product/tracklynk"
+    ],
+    "_evidence": [
+      {
+        "supports": "industrial IoT hardware and software",
+        "file": "product__tracklynk.txt",
+        "quote": "Tracklynk is a leader in industrial IoT innovation, offering reliable end-to-end hardware and software solutions for industries with harsh environments"
+      },
+      {
+        "supports": "real-time personnel and asset tracking",
+        "file": "product__tracklynk.txt",
+        "quote": "real-time personnel and asset-tracking solutions"
+      },
+      {
+        "supports": "oil and gas",
+        "file": "product__tracklynk.txt",
+        "quote": "designed for industries such as oil and gas"
+      }
+    ],
+    "field_name_history": null,
+    "field_ref_platform": null
+  },
+  {
+    "field_ccr_key": "product_line.cockpit-ai",
+    "title": "Cockpit.ai",
+    "field_name_status": "working",
+    "field_definition": "Conversational experience on the Radiant Ultra platform that brings insights and action to users by connecting data sources through semantic integration.",
+    "field_domain": null,
+    "field_ref_markets": [
+      "market.federal",
+      "market.state-and-local",
+      "market.commercial",
+      "market.education",
+      "market.international"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). No owner or SME has verified it. Name and definition are the spec's; the Cockpit.ai product owner verifies. No public source read describes Cockpit.ai, so it has no features, use cases or personas on record. Lifecycle stage \"pilot\" is assumed. Seed note: Working name (also called Insights Factory and Radiant.ai); naming contest running.",
+    "field_lifecycle_stage": "pilot",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_source": null,
+    "_evidence": [],
+    "field_name_history": [
+      "Insights Factory",
+      "Radiant.ai"
+    ],
+    "field_ref_platform": "platform.radiant-ultra"
+  }
+]

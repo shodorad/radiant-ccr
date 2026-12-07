@@ -1,0 +1,107 @@
+[
+  {
+    "field_ccr_key": "home_page.radiant-digital",
+    "title": "Radiant Digital home page",
+    "field_intent": "The reader understands what Radiant Digital does, sees its solutions, services, markets and leaders, and knows how to start a conversation.",
+    "field_ref_personas": [
+      "persona.enterprise-and-agency-technology-leader"
+    ],
+    "field_ref_markets": [
+      "market.federal",
+      "market.state-and-local",
+      "market.education",
+      "market.commercial"
+    ],
+    "field_ref_theme": null,
+    "field_ref_org": "organization.radiant-digital",
+    "field_ref_messages": null,
+    "field_ref_featured_claim": "claim.telecom-service-capacity",
+    "field_ref_solutions": [
+      "product_line.tracklynk-ai",
+      "product_line.cockpit-ai",
+      "solution.ai-governance",
+      "product.tracklynk-lite",
+      "solution.rain"
+    ],
+    "field_ref_services": [
+      "service.digital-strategy-and-experience",
+      "service.product-development-and-integration",
+      "service.cloud-transformation",
+      "service.analytics-data-science",
+      "service.organizational-transformation",
+      "service.skilled-workforce-solutions"
+    ],
+    "field_ref_markets_featured": [
+      "market.federal",
+      "market.state-and-local",
+      "market.education",
+      "market.commercial"
+    ],
+    "field_ref_sub_markets": [
+      "sub_market.federal-defense",
+      "sub_market.federal-health-and-human-services",
+      "sub_market.federal-homeland-security",
+      "sub_market.federal-treasury",
+      "sub_market.federal-commerce",
+      "sub_market.federal-interior",
+      "sub_market.state-and-local-transportation",
+      "sub_market.state-and-local-children-and-families",
+      "sub_market.state-and-local-commerce",
+      "sub_market.education-school-systems",
+      "sub_market.education-universities",
+      "sub_market.commercial-information-and-communication-technology",
+      "sub_market.commercial-financial",
+      "sub_market.commercial-health",
+      "sub_market.commercial-oil-and-gas",
+      "sub_market.commercial-entertainment"
+    ],
+    "field_ref_executives": [
+      "person.shankar-rachakonda",
+      "person.sandeep-sawhney"
+    ],
+    "field_ref_senior_leaders": [
+      "person.balaram-dandu",
+      "person.srinivas-chamarthi",
+      "person.nari-vemuru",
+      "person.gil-tadmor",
+      "person.srinivas-punnamaraju",
+      "person.arun-srinivasan-thiruvengadam"
+    ],
+    "field_ref_practice_leaders": [
+      "person.praful-khare",
+      "person.lam-huynh",
+      "person.rama-kandarpa",
+      "person.elizabeth-a-holland",
+      "person.alek-nedelkovski"
+    ],
+    "field_ref_use_cases": [
+      "use_case.federal-defense-fragmented-data",
+      "use_case.federal-health-and-human-services-data-interoperability",
+      "use_case.federal-homeland-security-component-silos",
+      "use_case.state-and-local-transportation-legacy-systems",
+      "use_case.state-and-local-children-and-families-interagency-collaboration",
+      "use_case.state-and-local-commerce-outdated-technology",
+      "use_case.education-school-systems-digital-divide",
+      "use_case.education-universities-system-integration",
+      "use_case.commercial-financial-data-security",
+      "use_case.commercial-health-ehr-interoperability",
+      "use_case.commercial-oil-and-gas-workforce-skills",
+      "use_case.commercial-entertainment-fragmented-application-stacks"
+    ],
+    "field_ref_locations": [
+      "location.vienna-va-headquarters"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Reworked 2 Dec 2026 after the 1 Dec review: no stored messages and no theme; the page copy is generated from the fact records referenced here. The order of solutions, services, markets and leaders follows the designer's preview; the leaders are the people Lam asked for. Markets lists the four markets; Sub-markets lists the 16 sub-markets shown under them. No owner or SME has approved any of it."
+  }
+]

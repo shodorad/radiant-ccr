@@ -290,6 +290,7 @@ datasource_settings:
       selected:
         - a_case_study
         - a_company_overview
+        - a_home_page
         - a_product_line_overview
         - a_product_overview
         - a_service_overview
@@ -311,6 +312,7 @@ datasource_settings:
         - d_product_line
         - d_service
         - d_solution
+        - d_sub_market
         - d_use_case
         - f_claim
         - f_client_reference

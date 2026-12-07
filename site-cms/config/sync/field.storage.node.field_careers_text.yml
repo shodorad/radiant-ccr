@@ -1,0 +1,19 @@
+uuid: 324a9e3b-0aab-47b4-b8cd-e6af0a045215
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_careers_text
+field_name: field_careers_text
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

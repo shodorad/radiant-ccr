@@ -1,0 +1,24 @@
+uuid: bc50dbd7-04a1-4980-827c-0d8274cbc5fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_leaders
+    - node.type.home_page
+    - node.type.leader
+id: node.home_page.field_leaders
+field_name: field_leaders
+entity_type: node
+bundle: home_page
+label: Leaders
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      leader: leader
+field_type: entity_reference

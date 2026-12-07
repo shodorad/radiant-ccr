@@ -1,0 +1,122 @@
+[
+  {
+    "field_ccr_key": "render_recipe.radiant-digital-home",
+    "title": "radiant.digital home page",
+    "field_assembly_bundle": "a_home_page",
+    "field_ref_channel_spec": "channel_spec.radiant-digital-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity",
+      "guardrail.web-statistics-link-to-source"
+    ],
+    "field_sections": [
+      "meta_title | The organization's name, then what it is in a few words | d_organization",
+      "meta_description | What Radiant Digital does and for which markets, in one or two sentences | d_organization, d_market, d_sub_market, d_service",
+      "eyebrow | A short label for the kind of company this is, taken from the organization's definition | d_organization",
+      "headline | One sentence: what Radiant Digital does and for whom | d_organization, d_market, d_sub_market, d_service, d_product_line, d_solution, d_persona",
+      "summary_line | One line giving the number of markets, services and solutions the page lists | a_home_page",
+      "stat | The assembly's featured claim, copied: figure, statement, qualifier, source link. Left out when the claim is excluded | f_claim, f_metric",
+      "clients | Client names with logo display permission, copied. Left out when the assembly has none | f_client_reference, d_client",
+      "solutions.heading | What the listed solutions are, taken together | d_product_line, d_product, d_solution",
+      "solutions.text | One or two sentences: what kinds of solution are listed and what they work on | d_product_line, d_product, d_solution",
+      "solutions.items | Name copied. Summary: what it is and who or what it serves, from its own definition only | d_product_line, d_product, d_solution",
+      "enablers.line | A lead-in to the list of services, saying what they cover between them | d_service",
+      "enablers.items | Name copied. Summary: the capabilities the service covers, from its definition | d_service",
+      "markets.heading | Says how many markets and sub-markets there are, or names the markets | d_market, d_sub_market",
+      "markets.text | One or two sentences on who Radiant Digital serves across the markets | d_market, d_sub_market, d_organization",
+      "markets.items | Market name copied. Under each, as segments, the sub-markets whose market is that market: names copied, in assembly order | d_market, d_sub_market",
+      "use_cases.heading | Says the cards are problems its markets face, grouped by market | d_use_case, d_market, d_sub_market, a_home_page",
+      "use_cases.text | One sentence on the kinds of problem listed | d_use_case",
+      "use_cases.items | Name copied; market is the name of the market its sub-market belongs to. Summary: the problem, from the problem statement; promise no solution | d_use_case, d_market, d_sub_market",
+      "leadership.heading | Introduces the people who lead Radiant Digital; makes no claim about them | d_person, d_organization, a_home_page",
+      "leadership.text | One sentence: how many leaders are listed and in which groups | d_person, a_home_page",
+      "leadership.groups | Names and job titles copied, in three groups, in assembly order | d_person",
+      "careers.heading | An invitation to work at Radiant Digital, tied to what it does | d_organization, d_service",
+      "careers.text | One sentence on the kind of work, from the services and markets; state no open roles or benefits | d_organization, d_service, d_market, d_sub_market",
+      "closing | A call to action: invite the reader to start a conversation about a problem they have | d_organization, d_service, d_market, d_sub_market, d_use_case, d_persona",
+      "address | Headquarters street address, city and region, copied | d_location"
+    ],
+    "field_instructions": "WHAT THIS RECIPE DOES\nThe home page copy is written new on every run, from the fact records in the context bundle. Nothing on the page is stored wording. Each line of Sections reads: field | what to write | which kinds of record may feed it.\n\nGENERATED FIELDS (meta_title, meta_description, eyebrow, headline, summary_line, every heading, text and line, every summary, closing)\n1. Write the field from the kinds of record its line names, and only from records in the context bundle. State a fact only if a record states it.\n2. List every record you drew on in the field's sources, each with its revision. Do not list a record you did not use. A heading or lead-in cites the records whose facts it states; it need not cite every item of the list it introduces. A heading that states no fact from a record cites the assembly, where its line allows that.\n3. Write in the brand voice record: its archetype, its principles and its style rules. Use none of its prohibited vocabulary.\n4. No figure, percentage, multiplier, amount, ranking or comparison. The one place a statistic may appear is the stat block.\n5. A count (for example \"four markets\") must equal the number of items the page lists.\n6. Name no client. Name a person only in the leadership groups.\n7. Stay within the character limit the website CMS gives for the field. Write it shorter; never cut a sentence off.\n8. Do not reuse wording from an earlier version of the page, from a design, from the open web or from memory. Two runs from the same facts are expected to differ in wording and to agree on the facts.\n\nCOPIED FIELDS (names, job titles, sub-markets, the address, the statistic)\nCopy the value exactly as the record gives it. Keep the order the assembly gives.\n\nSECTION ORDER\nThe body sections appear in the order this recipe lists them. Send that order as section_order.\n\nWHAT IS LEFT OUT\nA value that starts with PLACEHOLDER, [MOCK] or [ASSUMED] is never published: for a solution, set its placeholder flag and send no summary. Leave out a section whose records are missing or listed under excluded, and report each omission with the reason the bundle gives. If a field cannot be written from its records, leave the section out and say which fact was missing. A gap is reported, never filled.\n\nTHE READER\nThe primary audience record (d_persona) says who the page is written for. Its goals and pains may shape the headline and the closing; cite it when they do.\n\nNAMES INSIDE A RECORD\nA name that an approved record's own text uses (a platform, a department, a programme) may be written as the record writes it, even when the named thing has no record of its own in the bundle. A department or sector named in a market, sub-market or use case record is a market, not a client.\n\nTRACKLYNK\nTracklynk.ai and Tracklynk Lite are described from their own records only.",
+    "field_review_required": true,
+    "field_recipe_version": "0.2.0",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Approved locally for the demo only (homepage/README.md). Drafted from the spec and from the 1 Dec 2026 review; the brand and channel owners have not approved it. Version 0.2.0 (2 Dec 2026) replaces 0.1.0, which told the rendering service to use stored message text verbatim. This is the page spec Lam asked for on 25 Nov and the generation rules he asked about on 1 Dec: per field, what to write and which records may feed it. Character limits stay with the website CMS."
+  },
+  {
+    "field_ccr_key": "render_recipe.radiant-digital-home-markets-first",
+    "title": "radiant.digital home page, markets first",
+    "field_assembly_bundle": "a_home_page",
+    "field_ref_channel_spec": "channel_spec.radiant-digital-page",
+    "field_ref_brand_voice": "brand_voice.radiant-digital",
+    "field_ref_guardrails": [
+      "guardrail.approved-claims-only",
+      "guardrail.prohibited-vocabulary",
+      "guardrail.client-naming",
+      "guardrail.brand-separation",
+      "guardrail.pricing-visibility",
+      "guardrail.federal-sensitivity",
+      "guardrail.web-statistics-link-to-source"
+    ],
+    "field_sections": [
+      "meta_title | The organization's name, then what it is in a few words | d_organization",
+      "meta_description | What Radiant Digital does and for which markets, in one or two sentences | d_organization, d_market, d_sub_market, d_service",
+      "eyebrow | A short label for the kind of company this is, taken from the organization's definition | d_organization",
+      "headline | One sentence that starts from who Radiant Digital serves, then says what it does for them | d_organization, d_market, d_sub_market, d_service, d_product_line, d_solution, d_persona",
+      "summary_line | One line giving the number of markets, services and solutions the page lists | a_home_page",
+      "stat | The assembly's featured claim, copied: figure, statement, qualifier, source link. Left out when the claim is excluded | f_claim, f_metric",
+      "clients | Client names with logo display permission, copied. Left out when the assembly has none | f_client_reference, d_client",
+      "markets.heading | Says how many markets and sub-markets there are, or names the markets | d_market, d_sub_market",
+      "markets.text | One or two sentences on who Radiant Digital serves across the markets | d_market, d_sub_market, d_organization",
+      "markets.items | Market name copied. Under each, as segments, the sub-markets whose market is that market: names copied, in assembly order | d_market, d_sub_market",
+      "use_cases.heading | Says the cards are problems its markets face, grouped by market | d_use_case, d_market, d_sub_market, a_home_page",
+      "use_cases.text | One sentence on the kinds of problem listed | d_use_case",
+      "use_cases.items | Name copied; market is the name of the market its sub-market belongs to. Summary: the problem, from the problem statement; promise no solution | d_use_case, d_market, d_sub_market",
+      "solutions.heading | What the listed solutions are, taken together | d_product_line, d_product, d_solution",
+      "solutions.text | One or two sentences: what kinds of solution are listed and what they work on | d_product_line, d_product, d_solution",
+      "solutions.items | Name copied. Summary: what it is and who or what it serves, from its own definition only | d_product_line, d_product, d_solution",
+      "enablers.line | A lead-in to the list of services, saying what they cover between them | d_service",
+      "enablers.items | Name copied. Summary: the capabilities the service covers, from its definition | d_service",
+      "leadership.heading | Introduces the people who lead Radiant Digital; makes no claim about them | d_person, d_organization, a_home_page",
+      "leadership.text | One sentence: how many leaders are listed and in which groups | d_person, a_home_page",
+      "leadership.groups | Names and job titles copied, in three groups, in assembly order | d_person",
+      "careers.heading | An invitation to work at Radiant Digital, tied to what it does | d_organization, d_service",
+      "careers.text | One sentence on the kind of work, from the services and markets; state no open roles or benefits | d_organization, d_service, d_market, d_sub_market",
+      "closing | A call to action: invite the reader to start a conversation about a problem they have | d_organization, d_service, d_market, d_sub_market, d_use_case, d_persona",
+      "address | Headquarters street address, city and region, copied | d_location"
+    ],
+    "field_instructions": "WHAT THIS RECIPE DOES\nThe home page copy is written new on every run, from the fact records in the context bundle. Nothing on the page is stored wording. Each line of Sections reads: field | what to write | which kinds of record may feed it.\n\nTHIS VARIANT\nThe page leads with the markets and the problems they face, then the solutions and services. A reader from an agency or an enterprise should find their own market before the offerings. The facts are the same as the standard home page recipe; the order and the headline rule differ.\n\nGENERATED FIELDS (meta_title, meta_description, eyebrow, headline, summary_line, every heading, text and line, every summary, closing)\n1. Write the field from the kinds of record its line names, and only from records in the context bundle. State a fact only if a record states it.\n2. List every record you drew on in the field's sources, each with its revision. Do not list a record you did not use. A heading or lead-in cites the records whose facts it states; it need not cite every item of the list it introduces. A heading that states no fact from a record cites the assembly, where its line allows that.\n3. Write in the brand voice record: its archetype, its principles and its style rules. Use none of its prohibited vocabulary.\n4. No figure, percentage, multiplier, amount, ranking or comparison. The one place a statistic may appear is the stat block.\n5. A count (for example \"four markets\") must equal the number of items the page lists.\n6. Name no client. Name a person only in the leadership groups.\n7. Stay within the character limit the website CMS gives for the field. Write it shorter; never cut a sentence off.\n8. Do not reuse wording from an earlier version of the page, from a design, from the open web or from memory. Two runs from the same facts are expected to differ in wording and to agree on the facts.\n\nCOPIED FIELDS (names, job titles, sub-markets, the address, the statistic)\nCopy the value exactly as the record gives it. Keep the order the assembly gives.\n\nSECTION ORDER\nThe body sections appear in the order this recipe lists them. Send that order as section_order.\n\nWHAT IS LEFT OUT\nA value that starts with PLACEHOLDER, [MOCK] or [ASSUMED] is never published: for a solution, set its placeholder flag and send no summary. Leave out a section whose records are missing or listed under excluded, and report each omission with the reason the bundle gives. If a field cannot be written from its records, leave the section out and say which fact was missing. A gap is reported, never filled.\n\nTHE READER\nThe primary audience record (d_persona) says who the page is written for. Its goals and pains may shape the headline and the closing; cite it when they do.\n\nNAMES INSIDE A RECORD\nA name that an approved record's own text uses (a platform, a department, a programme) may be written as the record writes it, even when the named thing has no record of its own in the bundle. A department or sector named in a market, sub-market or use case record is a market, not a client.\n\nTRACKLYNK\nTracklynk.ai and Tracklynk Lite are described from their own records only.",
+    "field_review_required": true,
+    "field_recipe_version": "0.1.0",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Approved locally for the demo only (homepage/README.md). Drafted from the spec and from the 1 Dec 2026 review; the brand and channel owners have not approved it. Added 2 Dec 2026: a second recipe over the same assembly and the same facts, with a different section order and headline rule, to show the page is generated from facts and rules, not copied from a design. Request it by passing recipe_key to ccr_get_context_bundle."
+  }
+]

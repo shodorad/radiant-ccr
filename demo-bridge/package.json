@@ -1,0 +1,26 @@
+{
+  "name": "ccr-demo-bridge",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Local stdio MCP servers for the home page demo: a pass-through to the ccr-d11 MCP, and a publisher for the website CMS that checks every page against the CCR before it writes.",
+  "type": "module",
+  "scripts": {
+    "ccr": "node ccr.mjs",
+    "site": "node site.mjs",
+    "test": "node --test",
+    "check": "node rehearse.mjs",
+    "evidence": "node evidence.mjs",
+    "trace": "node trace.mjs",
+    "compare": "node compare-runs.mjs",
+    "generate-page": "node generate-page.mjs",
+    "facts": "node facts.mjs",
+    "reset-site": "node reset-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  }
+}

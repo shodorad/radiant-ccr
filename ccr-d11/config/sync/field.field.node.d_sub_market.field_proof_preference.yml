@@ -1,0 +1,21 @@
+uuid: 3997dbf1-989a-4bd9-ba84-f33ec96963da
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_proof_preference
+    - node.type.d_sub_market
+  module:
+    - options
+id: node.d_sub_market.field_proof_preference
+field_name: field_proof_preference
+entity_type: node
+bundle: d_sub_market
+label: 'Preferred proof'
+description: 'Preferred proof.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

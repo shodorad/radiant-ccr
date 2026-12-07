@@ -1,0 +1,40 @@
+[
+  {
+    "field_ccr_key": "solution.ai-governance",
+    "title": "AI Governance",
+    "field_solution_type": "platform_solution",
+    "field_definition": "Platform solution that routes AI requests, checks them against guardrails, and records audit and cost data for each request.",
+    "field_lifecycle_stage": "pilot",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). No owner or SME has verified it. The only source for what AI Governance does is the designer's home page preview (30 Nov 2026); the definition restates that as a plain fact and is not its wording. Not in the spec and not on radiant.digital. A product owner must confirm it before any real use. Solution type and lifecycle stage are assumed; both are required and no source states them."
+  },
+  {
+    "field_ccr_key": "solution.rain",
+    "title": "RAIN",
+    "field_solution_type": "platform_solution",
+    "field_definition": "PLACEHOLDER. One-line description to come.",
+    "field_lifecycle_stage": "pilot",
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). No owner or SME has verified it. PLACEHOLDER: no source read states what RAIN is, so it has no definition and the page shows its name only. Solution type and lifecycle stage are assumed."
+  }
+]

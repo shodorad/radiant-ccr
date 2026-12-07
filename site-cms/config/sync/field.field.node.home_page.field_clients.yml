@@ -1,0 +1,19 @@
+uuid: 8b936cc4-6a31-4e93-962b-01f6c2e193d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_clients
+    - node.type.home_page
+id: node.home_page.field_clients
+field_name: field_clients
+entity_type: node
+bundle: home_page
+label: Clients
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

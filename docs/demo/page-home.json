@@ -1,0 +1,813 @@
+{
+  "ccr_key": "home_page.radiant-digital",
+  "ccr_revision": 1017,
+  "recipe": {
+    "ccr_key": "render_recipe.radiant-digital-home",
+    "ccr_revision": 1014
+  },
+  "section_order": [
+    "solutions",
+    "markets",
+    "use_cases",
+    "leadership",
+    "careers"
+  ],
+  "generated_by": {
+    "model": "claude-opus-5-5",
+    "client": "generate-page"
+  },
+  "meta_title": {
+    "text": "Radiant Digital: Autonomous Enterprise",
+    "sources": [
+      {
+        "ccr_key": "organization.radiant-digital",
+        "ccr_revision": 1011
+      },
+      {
+        "ccr_key": "message.autonomous-enterprise",
+        "ccr_revision": 990
+      }
+    ]
+  },
+  "meta_description": {
+    "text": "Radiant Digital moves customers toward the autonomous enterprise. It serves Federal, State and Local, Education and Commercial markets.",
+    "sources": [
+      {
+        "ccr_key": "organization.radiant-digital",
+        "ccr_revision": 1011
+      },
+      {
+        "ccr_key": "message.autonomous-enterprise",
+        "ccr_revision": 990
+      },
+      {
+        "ccr_key": "message.autonomous-enterprise-headline",
+        "ccr_revision": 1023
+      },
+      {
+        "ccr_key": "market.federal",
+        "ccr_revision": 999
+      },
+      {
+        "ccr_key": "market.state-and-local",
+        "ccr_revision": 1002
+      },
+      {
+        "ccr_key": "market.education",
+        "ccr_revision": 1005
+      },
+      {
+        "ccr_key": "market.commercial",
+        "ccr_revision": 1008
+      },
+      {
+        "ccr_key": "sub_market.education-school-systems",
+        "ccr_revision": 881
+      },
+      {
+        "ccr_key": "sub_market.education-universities",
+        "ccr_revision": 883
+      }
+    ]
+  },
+  "eyebrow": {
+    "text": "Autonomous Enterprise",
+    "sources": [
+      {
+        "ccr_key": "message.autonomous-enterprise",
+        "ccr_revision": 990
+      }
+    ]
+  },
+  "headline": {
+    "text": "The autonomous enterprise is where we take our customers.",
+    "sources": [
+      {
+        "ccr_key": "message.autonomous-enterprise-headline",
+        "ccr_revision": 1023
+      }
+    ]
+  },
+  "summary_line": {
+    "text": "Our solutions and services are how we get them there faster.",
+    "sources": [
+      {
+        "ccr_key": "message.autonomous-enterprise-supporting",
+        "ccr_revision": 996
+      }
+    ]
+  },
+  "solutions": {
+    "heading": {
+      "text": "Solutions toward the autonomous enterprise",
+      "sources": [
+        {
+          "ccr_key": "message.autonomous-enterprise",
+          "ccr_revision": 990
+        },
+        {
+          "ccr_key": "message.autonomous-enterprise-supporting",
+          "ccr_revision": 996
+        }
+      ]
+    },
+    "text": {
+      "text": "They span product lines, a hardware product and platform solutions. They work on asset tracking, data insights and AI request guardrails.",
+      "sources": [
+        {
+          "ccr_key": "product_line.tracklynk-ai",
+          "ccr_revision": 843
+        },
+        {
+          "ccr_key": "product_line.cockpit-ai",
+          "ccr_revision": 845
+        },
+        {
+          "ccr_key": "product.tracklynk-lite",
+          "ccr_revision": 841
+        },
+        {
+          "ccr_key": "solution.ai-governance",
+          "ccr_revision": 859
+        },
+        {
+          "ccr_key": "solution.rain",
+          "ccr_revision": 861
+        }
+      ]
+    },
+    "items": [
+      {
+        "name": "Tracklynk.ai",
+        "summary": "AI product line from Tracklynk, a provider of real-time personnel and asset tracking for industry.",
+        "placeholder": false,
+        "ccr_key": "product_line.tracklynk-ai",
+        "ccr_revision": 843
+      },
+      {
+        "name": "Cockpit.ai",
+        "summary": "Conversational experience that gives users insights and action by connecting data sources semantically.",
+        "placeholder": false,
+        "ccr_key": "product_line.cockpit-ai",
+        "ccr_revision": 845
+      },
+      {
+        "name": "AI Governance",
+        "summary": "Platform solution that routes AI requests, checks them against guardrails and records audit and cost data.",
+        "placeholder": false,
+        "ccr_key": "solution.ai-governance",
+        "ccr_revision": 859
+      },
+      {
+        "name": "Tracklynk Lite",
+        "summary": "Hardware bundle for consumer OBD vehicle tracking.",
+        "placeholder": false,
+        "ccr_key": "product.tracklynk-lite",
+        "ccr_revision": 841
+      },
+      {
+        "name": "RAIN",
+        "summary": "",
+        "placeholder": true,
+        "ccr_key": "solution.rain",
+        "ccr_revision": 861
+      }
+    ]
+  },
+  "enablers": {
+    "line": {
+      "text": "Services lead to the autonomous enterprise: experience, platforms, cloud, data, change and talent.",
+      "sources": [
+        {
+          "ccr_key": "message.autonomous-enterprise",
+          "ccr_revision": 990
+        },
+        {
+          "ccr_key": "message.autonomous-enterprise-supporting",
+          "ccr_revision": 996
+        },
+        {
+          "ccr_key": "service.digital-strategy-and-experience",
+          "ccr_revision": 847
+        },
+        {
+          "ccr_key": "service.product-development-and-integration",
+          "ccr_revision": 849
+        },
+        {
+          "ccr_key": "service.cloud-transformation",
+          "ccr_revision": 851
+        },
+        {
+          "ccr_key": "service.analytics-data-science",
+          "ccr_revision": 853
+        },
+        {
+          "ccr_key": "service.organizational-transformation",
+          "ccr_revision": 855
+        },
+        {
+          "ccr_key": "service.skilled-workforce-solutions",
+          "ccr_revision": 857
+        }
+      ]
+    },
+    "items": [
+      {
+        "name": "Digital Strategy and Experience",
+        "summary": "Enterprise UX, CX design, employee experience, service design, digital strategy, CRO and plain language.",
+        "ccr_key": "service.digital-strategy-and-experience",
+        "ccr_revision": 847
+      },
+      {
+        "name": "Product Development and Integration",
+        "summary": "Legacy system modernization, robotic process automation and digital platform development and integration.",
+        "ccr_key": "service.product-development-and-integration",
+        "ccr_revision": 849
+      },
+      {
+        "name": "Cloud Transformation",
+        "summary": "Cloud and infrastructure transformation, migration of existing assets and applications, and hybrid cloud.",
+        "ccr_key": "service.cloud-transformation",
+        "ccr_revision": 851
+      },
+      {
+        "name": "Analytics, Data Science",
+        "summary": "Data engineering and pipelines, business intelligence and reporting, and AI adoption in business processes.",
+        "ccr_key": "service.analytics-data-science",
+        "ccr_revision": 853
+      },
+      {
+        "name": "Organizational Transformation",
+        "summary": "Change and knowledge management, eLearning and instructor-led training, and program management.",
+        "ccr_key": "service.organizational-transformation",
+        "ccr_revision": 855
+      },
+      {
+        "name": "Skilled Workforce Solutions",
+        "summary": "Technology professionals sourced, hired and prepared for clients, onshore and offshore.",
+        "ccr_key": "service.skilled-workforce-solutions",
+        "ccr_revision": 857
+      }
+    ]
+  },
+  "markets": {
+    "heading": {
+      "text": "Four markets, sixteen sub-markets",
+      "sources": [
+        {
+          "ccr_key": "market.federal",
+          "ccr_revision": 999
+        },
+        {
+          "ccr_key": "market.state-and-local",
+          "ccr_revision": 1002
+        },
+        {
+          "ccr_key": "market.education",
+          "ccr_revision": 1005
+        },
+        {
+          "ccr_key": "market.commercial",
+          "ccr_revision": 1008
+        },
+        {
+          "ccr_key": "sub_market.federal-defense",
+          "ccr_revision": 863
+        },
+        {
+          "ccr_key": "sub_market.federal-health-and-human-services",
+          "ccr_revision": 865
+        },
+        {
+          "ccr_key": "sub_market.federal-homeland-security",
+          "ccr_revision": 867
+        },
+        {
+          "ccr_key": "sub_market.federal-treasury",
+          "ccr_revision": 869
+        },
+        {
+          "ccr_key": "sub_market.federal-commerce",
+          "ccr_revision": 871
+        },
+        {
+          "ccr_key": "sub_market.federal-interior",
+          "ccr_revision": 873
+        },
+        {
+          "ccr_key": "sub_market.state-and-local-transportation",
+          "ccr_revision": 875
+        },
+        {
+          "ccr_key": "sub_market.state-and-local-children-and-families",
+          "ccr_revision": 877
+        },
+        {
+          "ccr_key": "sub_market.state-and-local-commerce",
+          "ccr_revision": 879
+        },
+        {
+          "ccr_key": "sub_market.education-school-systems",
+          "ccr_revision": 881
+        },
+        {
+          "ccr_key": "sub_market.education-universities",
+          "ccr_revision": 883
+        },
+        {
+          "ccr_key": "sub_market.commercial-information-and-communication-technology",
+          "ccr_revision": 885
+        },
+        {
+          "ccr_key": "sub_market.commercial-financial",
+          "ccr_revision": 887
+        },
+        {
+          "ccr_key": "sub_market.commercial-health",
+          "ccr_revision": 889
+        },
+        {
+          "ccr_key": "sub_market.commercial-oil-and-gas",
+          "ccr_revision": 891
+        },
+        {
+          "ccr_key": "sub_market.commercial-entertainment",
+          "ccr_revision": 893
+        }
+      ]
+    },
+    "text": {
+      "text": "Radiant Digital serves federal agencies, state and local governments, school systems, universities, and large and middle-market companies.",
+      "sources": [
+        {
+          "ccr_key": "organization.radiant-digital",
+          "ccr_revision": 1011
+        },
+        {
+          "ccr_key": "market.federal",
+          "ccr_revision": 999
+        },
+        {
+          "ccr_key": "market.state-and-local",
+          "ccr_revision": 1002
+        },
+        {
+          "ccr_key": "market.commercial",
+          "ccr_revision": 1008
+        },
+        {
+          "ccr_key": "sub_market.education-school-systems",
+          "ccr_revision": 881
+        },
+        {
+          "ccr_key": "sub_market.education-universities",
+          "ccr_revision": 883
+        }
+      ]
+    },
+    "items": [
+      {
+        "name": "Federal",
+        "ccr_key": "market.federal",
+        "ccr_revision": 999,
+        "segments": [
+          {
+            "name": "Defense",
+            "ccr_key": "sub_market.federal-defense",
+            "ccr_revision": 863
+          },
+          {
+            "name": "Health and Human Services",
+            "ccr_key": "sub_market.federal-health-and-human-services",
+            "ccr_revision": 865
+          },
+          {
+            "name": "Homeland Security",
+            "ccr_key": "sub_market.federal-homeland-security",
+            "ccr_revision": 867
+          },
+          {
+            "name": "Treasury",
+            "ccr_key": "sub_market.federal-treasury",
+            "ccr_revision": 869
+          },
+          {
+            "name": "Commerce",
+            "ccr_key": "sub_market.federal-commerce",
+            "ccr_revision": 871
+          },
+          {
+            "name": "Interior",
+            "ccr_key": "sub_market.federal-interior",
+            "ccr_revision": 873
+          }
+        ]
+      },
+      {
+        "name": "State and Local",
+        "ccr_key": "market.state-and-local",
+        "ccr_revision": 1002,
+        "segments": [
+          {
+            "name": "Transportation",
+            "ccr_key": "sub_market.state-and-local-transportation",
+            "ccr_revision": 875
+          },
+          {
+            "name": "Children and Families",
+            "ccr_key": "sub_market.state-and-local-children-and-families",
+            "ccr_revision": 877
+          },
+          {
+            "name": "Commerce",
+            "ccr_key": "sub_market.state-and-local-commerce",
+            "ccr_revision": 879
+          }
+        ]
+      },
+      {
+        "name": "Education",
+        "ccr_key": "market.education",
+        "ccr_revision": 1005,
+        "segments": [
+          {
+            "name": "School Systems",
+            "ccr_key": "sub_market.education-school-systems",
+            "ccr_revision": 881
+          },
+          {
+            "name": "Universities",
+            "ccr_key": "sub_market.education-universities",
+            "ccr_revision": 883
+          }
+        ]
+      },
+      {
+        "name": "Commercial",
+        "ccr_key": "market.commercial",
+        "ccr_revision": 1008,
+        "segments": [
+          {
+            "name": "Information and Communication Technology",
+            "ccr_key": "sub_market.commercial-information-and-communication-technology",
+            "ccr_revision": 885
+          },
+          {
+            "name": "Financial",
+            "ccr_key": "sub_market.commercial-financial",
+            "ccr_revision": 887
+          },
+          {
+            "name": "Health",
+            "ccr_key": "sub_market.commercial-health",
+            "ccr_revision": 889
+          },
+          {
+            "name": "Oil and Gas",
+            "ccr_key": "sub_market.commercial-oil-and-gas",
+            "ccr_revision": 891
+          },
+          {
+            "name": "Entertainment",
+            "ccr_key": "sub_market.commercial-entertainment",
+            "ccr_revision": 893
+          }
+        ]
+      }
+    ]
+  },
+  "use_cases": {
+    "heading": {
+      "text": "Problems our markets face, grouped by market",
+      "sources": [
+        {
+          "ccr_key": "home_page.radiant-digital",
+          "ccr_revision": 1017
+        }
+      ]
+    },
+    "text": {
+      "text": "They cover siloed data, legacy and incompatible systems, data security, device access and workforce skills.",
+      "sources": [
+        {
+          "ccr_key": "use_case.federal-defense-fragmented-data",
+          "ccr_revision": 897
+        },
+        {
+          "ccr_key": "use_case.federal-homeland-security-component-silos",
+          "ccr_revision": 903
+        },
+        {
+          "ccr_key": "use_case.state-and-local-transportation-legacy-systems",
+          "ccr_revision": 919
+        },
+        {
+          "ccr_key": "use_case.state-and-local-children-and-families-interagency-collaboration",
+          "ccr_revision": 923
+        },
+        {
+          "ccr_key": "use_case.education-universities-system-integration",
+          "ccr_revision": 937
+        },
+        {
+          "ccr_key": "use_case.commercial-health-ehr-interoperability",
+          "ccr_revision": 949
+        },
+        {
+          "ccr_key": "use_case.commercial-financial-data-security",
+          "ccr_revision": 945
+        },
+        {
+          "ccr_key": "use_case.education-school-systems-digital-divide",
+          "ccr_revision": 931
+        },
+        {
+          "ccr_key": "use_case.commercial-oil-and-gas-workforce-skills",
+          "ccr_revision": 953
+        }
+      ]
+    },
+    "items": [
+      {
+        "name": "Fragmented data and situational awareness in defense",
+        "market": "Federal",
+        "summary": "Defense data sits in siloed or unstructured sources. Decisions need intelligence drawn from it at speed.",
+        "ccr_key": "use_case.federal-defense-fragmented-data",
+        "ccr_revision": 897
+      },
+      {
+        "name": "Data management and interoperability at HHS",
+        "market": "Federal",
+        "summary": "HHS manages vast amounts of data. Integrating systems across its agencies is an ongoing challenge.",
+        "ccr_key": "use_case.federal-health-and-human-services-data-interoperability",
+        "ccr_revision": 899
+      },
+      {
+        "name": "DHS components working in isolation",
+        "market": "Federal",
+        "summary": "DHS components such as FEMA, TSA and CBP often work in isolation, limiting information sharing.",
+        "ccr_key": "use_case.federal-homeland-security-component-silos",
+        "ccr_revision": 903
+      },
+      {
+        "name": "Legacy systems in transportation agencies",
+        "market": "State and Local",
+        "summary": "Legacy systems complicate integrating new technology and lack flexibility for real-time analytics.",
+        "ccr_key": "use_case.state-and-local-transportation-legacy-systems",
+        "ccr_revision": 919
+      },
+      {
+        "name": "Interagency collaboration in children and family services",
+        "market": "State and Local",
+        "summary": "Incompatible IT systems and differing data standards hinder coordination between state and local agencies.",
+        "ccr_key": "use_case.state-and-local-children-and-families-interagency-collaboration",
+        "ccr_revision": 923
+      },
+      {
+        "name": "Outdated technology in state and local commerce agencies",
+        "market": "State and Local",
+        "summary": "Outdated technology brings inefficiency and security risk. Moving to modern IT can be hard without support.",
+        "ccr_key": "use_case.state-and-local-commerce-outdated-technology",
+        "ccr_revision": 927
+      },
+      {
+        "name": "Digital divide among school students",
+        "market": "Education",
+        "summary": "Many students, especially in rural or low-income areas, lack devices and connectivity needed for learning.",
+        "ccr_key": "use_case.education-school-systems-digital-divide",
+        "ccr_revision": 931
+      },
+      {
+        "name": "Lack of integration between university platforms",
+        "market": "Education",
+        "summary": "LMS, SIS and administrative tools are not integrated, which fragments operations and disrupts data flow.",
+        "ccr_key": "use_case.education-universities-system-integration",
+        "ccr_revision": 937
+      },
+      {
+        "name": "Sensitive data security in financial institutions",
+        "market": "Commercial",
+        "summary": "Managing sensitive data at scale is risky. Rising breach costs threaten the sector's competitiveness.",
+        "ccr_key": "use_case.commercial-financial-data-security",
+        "ccr_revision": 945
+      },
+      {
+        "name": "Incompatible electronic health record systems",
+        "market": "Commercial",
+        "summary": "Many EHR systems are incompatible, complicating data sharing and care coordination.",
+        "ccr_key": "use_case.commercial-health-ehr-interoperability",
+        "ccr_revision": 949
+      },
+      {
+        "name": "Workforce skills and collaboration in oil and gas",
+        "market": "Commercial",
+        "summary": "The industry needs a skilled workforce for rapid technological change. Siloed organizations hold it back.",
+        "ccr_key": "use_case.commercial-oil-and-gas-workforce-skills",
+        "ccr_revision": 953
+      },
+      {
+        "name": "Fragmented application stacks in entertainment",
+        "market": "Commercial",
+        "summary": "Production, distribution and licensing often need separate stacks, making user experience hard to optimize.",
+        "ccr_key": "use_case.commercial-entertainment-fragmented-application-stacks",
+        "ccr_revision": 957
+      }
+    ]
+  },
+  "leadership": {
+    "heading": {
+      "text": "The people who lead Radiant Digital",
+      "sources": [
+        {
+          "ccr_key": "organization.radiant-digital",
+          "ccr_revision": 1011
+        },
+        {
+          "ccr_key": "home_page.radiant-digital",
+          "ccr_revision": 1017
+        }
+      ]
+    },
+    "text": {
+      "text": "Thirteen leaders appear in three groups: executive, senior and practice leadership.",
+      "sources": [
+        {
+          "ccr_key": "home_page.radiant-digital",
+          "ccr_revision": 1017
+        }
+      ]
+    },
+    "groups": {
+      "executive": [
+        {
+          "name": "Shankar Rachakonda",
+          "job_title": "CEO",
+          "ccr_key": "person.shankar-rachakonda",
+          "ccr_revision": 813
+        },
+        {
+          "name": "Sandeep Sawhney",
+          "job_title": "Chief Growth Officer",
+          "ccr_key": "person.sandeep-sawhney",
+          "ccr_revision": 815
+        }
+      ],
+      "senior": [
+        {
+          "name": "Balaram Dandu",
+          "job_title": "Senior Vice President, Corporate Operations",
+          "ccr_key": "person.balaram-dandu",
+          "ccr_revision": 817
+        },
+        {
+          "name": "Srinivas Chamarthi",
+          "job_title": "SVP & Business Head, Commercial Markets",
+          "ccr_key": "person.srinivas-chamarthi",
+          "ccr_revision": 819
+        },
+        {
+          "name": "Nari Vemuru",
+          "job_title": "Senior Vice President, Client Operations and Federal Market",
+          "ccr_key": "person.nari-vemuru",
+          "ccr_revision": 821
+        },
+        {
+          "name": "Gil Tadmor",
+          "job_title": "Senior Vice President, TrackLynk",
+          "ccr_key": "person.gil-tadmor",
+          "ccr_revision": 823
+        },
+        {
+          "name": "Srinivas Punnamaraju",
+          "job_title": "Senior Vice President, State, Local and Education Markets",
+          "ccr_key": "person.srinivas-punnamaraju",
+          "ccr_revision": 825
+        },
+        {
+          "name": "Arun Srinivasan Thiruvengadam",
+          "job_title": "Executive Director, Solutions and Business Development",
+          "ccr_key": "person.arun-srinivasan-thiruvengadam",
+          "ccr_revision": 827
+        }
+      ],
+      "practice": [
+        {
+          "name": "Praful Khare",
+          "job_title": "Vice President, Global Head of AI & Digital Transformation",
+          "ccr_key": "person.praful-khare",
+          "ccr_revision": 829
+        },
+        {
+          "name": "Lam Huynh",
+          "job_title": "Practice Director, Digital Experience",
+          "ccr_key": "person.lam-huynh",
+          "ccr_revision": 831
+        },
+        {
+          "name": "Rama Kandarpa",
+          "job_title": "Practice Director, Data Engineering",
+          "ccr_key": "person.rama-kandarpa",
+          "ccr_revision": 833
+        },
+        {
+          "name": "Elizabeth A. Holland",
+          "job_title": "UX Research Manager, Digital Experience",
+          "ccr_key": "person.elizabeth-a-holland",
+          "ccr_revision": 835
+        },
+        {
+          "name": "Alek Nedelkovski",
+          "job_title": "Manager, Learning and Development",
+          "ccr_key": "person.alek-nedelkovski",
+          "ccr_revision": 837
+        }
+      ]
+    }
+  },
+  "careers": {
+    "heading": {
+      "text": "Work on cloud, data and AI with Radiant Digital",
+      "sources": [
+        {
+          "ccr_key": "organization.radiant-digital",
+          "ccr_revision": 1011
+        },
+        {
+          "ccr_key": "service.cloud-transformation",
+          "ccr_revision": 851
+        },
+        {
+          "ccr_key": "service.analytics-data-science",
+          "ccr_revision": 853
+        }
+      ]
+    },
+    "text": {
+      "text": "The work spans platform development, cloud migration, data engineering and change management for agencies, schools and companies.",
+      "sources": [
+        {
+          "ccr_key": "service.product-development-and-integration",
+          "ccr_revision": 849
+        },
+        {
+          "ccr_key": "service.cloud-transformation",
+          "ccr_revision": 851
+        },
+        {
+          "ccr_key": "service.analytics-data-science",
+          "ccr_revision": 853
+        },
+        {
+          "ccr_key": "service.organizational-transformation",
+          "ccr_revision": 855
+        },
+        {
+          "ccr_key": "market.federal",
+          "ccr_revision": 999
+        },
+        {
+          "ccr_key": "market.state-and-local",
+          "ccr_revision": 1002
+        },
+        {
+          "ccr_key": "sub_market.education-school-systems",
+          "ccr_revision": 881
+        },
+        {
+          "ccr_key": "market.commercial",
+          "ccr_revision": 1008
+        }
+      ]
+    }
+  },
+  "closing": {
+    "text": "Where do you want to take your organization? Start with your legacy systems and siloed data.",
+    "sources": [
+      {
+        "ccr_key": "persona.enterprise-and-agency-technology-leader",
+        "ccr_revision": 839
+      }
+    ]
+  },
+  "address": {
+    "text": "8229 Boone Blvd, Suite 325, Vienna, VA",
+    "sources": [
+      {
+        "ccr_key": "location.vienna-va-headquarters",
+        "ccr_revision": 793
+      }
+    ]
+  },
+  "omitted": [
+    {
+      "section": "stat",
+      "reason": "No approved record: claim.telecom-service-capacity is withheld (failed test: state)."
+    },
+    {
+      "section": "clients",
+      "reason": "The CCR holds no approved f_client_reference or d_client for this page."
+    }
+  ],
+  "notes": "1. Praful Khare's job title, copied exactly from person.praful-khare, contains the words \"Digital Transformation\". The spec lists that phrase under \"Not on this page\", but copied values must equal the record. A reviewer should decide whether the title stays or the record changes. 2. RAIN (solution.rain) has a PLACEHOLDER definition, so it is listed by name with placeholder true and no summary, and it has no trace entry. 3. organization.radiant-digital definition and mission describe Radiant as a digital transformation and applied AI services company. Both phrases are banned, so neither field was used. Only its title and ref_hq were used. 4. The State and Local market is described as served on the strength of market.state-and-local's definition (the BeaconGov acquisition). No record states directly that Radiant Digital serves state and local governments. 5. Counts in markets.heading (four markets, sixteen sub-markets) and leadership.text (thirteen leaders) equal the items on the page. They come from the assembly's reference lists, not from an approved claim. guardrail.approved-claims-only names counts, so a reviewer should confirm the recipe's count rule takes precedence."
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "field_ccr_key": "organization.radiant-digital",
+    "title": "Radiant Digital",
+    "field_org_type": "parent",
+    "field_legal_name": "PLACEHOLDER (legal name not stated on radiant.digital)",
+    "field_definition": "Digital transformation and applied AI services company headquartered in Vienna, Virginia. Serves federal, state and local government, commercial and education customers through six service areas (enablers), with offices in the United States, Canada, India and Singapore.",
+    "field_mission": "Our mission is to drive results through digital transformation, using AI to deliver better outcomes with greater speed, precision, and efficiency",
+    "field_ref_hq": "location.vienna-va-headquarters",
+    "field_ref_locations": [
+      "location.vienna-va-headquarters",
+      "location.mississauga-on-office",
+      "location.hyderabad-office",
+      "location.bengaluru-office",
+      "location.singapore-office"
+    ],
+    "field_website": [
+      "https://radiant.digital"
+    ],
+    "field_source": [
+      "https://radiant.digital/who-we-are",
+      "https://radiant.digital/markets-international-americas",
+      "https://radiant.digital/"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "public"
+    ],
+    "field_sensitivity": "public",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. The mission is the statement published on radiant.digital/who-we-are, word for word; no owner has confirmed it is the approved one. Legal name is a placeholder. The logo attached is a generated placeholder. Not stated by any source read: founding year, employee count (the site says \"around 200+ experienced consulting, design and technical teams\", which is not a head count), UEI, CAGE code.",
+    "_evidence": [
+      {
+        "supports": "digital transformation and AI",
+        "file": "who-we-are.txt",
+        "quote": "Our mission is to drive results through digital transformation, using AI to deliver better outcomes with greater speed, precision, and efficiency"
+      },
+      {
+        "supports": "applied AI",
+        "file": "home.txt",
+        "quote": "Applied AI is the mission."
+      },
+      {
+        "supports": "customers: government, commercial, education",
+        "file": "markets-international-americas.txt",
+        "quote": "The Americas bring together federal, state and local governments, commercial enterprises, and major education and research institutions"
+      },
+      {
+        "supports": "headquartered in the United States",
+        "file": "markets-international-americas.txt",
+        "quote": "Radiant Digital is headquartered in the United States"
+      },
+      {
+        "supports": "enablers",
+        "file": "markets-international-americas.txt",
+        "quote": "We infuse intelligence into every enabler"
+      },
+      {
+        "supports": "headquarters in Vienna, VA; offices in Canada, India, Singapore",
+        "file": null,
+        "quote": "8229 Boone Blvd, Vienna, VA 22182, USA"
+      }
+    ]
+  }
+]

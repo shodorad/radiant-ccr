@@ -1,0 +1,250 @@
+uuid: 4ea275b5-7b5d-4b6c-8049-bc0c6b7d457c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.home_page.field_address
+    - field.field.node.home_page.field_careers_heading
+    - field.field.node.home_page.field_careers_text
+    - field.field.node.home_page.field_ccr_key
+    - field.field.node.home_page.field_ccr_revision
+    - field.field.node.home_page.field_ccr_sources
+    - field.field.node.home_page.field_clients
+    - field.field.node.home_page.field_closing
+    - field.field.node.home_page.field_enablers_line
+    - field.field.node.home_page.field_eyebrow
+    - field.field.node.home_page.field_headline
+    - field.field.node.home_page.field_leaders
+    - field.field.node.home_page.field_leadership_heading
+    - field.field.node.home_page.field_leadership_text
+    - field.field.node.home_page.field_markets
+    - field.field.node.home_page.field_markets_heading
+    - field.field.node.home_page.field_markets_text
+    - field.field.node.home_page.field_meta_description
+    - field.field.node.home_page.field_meta_title
+    - field.field.node.home_page.field_omitted
+    - field.field.node.home_page.field_published_note
+    - field.field.node.home_page.field_services
+    - field.field.node.home_page.field_solutions
+    - field.field.node.home_page.field_solutions_heading
+    - field.field.node.home_page.field_solutions_text
+    - field.field.node.home_page.field_stat_label
+    - field.field.node.home_page.field_stat_qualifier
+    - field.field.node.home_page.field_stat_source
+    - field.field.node.home_page.field_stat_value
+    - field.field.node.home_page.field_summary_line
+    - field.field.node.home_page.field_use_cases
+    - field.field.node.home_page.field_use_cases_heading
+    - field.field.node.home_page.field_use_cases_text
+    - node.type.home_page
+  module:
+    - user
+id: node.home_page.default
+targetEntityType: node
+bundle: home_page
+mode: default
+content:
+  field_address:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 28
+    region: content
+  field_careers_heading:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 25
+    region: content
+  field_careers_text:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 26
+    region: content
+  field_ccr_key:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 32
+    region: content
+  field_ccr_revision:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 33
+    region: content
+  field_ccr_sources:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 29
+    region: content
+  field_clients:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_closing:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 27
+    region: content
+  field_enablers_line:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_eyebrow:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_headline:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_leaders:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 24
+    region: content
+  field_leadership_heading:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 22
+    region: content
+  field_leadership_text:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 23
+    region: content
+  field_markets:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 18
+    region: content
+  field_markets_heading:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 16
+    region: content
+  field_markets_text:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 17
+    region: content
+  field_meta_description:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_meta_title:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_omitted:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 30
+    region: content
+  field_published_note:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 31
+    region: content
+  field_services:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 15
+    region: content
+  field_solutions:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_solutions_heading:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_solutions_text:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_stat_label:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_stat_qualifier:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_stat_source:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_stat_value:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_summary_line:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_use_cases:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 21
+    region: content
+  field_use_cases_heading:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 19
+    region: content
+  field_use_cases_text:
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 20
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

@@ -8,14 +8,25 @@ plugins:
     roles:
       - ccr_rendering_service
       - ccr_generator
+      - ccr_fact_editor
     config: {  }
     tools: {  }
-  general:
+  aif:
     enabled: false
     roles: {  }
     config: {  }
     tools: {  }
   content:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  tools:
+    enabled: false
+    roles: {  }
+    config: {  }
+    tools: {  }
+  general:
     enabled: false
     roles: {  }
     config: {  }
@@ -26,16 +37,6 @@ plugins:
     config: {  }
     tools: {  }
   drush:
-    enabled: false
-    roles: {  }
-    config: {  }
-    tools: {  }
-  tools:
-    enabled: false
-    roles: {  }
-    config: {  }
-    tools: {  }
-  aif:
     enabled: false
     roles: {  }
     config: {  }

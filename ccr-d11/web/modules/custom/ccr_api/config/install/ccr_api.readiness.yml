@@ -30,6 +30,32 @@ targets:
       - { label: 'Company overview assembly', bundle: a_company_overview, min: 1 }
       - { label: 'Render recipe', bundle: g_render_recipe, min: 1, value: { field: field_assembly_bundle, value: a_company_overview } }
 
+  # Added 30 Nov 2026 with a_home_page. Counts follow the design of the new
+  # radiant.digital home page: 5 solutions, 6 enablers, 4 markets, 13
+  # leaders. Changed 2 Dec 2026: the page copy is generated from facts, so
+  # no stored messages are required; the markets need their sub-markets.
+  - id: radiant_digital_home
+    label: 'radiant.digital home'
+    recipe: 'radiant.digital home page'
+    assembly: a_home_page
+    requirements:
+      - { label: 'Organization with logos and HQ', bundle: d_organization, min: 1, filled: [field_logo, field_ref_hq], value: { field: field_org_type, value: parent } }
+      - { label: 'Product lines', bundle: d_product_line, min: 2 }
+      - { label: 'Products', bundle: d_product, min: 1 }
+      - { label: 'Solutions', bundle: d_solution, min: 2 }
+      - { label: 'Services', bundle: d_service, min: 6 }
+      - { label: 'Markets', bundle: d_market, min: 4 }
+      - { label: 'Sub-markets', bundle: d_sub_market, min: 16 }
+      - { label: 'Leaders with a public profile', bundle: d_person, min: 13, value: { field: field_public_profile, value: '1' } }
+      - { label: 'Primary audience', bundle: d_persona, min: 1 }
+      - { label: 'Featured claim with a metric', bundle: f_claim, min: 1, filled: [field_ref_metrics] }
+      - { label: 'Client references with logo permission', bundle: f_client_reference, min: 7, value: { field: field_reference_permission, value: logo_display } }
+      - { label: 'Use cases', bundle: d_use_case, min: 6 }
+      - { label: 'Radiant brand voice', bundle: g_brand_voice, min: 1, ref_key: { field: field_ref_scope_org, key: organization.radiant-digital } }
+      - { label: 'Corporate website channel spec', bundle: g_channel_spec, min: 1, term_key: { field: field_ref_channel, key: channel.corporate-website } }
+      - { label: 'Home page assembly', bundle: a_home_page, min: 1 }
+      - { label: 'Render recipe', bundle: g_render_recipe, min: 1, value: { field: field_assembly_bundle, value: a_home_page } }
+
   - id: radiantdigital_ai_home
     label: 'radiantdigital.ai home'
     assembly: a_company_overview

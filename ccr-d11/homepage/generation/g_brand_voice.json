@@ -1,0 +1,38 @@
+[
+  {
+    "field_ccr_key": "brand_voice.radiant-digital",
+    "title": "Radiant: Experienced Architect",
+    "field_ref_scope_org": "organization.radiant-digital",
+    "field_archetype": "Experienced Architect: a senior practitioner who has built and run these systems and explains them plainly.",
+    "field_principles": [
+      "Lead with the outcome for the reader, then the evidence.",
+      "Every figure comes from an approved claim, verbatim, with its qualifier.",
+      "Short sentences. One idea per sentence."
+    ],
+    "field_vocab_prohibited": [
+      "seamlessly",
+      "leverage",
+      "best-in-class"
+    ],
+    "field_style_rules": [
+      "No em dashes.",
+      "No contrast statements (\"not X, but Y\").",
+      "State facts; no adjectives without a claim behind them."
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "sales",
+      "proposals",
+      "public"
+    ],
+    "field_sensitivity": "internal",
+    "field_governance_notes": "Approved locally for the 1 Dec 2026 demo only (homepage/README.md). Drafted from the spec; the brand and channel owners have not approved it. Seed note: Draft. Brand owner to complete principles and examples from the Radiant solution definitions (v3.0).",
+    "field_allowed_channels": [
+      "channel.sales-deck",
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed"
+  }
+]

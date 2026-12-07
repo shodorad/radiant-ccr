@@ -1,0 +1,24 @@
+uuid: 4f89c89b-a658-4900-8b82-16fbede40f93
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_services
+    - node.type.home_page
+    - node.type.service
+id: node.home_page.field_services
+field_name: field_services
+entity_type: node
+bundle: home_page
+label: Services
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      service: service
+field_type: entity_reference

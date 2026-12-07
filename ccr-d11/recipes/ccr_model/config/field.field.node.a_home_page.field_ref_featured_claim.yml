@@ -1,0 +1,32 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_featured_claim
+    - node.type.a_home_page
+    - node.type.f_claim
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:featuredClaim'
+id: node.a_home_page.field_ref_featured_claim
+field_name: field_ref_featured_claim
+entity_type: node
+bundle: a_home_page
+label: 'Featured claim'
+description: 'The one proof statistic the page leads with.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      f_claim: f_claim
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

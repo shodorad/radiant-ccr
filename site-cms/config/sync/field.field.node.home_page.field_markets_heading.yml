@@ -1,0 +1,19 @@
+uuid: adcbe6e7-f304-4572-8ddb-b1d3e4d52bbc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_markets_heading
+    - node.type.home_page
+id: node.home_page.field_markets_heading
+field_name: field_markets_heading
+entity_type: node
+bundle: home_page
+label: 'Markets heading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -2,16 +2,27 @@
 
 /**
  * @file
- * Approves the mock records in mock/ for the local demo. Never run on stage
- * or production.
+ * Approves the records in one local content folder (mock/ or homepage/) for
+ * a local demo. Never run on stage or production.
  *
- *   ddev drush php:script scripts/approve-mock.php
+ *   ddev drush php:script scripts/approve-local.php                # mock/
+ *   ./scripts/load-homepage.sh                                     # homepage/
+ *
+ * Environment (set inside the container, as load-*.sh do):
+ *   CCR_APPROVE_PATH        folder to approve, default <root>/mock
+ *   CCR_APPROVE_LOG         revision log message for every approval
+ *   CCR_APPROVE_CONFIDENCE  confidence set on fragments that have none
+ *   CCR_APPROVE_LOGO_LABEL  text on the generated placeholder logo
  *
  * Every record goes through the real workflow (draft -> in_review ->
  * approved) and Drupal validation, as an approver would. What a person
- * would normally supply is filled in here and marked as mock:
- *  - fragments: verified by admin, today, confidence "estimate"
- *  - organizations: a generated "MOCK LOGO" image when no logo is set
+ * would normally supply is filled in here:
+ *  - fragments: verified by admin, today, with the confidence above
+ *  - organizations: a generated placeholder logo when no logo is set
+ *
+ * A record with "_approve": false in its file is left in draft; its
+ * "_reason" is printed. A record seeded with "moderation_state": "retired"
+ * is left retired. The seed loader ignores keys that start with "_".
  */
 
 use Drupal\file\Entity\File;
@@ -24,18 +35,22 @@ $switcher = \Drupal::service('account_switcher');
 $switcher->switchTo(User::load(1));
 $storage = \Drupal::entityTypeManager()->getStorage('node');
 $today = date('Y-m-d');
-$log = 'MOCK: approved by scripts/approve-mock.php for the local demo (mock/README.md).';
+$path = getenv('CCR_APPROVE_PATH') ?: "$root/mock";
+$log = getenv('CCR_APPROVE_LOG') ?: 'MOCK: approved by scripts/approve-local.php for the local demo (mock/README.md).';
+$confidence = getenv('CCR_APPROVE_CONFIDENCE') ?: 'estimate';
+$logoLabel = getenv('CCR_APPROVE_LOGO_LABEL') ?: 'MOCK LOGO';
+$tag = strtolower(strtok($logoLabel, ' '));
 
 /**
  * A generated placeholder logo, saved as an image media item.
  */
-$mockLogo = function (string $name) use ($root): Media {
+$mockLogo = function (string $name) use ($logoLabel, $tag): Media {
   $img = imagecreatetruecolor(600, 200);
   imagefill($img, 0, 0, imagecolorallocate($img, 240, 240, 240));
   $ink = imagecolorallocate($img, 90, 90, 90);
-  imagestring($img, 5, 30, 70, 'MOCK LOGO', $ink);
+  imagestring($img, 5, 30, 70, $logoLabel, $ink);
   imagestring($img, 5, 30, 100, $name, $ink);
-  $dir = 'public://mock';
+  $dir = "public://$tag";
   \Drupal::service('file_system')->prepareDirectory($dir, \Drupal\Core\File\FileSystemInterface::CREATE_DIRECTORY);
   $uri = $dir . '/' . preg_replace('/[^a-z0-9]+/', '-', strtolower($name)) . '-logo.png';
   imagepng($img, \Drupal::service('file_system')->realpath($dir) . '/' . basename($uri));
@@ -43,8 +58,8 @@ $mockLogo = function (string $name) use ($root): Media {
   $file->save();
   $media = Media::create([
     'bundle' => 'image',
-    'name' => "$name primary logo (mock)",
-    'field_media_image' => ['target_id' => $file->id(), 'alt' => "$name logo (mock placeholder)"],
+    'name' => "$name primary logo ($tag)",
+    'field_media_image' => ['target_id' => $file->id(), 'alt' => "$name logo ($tag placeholder)"],
     'uid' => 1,
   ]);
   $media->save();
@@ -52,8 +67,18 @@ $mockLogo = function (string $name) use ($root): Media {
 };
 
 $keys = [];
-foreach (glob("$root/mock/*/*.json") as $file) {
+$held = [];
+$retired = [];
+foreach (glob("$path/*/*.json") as $file) {
   foreach (json_decode(file_get_contents($file), TRUE) as $record) {
+    if (($record['moderation_state'] ?? NULL) === 'retired') {
+      $retired[] = $record['field_ccr_key'];
+      continue;
+    }
+    if (($record['_approve'] ?? TRUE) === FALSE) {
+      $held[$record['field_ccr_key']] = $record['_reason'] ?? 'marked "_approve": false';
+      continue;
+    }
     $keys[] = $record['field_ccr_key'];
   }
 }
@@ -63,7 +88,7 @@ $failed = [];
 foreach ($keys as $key) {
   $ids = $storage->getQuery()->accessCheck(FALSE)->condition('field_ccr_key', $key)->execute();
   if (!$ids) {
-    $failed[$key] = ['not found (run the mock seed first)'];
+    $failed[$key] = ['not found (load the folder with ccr:seed first)'];
     continue;
   }
   $node = $storage->loadRevision($storage->getLatestRevisionId(reset($ids)));
@@ -79,7 +104,7 @@ foreach ($keys as $key) {
     $node->set('field_verified_by', 1);
     $node->set('field_verified_on', $today);
     if ($node->get('field_confidence')->isEmpty()) {
-      $node->set('field_confidence', 'estimate');
+      $node->set('field_confidence', $confidence);
     }
   }
   if ($node->bundle() === 'd_organization' && $node->get('field_logo')->isEmpty()) {
@@ -111,7 +136,16 @@ foreach ($keys as $key) {
 }
 
 $switcher->switchBack();
-echo sprintf("Approved %d of %d mock records.\n", $approved, count($keys));
+echo sprintf("Approved %d of %d records in %s.\n", $approved, count($keys), $path);
+if ($held) {
+  echo sprintf("Left in draft on purpose: %d.\n", count($held));
+  foreach ($held as $key => $reason) {
+    echo "  DRAFT $key\n";
+  }
+}
+if ($retired) {
+  echo sprintf("Seeded as retired, not approved: %d.\n", count($retired));
+}
 foreach ($failed as $key => $messages) {
   echo "  NOT APPROVED $key\n";
   foreach ($messages as $m) {

@@ -4,6 +4,7 @@ dependencies:
   config:
     - node.type.a_case_study
     - node.type.a_company_overview
+    - node.type.a_home_page
     - node.type.a_product_line_overview
     - node.type.a_product_overview
     - node.type.a_service_overview
@@ -25,6 +26,7 @@ dependencies:
     - node.type.d_product_line
     - node.type.d_service
     - node.type.d_solution
+    - node.type.d_sub_market
     - node.type.d_use_case
     - node.type.f_claim
     - node.type.f_client_reference
@@ -74,6 +76,7 @@ permissions:
   - 'create media'
   - 'edit any a_case_study content'
   - 'edit any a_company_overview content'
+  - 'edit any a_home_page content'
   - 'edit any a_product_line_overview content'
   - 'edit any a_product_overview content'
   - 'edit any a_service_overview content'
@@ -95,6 +98,7 @@ permissions:
   - 'edit any d_product_line content'
   - 'edit any d_service content'
   - 'edit any d_solution content'
+  - 'edit any d_sub_market content'
   - 'edit any d_use_case content'
   - 'edit any f_claim content'
   - 'edit any f_client_reference content'
@@ -123,6 +127,7 @@ permissions:
   - 'edit field_usage_rights'
   - 'revert a_case_study revisions'
   - 'revert a_company_overview revisions'
+  - 'revert a_home_page revisions'
   - 'revert a_product_line_overview revisions'
   - 'revert a_product_overview revisions'
   - 'revert a_service_overview revisions'
@@ -144,6 +149,7 @@ permissions:
   - 'revert d_product_line revisions'
   - 'revert d_service revisions'
   - 'revert d_solution revisions'
+  - 'revert d_sub_market revisions'
   - 'revert d_use_case revisions'
   - 'revert f_claim revisions'
   - 'revert f_client_reference revisions'
@@ -171,6 +177,7 @@ permissions:
   - 'use ccr_editorial transition update_review'
   - 'view a_case_study revisions'
   - 'view a_company_overview revisions'
+  - 'view a_home_page revisions'
   - 'view a_product_line_overview revisions'
   - 'view a_product_overview revisions'
   - 'view a_service_overview revisions'
@@ -194,6 +201,7 @@ permissions:
   - 'view d_product_line revisions'
   - 'view d_service revisions'
   - 'view d_solution revisions'
+  - 'view d_sub_market revisions'
   - 'view d_use_case revisions'
   - 'view f_claim revisions'
   - 'view f_client_reference revisions'

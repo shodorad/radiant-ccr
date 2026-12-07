@@ -1,0 +1,14 @@
+uuid: 7a5c05af-fe2a-4460-8aa6-4a603cfe303b
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.ccr_fact_editor
+  module:
+    - user
+id: user_remove_role_action.ccr_fact_editor
+label: 'Remove the Fact editor (agent) role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: ccr_fact_editor

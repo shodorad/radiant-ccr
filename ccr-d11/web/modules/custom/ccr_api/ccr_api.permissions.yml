@@ -7,3 +7,7 @@ review ccr_rendition:
   title: 'Review renditions (change status and reviewer only)'
 view ccr readiness:
   title: 'View generation target readiness'
+apply ccr fact updates:
+  title: 'Apply fact updates through the CCR MCP'
+  description: 'ccr_apply_fact_update: change a fact, with its source, and approve the change in one call. Scope ccr:facts:write. Every change is a revision with a [fact-change] log entry.'
+  restrict access: true

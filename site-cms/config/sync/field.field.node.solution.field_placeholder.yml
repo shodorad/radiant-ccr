@@ -1,0 +1,21 @@
+uuid: 185f9a3e-7d7d-4fec-bfbc-5d89336e0490
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_placeholder
+    - node.type.solution
+id: node.solution.field_placeholder
+field_name: field_placeholder
+entity_type: node
+bundle: solution
+label: Placeholder
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -398,7 +398,9 @@ $log("$fieldCount field instances on " . count($instances) . ' storages');
 
 // ------------------------------------------------------------ form display
 print "Form displays\n";
-$widgetFor = function (array $f, string $bundle, bool $unlimited) use ($bundles): array {
+// Bundles that hold few records by design (tens, not hundreds).
+$selectTargets = ['d_organization', 'd_location', 'd_market', 'd_platform', 'd_product_line', 'd_product', 'd_service', 'd_solution'];
+$widgetFor = function (array $f, string $bundle, bool $unlimited) use ($bundles, $selectTargets): array {
   return match ($f['type']) {
     'string', 'integer', 'decimal' => ['type' => $f['type'] === 'string' ? 'string_textfield' : 'number', 'settings' => []],
     'text', 'long' => ['type' => 'string_textarea', 'settings' => ['rows' => $f['type'] === 'long' ? 5 : 3, 'placeholder' => '']],
@@ -419,7 +421,14 @@ $widgetFor = function (array $f, string $bundle, bool $unlimited) use ($bundles)
         'allow_duplicate' => FALSE, 'collapsible' => FALSE, 'collapsed' => FALSE, 'revision' => TRUE,
         'removed_reference' => 'keep',
       ]]
-      : ['type' => 'entity_reference_autocomplete', 'settings' => ['match_operator' => 'CONTAINS', 'match_limit' => 10, 'size' => 60, 'placeholder' => '']],
+      // A single reference to a bundle with few records is a select list,
+      // so editors see "Radiant Digital", not the autocomplete's
+      // "Radiant Digital (12)" (the number is the node ID). Multi-value
+      // references stay on autocomplete: it is the only core widget that
+      // keeps their order, and assemblies store order.
+      : ((!$unlimited && !array_diff($f['target'], $selectTargets))
+        ? ['type' => 'options_select', 'settings' => []]
+        : ['type' => 'entity_reference_autocomplete', 'settings' => ['match_operator' => 'CONTAINS', 'match_limit' => 10, 'size' => 60, 'placeholder' => '']]),
   };
 };
 
@@ -705,6 +714,7 @@ $scopes = [
   'ccr_generator' => ['ccr:generate', 'Generate deliverables in Claude Desktop: read approved content and skills, write renditions.', 'role', ['role' => 'ccr_generator']],
   'ccr_rendition_write' => ['ccr:rendition:write', 'Write rendition records.', 'permission', ['permission' => 'create ccr_rendition']],
   'ccr_restricted' => ['ccr:restricted', 'Read records with restricted sensitivity. Federal deliverables only.', 'permission', ['permission' => 'access ccr restricted content']],
+  'ccr_facts_write' => ['ccr:facts:write', 'Change facts through ccr_propose_fact_update and ccr_apply_fact_update, with a source, and approve the change.', 'role', ['role' => 'ccr_fact_editor']],
   'ccr_read_public' => ['ccr:read:public', 'Read approved content with public usage rights only.', 'role', ['role' => 'ccr_channel_reader']],
 ];
 foreach ($scopes as $id => [$name, $description, $granularity, $granularityConfig]) {
@@ -728,7 +738,7 @@ if (\Drupal::moduleHandler()->moduleExists('ccr_mcp')) {
   foreach (array_keys(\Drupal::service('plugin.manager.mcp')->getDefinitions()) as $pid) {
     $plugins[$pid] = [
       'enabled' => $pid === 'ccr',
-      'roles' => $pid === 'ccr' ? ['ccr_rendering_service', 'ccr_generator'] : [],
+      'roles' => $pid === 'ccr' ? ['ccr_rendering_service', 'ccr_generator', 'ccr_fact_editor'] : [],
       'config' => [],
       'tools' => [],
     ];

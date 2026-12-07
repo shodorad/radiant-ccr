@@ -1,0 +1,60 @@
+[
+  {
+    "field_ccr_key": "persona.enterprise-and-agency-technology-leader",
+    "title": "Enterprise and agency technology leader",
+    "field_ref_audience_term": "audience.technology-leadership",
+    "field_ref_markets": [
+      "market.federal",
+      "market.state-and-local",
+      "market.education",
+      "market.commercial"
+    ],
+    "field_decision_role": "economic_buyer",
+    "field_goals": [
+      "Transformation that delivers continuity, confidence and measurable progress",
+      "Operational resilience, with innovation that works within regulatory constraints"
+    ],
+    "field_pains": [
+      "Outdated legacy systems that are hard to integrate with new technology",
+      "Data held in separate systems that do not share it"
+    ],
+    "field_research_basis": "desk_research",
+    "field_source": [
+      "https://radiant.digital/markets-international-americas"
+    ],
+    "field_owning_org": "organization.radiant-digital",
+    "field_owner": "admin",
+    "field_usage_rights": [
+      "internal",
+      "public"
+    ],
+    "field_allowed_channels": [
+      "channel.corporate-website"
+    ],
+    "field_ai_use": "allowed",
+    "field_sensitivity": "public",
+    "field_governance_notes": "LOCAL DEMO CONTENT, approved locally only (homepage/README.md). Facts restated from radiant.digital as retrieved 27 Jul 2026; no owner or SME has verified them. Every assembly needs a primary audience. Goals restate what radiant.digital says its customers in the Americas expect; pains recur across its market pages and are held in full as use-case records. Desk research on Radiant's own site only: no interviews. The decision role (economic buyer) and the audience term are ASSUMED; no source states them.",
+    "_evidence": [
+      {
+        "supports": "goals",
+        "file": "markets-international-americas.txt",
+        "quote": "Organizations across the Americas expect transformation to deliver continuity, confidence, and measurable progress."
+      },
+      {
+        "supports": "goals",
+        "file": "markets-international-americas.txt",
+        "quote": "focused on strengthening operational resilience and applying innovation in ways that work within regulatory constraints"
+      },
+      {
+        "supports": "pain: legacy systems",
+        "file": "market__transportation.txt",
+        "quote": "Many transportation agencies continue to rely on outdated legacy systems, which complicates the integration of new technologies"
+      },
+      {
+        "supports": "pain: data in separate systems",
+        "file": "market__dod.txt",
+        "quote": "Extracting actionable intelligence from siloed or unstructured data sources"
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+uuid: 270db196-f5bb-4460-a73a-1cf38f525a1e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_address
+    - node.type.home_page
+id: node.home_page.field_address
+field_name: field_address
+entity_type: node
+bundle: home_page
+label: Address
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

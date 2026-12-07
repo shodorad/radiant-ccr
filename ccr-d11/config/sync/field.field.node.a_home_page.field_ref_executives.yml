@@ -1,0 +1,33 @@
+uuid: 49eaee37-ae8b-4446-806a-370ed6d826b3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_ref_executives
+    - node.type.a_home_page
+    - node.type.d_person
+  module:
+    - ccr_governance
+third_party_settings:
+  ccr_governance:
+    predicate: 'ccr:executives'
+id: node.a_home_page.field_ref_executives
+field_name: field_ref_executives
+entity_type: node
+bundle: a_home_page
+label: 'Executive leaders'
+description: 'In page order.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      d_person: d_person
+    sort:
+      field: title
+      direction: ASC
+    auto_create: false
+field_type: entity_reference

@@ -1,0 +1,19 @@
+uuid: e14373b9-3f98-48d9-86b3-d2b25f8a638e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_stat_value
+    - node.type.home_page
+id: node.home_page.field_stat_value
+field_name: field_stat_value
+entity_type: node
+bundle: home_page
+label: 'Statistic value'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

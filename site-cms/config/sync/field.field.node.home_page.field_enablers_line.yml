@@ -1,0 +1,19 @@
+uuid: c19bb76e-2d27-40d0-85dd-21fb8914deb0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_enablers_line
+    - node.type.home_page
+id: node.home_page.field_enablers_line
+field_name: field_enablers_line
+entity_type: node
+bundle: home_page
+label: 'Enablers line'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

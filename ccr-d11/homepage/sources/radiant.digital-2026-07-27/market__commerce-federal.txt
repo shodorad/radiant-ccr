@@ -1,0 +1,74 @@
+https://radiant.digital/market/commerce-federal
+Commerce
+
+[rd-005] ## Digital Strategy and Experience
+Discover improved customer experience, productivity, and ROI.
+
+[rd-006] ## Cloud Transformation
+Scalable, secure, and agile cloud infrastructure is taking the industry by storm.
+
+[rd-007] ## Analytics, Data Science and AI
+Envisage a steady stream of insights through transparent, accessible data.
+
+[rd-010] ## Sales Accelerator
+Driving sales growth through Conversion Rate Optimization (CRO).
+
+[rd-035] ## World Class Customers
+We have a variety of global partners we work with to help them achieve digital transformation.
+
+[rd-246] ## Protecting HHS Beneficiaries
+Growth is often met with resistance in the form of hurdles from cultural to financial, and organizational barriers.
+
+[rd-388] ## Commerce
+Ensuring fair international trade in the face of rapid technological advancements at the Department of Commerce (DOC).
+
+[rd-389] ## Adjust to Industry Disruption for Resilience in Today's Commerce Market
+The U.S. Department of Commerce (DOC) is a federal agency responsible for promoting economic growth, job creation, and sustainable development nationwide. Through its various bureaus, the DOC plays a crucial role in supporting industries, encouraging innovation, regulating trade, and providing essential data for businesses and policymakers. Key areas of focus include the Census Bureau, the National Oceanic and Atmospheric Administration (NOAA), and the U.S. Patent and Trademark Office (USPTO), which ensure that businesses have the tools and information necessary to thrive in a competitive global market.
+
+[rd-390] ## Adjust to Industry Disruption for Resilience in Today's Commerce Market
+The Department faces several challenges, such as responding to the rapid pace of technological advancements, ensuring fair international trade practices in a volatile global market, and addressing concerns around data privacy and cybersecurity related to commerce and innovation.
+
+[rd-391] ## Adjust to Industry Disruption for Resilience in Today's Commerce Market
+From overseeing broadband access to all Americans, to inherent challenges of moving to cloud platforms, and legacy to new systems, the DOC charges ahead towards economic growth.
+
+[rd-392] ## Broadband Expansion
+Increasing access to broadband remains a critical national challenge as the agency navigates complex policymaking while effectively administering various broadband and digital equity grant programs.
+
+[rd-393] ## Network Fortification for Emergency Response
+Providing public safety entities with reliable network services for effective emergency response is a critical and ongoing challenge.
+
+[rd-394] ## Balancing Technological Innovation with Regulation
+Managing the rapid pace of technological advancements while ensuring regulatory compliance and protecting consumer interests.
+
+[rd-395] ## Cloud Migration
+The inherent challenges of moving to cloud platforms include migrating data from legacy to new systems and ensuring the ability to retain data when cloud service contracts are terminated.
+
+[rd-396] ## Organizational Barriers
+Managing, strengthening, and retaining a skilled acquisition workforce to support the Department’s mission is hindered by the challenges of hiring and retaining qualified staff in a competitive labor market.
+
+[rd-397] ## Financial Barriers
+Facilitating proper allocation and awarding of funding to close the digital divide is complicated by the need to implement measures that prevent, detect, and report potential fraud while holding grantees and subgrantees accountable for their performance.
+
+[rd-398] ## Technological Barriers
+The growing use of AI within the Department poses a challenge to necessitating the institutionalization of strong accountability and risk management frameworks to ensure safe and effective systems.
+
+[rd-399] ## Operational Barriers
+The challenge of maintaining a robust satellite architecture complicates successful ship replacement efforts, hinders effective communication of potential gaps in high-altitude aircraft observations.
+
+[rd-400] ## Cultural Barriers
+A barrier to fostering a more equitable economic landscape is the hindrance of adopting best practices that could promote growth in underserved communities through DEIA initiatives.
+
+[rd-401] ## Cultural Barriers
+Custom applications for managing broadband funding enable efficient resource allocation, prevent duplication, and ensure optimal fund direction to areas of greatest need.
+
+[rd-402] ## Enhancing Staff Satisfaction and Productivity
+Enhancing staff satisfaction and productivity leads to a more engaged and efficient workforce, resulting in better service delivery and overall satisfaction with the organization’s performance.
+
+[rd-403] ## Improved Financial Efficiency
+Custom applications for tracking and managing broadband funding will efficiently allocate resources, prevent duplication, and ensure funds are directed to where they are most needed for optimal impact.
+
+[rd-404] ## Empowered Workplace Diversity
+Organizing DEIA-focused training sessions and workshops will equip businesses with practical tools to implement effective strategies, address concerns about new practices, and cultivate a more inclusive and empowered workplace.
+
+[rd-405] ## Enhanced System Security
+Advanced security and infrastructure solutions enhance system reliability through secure network architectures, regular updates, and continuous monitoring, and significantly reducing breach risks.

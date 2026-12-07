@@ -1,0 +1,25 @@
+uuid: 86342f67-b35d-4878-aff9-e3d00ca2d927
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_source_type
+    - node.type.a_home_page
+  module:
+    - ccr_governance
+    - options
+third_party_settings:
+  ccr_governance:
+    governance: true
+id: node.a_home_page.field_source_type
+field_name: field_source_type
+entity_type: node
+bundle: a_home_page
+label: 'Source type'
+description: 'Where the content of this record comes from.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

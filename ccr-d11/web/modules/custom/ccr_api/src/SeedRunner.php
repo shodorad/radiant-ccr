@@ -21,7 +21,7 @@ final class SeedRunner {
   public const LOAD_ORDER = [
     ['taxonomy'],
     ['d_location', 'd_organization', 'd_credential'],
-    ['d_market', 'd_persona', 'd_contract_vehicle', 'd_client'],
+    ['d_market', 'd_sub_market', 'd_persona', 'd_contract_vehicle', 'd_client'],
     ['d_platform', 'd_platform_component', 'd_integration'],
     ['d_service', 'd_solution', 'd_product_line', 'd_product', 'd_feature', 'd_package'],
     ['d_use_case', 'd_person'],

@@ -12,6 +12,8 @@ services:
   Drupal\ccr_api\Readiness: ~
   Drupal\ccr_api\JsonLd: ~
   Drupal\ccr_api\SeedRunner: ~
+  Drupal\ccr_api\FactIndex: ~
+  Drupal\ccr_api\FactWriter: ~
 
   ccr_api.lookup:
     alias: Drupal\ccr_api\RecordLookup
@@ -42,4 +44,10 @@ services:
     public: true
   ccr_api.seed_runner:
     alias: Drupal\ccr_api\SeedRunner
+    public: true
+  ccr_api.fact_index:
+    alias: Drupal\ccr_api\FactIndex
+    public: true
+  ccr_api.fact_writer:
+    alias: Drupal\ccr_api\FactWriter
     public: true

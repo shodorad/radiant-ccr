@@ -1,0 +1,19 @@
+uuid: 938fdc33-5235-4014-92c3-637d59766036
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_use_cases_text
+    - node.type.home_page
+id: node.home_page.field_use_cases_text
+field_name: field_use_cases_text
+entity_type: node
+bundle: home_page
+label: 'Use cases paragraph'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,95 @@
+{
+    "checked_at": "2026-12-07T18:04:29+05:30",
+    "records_checked": 140,
+    "values_checked": 266,
+    "scope": "home_page.radiant-digital",
+    "records_in_scope": 71,
+    "result": "fail",
+    "counts": {
+        "in_scope": 6,
+        "outside_scope": 0,
+        "mock": 0
+    },
+    "in_scope": [
+        {
+            "rule": "restated_list",
+            "records": [
+                "market.federal"
+            ],
+            "field": "definition",
+            "detail": "market.federal definition lists linked records \"Defense\", \"Health and Human Services\", \"Homeland Security\", \"Treasury\", \"Commerce\", \"Interior\"",
+            "in_scope": true,
+            "mock": false,
+            "states": [
+                "approved"
+            ]
+        },
+        {
+            "rule": "restated_list",
+            "records": [
+                "market.state-and-local"
+            ],
+            "field": "definition",
+            "detail": "market.state-and-local definition lists linked records \"Transportation\", \"Children and Families\", \"Commerce\"",
+            "in_scope": true,
+            "mock": false,
+            "states": [
+                "approved"
+            ]
+        },
+        {
+            "rule": "restated_list",
+            "records": [
+                "market.education"
+            ],
+            "field": "definition",
+            "detail": "market.education definition lists linked records \"School Systems\", \"Universities\"",
+            "in_scope": true,
+            "mock": false,
+            "states": [
+                "approved"
+            ]
+        },
+        {
+            "rule": "restated_list",
+            "records": [
+                "market.commercial"
+            ],
+            "field": "definition",
+            "detail": "market.commercial definition lists linked records \"Information and Communication Technology\", \"Financial\", \"Health\", \"Oil and Gas\", \"Entertainment\"",
+            "in_scope": true,
+            "mock": false,
+            "states": [
+                "approved"
+            ]
+        },
+        {
+            "rule": "restated_list",
+            "records": [
+                "organization.radiant-digital"
+            ],
+            "field": "definition",
+            "detail": "organization.radiant-digital definition lists d_market records \"Federal\", \"State and Local\", \"Education\", \"Commercial\"",
+            "in_scope": true,
+            "mock": false,
+            "states": [
+                "approved"
+            ]
+        },
+        {
+            "rule": "restated_count",
+            "records": [
+                "organization.radiant-digital"
+            ],
+            "field": "definition",
+            "detail": "organization.radiant-digital definition states the count \"six service areas\", which the records themselves give",
+            "in_scope": true,
+            "mock": false,
+            "states": [
+                "approved"
+            ]
+        }
+    ],
+    "outside_scope": [],
+    "mock": []
+}

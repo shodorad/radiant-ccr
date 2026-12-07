@@ -5,6 +5,7 @@ dependencies:
   config:
     - node.type.a_case_study
     - node.type.a_company_overview
+    - node.type.a_home_page
     - node.type.a_product_line_overview
     - node.type.a_product_overview
     - node.type.a_service_overview
@@ -26,6 +27,7 @@ dependencies:
     - node.type.d_product_line
     - node.type.d_service
     - node.type.d_solution
+    - node.type.d_sub_market
     - node.type.d_use_case
     - node.type.f_claim
     - node.type.f_client_reference
@@ -153,6 +155,7 @@ type_settings:
       - d_service
       - d_integration
       - d_market
+      - d_sub_market
       - d_use_case
       - d_persona
       - d_contract_vehicle
@@ -168,6 +171,7 @@ type_settings:
       - f_client_reference
       - f_faq
       - a_company_overview
+      - a_home_page
       - a_product_line_overview
       - a_product_overview
       - a_service_overview

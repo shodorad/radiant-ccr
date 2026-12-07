@@ -1,0 +1,24 @@
+uuid: 9fa9d20f-695b-4803-9454-93c0518a6c22
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_solutions
+    - node.type.home_page
+    - node.type.solution
+id: node.home_page.field_solutions
+field_name: field_solutions
+entity_type: node
+bundle: home_page
+label: Solutions
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      solution: solution
+field_type: entity_reference

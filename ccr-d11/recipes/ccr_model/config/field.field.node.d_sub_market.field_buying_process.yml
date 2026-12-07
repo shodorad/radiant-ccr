@@ -1,0 +1,18 @@
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_buying_process
+    - node.type.d_sub_market
+id: node.d_sub_market.field_buying_process
+field_name: field_buying_process
+entity_type: node
+bundle: d_sub_market
+label: 'Buying process'
+description: 'Factual procurement path.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

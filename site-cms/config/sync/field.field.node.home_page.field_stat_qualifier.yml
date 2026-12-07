@@ -1,0 +1,19 @@
+uuid: e3410c00-dd6b-44e9-86b5-6e45085de65a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_stat_qualifier
+    - node.type.home_page
+id: node.home_page.field_stat_qualifier
+field_name: field_stat_qualifier
+entity_type: node
+bundle: home_page
+label: 'Statistic qualifier'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

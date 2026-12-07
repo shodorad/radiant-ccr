@@ -1,0 +1,66 @@
+uuid: b1dac1da-e09c-41e3-8eb7-2a5cc4cd0575
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.market.field_ccr_key
+    - field.field.node.market.field_ccr_revision
+    - field.field.node.market.field_segments
+    - node.type.market
+id: node.market.default
+targetEntityType: node
+bundle: market
+mode: default
+content:
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ccr_key:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_ccr_revision:
+    type: number
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_segments:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  promote: true
+  sticky: true
