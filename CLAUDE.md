@@ -37,13 +37,13 @@ Lam's test (1 Dec 2026): the page copy is generated from CCR facts and written r
 - **Nothing is invented to fill a field.** An empty field is a gap, reported by `scripts/fact-coverage.php`. Figures stay in draft until an owner supplies the method.
 - **The render recipe is the generation rule set**: one `field | what to write | source bundles` line per page field. Character limits belong to the website CMS (`demo-bridge/site-cms.mjs`), not the CCR.
 - **Every generated text lists every CCR record it was written from**, and the publish server checks the page against the CCR before it writes (`demo-bridge/checks.mjs`). Don't weaken a check to get a page through, and don't report a guardrail as passed that was not tested.
-- **`rehearse.mjs` is a chain check with no model.** It writes nothing without `--publish`. Never present its output as generated content: that is what went wrong on 1 Dec.
+- **`rehearse.mjs` is a chain check with no model.** It writes nothing and cannot publish (since 7 Dec a page needs a traced, judged sentence for every line). Never present its output as generated content: that is what went wrong on 1 Dec.
 - **The front end reads the website CMS only, never the CCR.** The publish server reads the CCR only to check.
 - **Home page content is local and unapproved by any owner.** It never goes into `seed/`.
 - **Site chrome is not CCR content.** Navigation, button labels and images live in `site-web/lib/chrome.ts`.
 - `site-web/app/globals.css` is the designer's stylesheet, unchanged. Additions go in `app/site.css`.
 
-Checks: `cd demo-bridge && npm test` (48), `node rehearse.mjs` and `node check-no-preview.mjs` with both DDEV projects running; `cd ccr-d11 && node scripts/verify-evidence.mjs`.
+Checks: `cd demo-bridge && npm test` (52), `node rehearse.mjs` and `node check-no-preview.mjs` with both DDEV projects running; `cd ccr-d11 && node scripts/verify-evidence.mjs`.
 
 ## One-action generation and fact changes (7 Dec 2026)
 
@@ -53,5 +53,6 @@ Checks: `cd demo-bridge && npm test` (48), `node rehearse.mjs` and `node check-n
 - **`load-homepage.sh` overwrites MCP changes.** After a reload, re-apply `demo-bridge/fact-changes/2026-12-07-*.json` in order with `node facts.mjs apply`.
 - **One fact, one place.** `ccr-d11/scripts/check-duplicates.php` must pass for the home page scope. Apply refuses a value another record holds and a text that lists or counts linked records.
 - **Every sentence traces to a CCR record and field.** Don't loosen `trace-check.mjs`, the fact judge or the spec's "Draws on" column to get a run through; fix the facts or the spec, and say so.
-- **Preview only.** `generate-page` and `reset-site.mjs` refuse a site that is not local (`preview.mjs`). Never point them at the live site.
+- **One publish gate.** `demo-bridge/publish-checks.mjs` checks every page from any client (Claude Desktop or `generate-page`): CCR checks, sentence trace, spec rules, fact judge. A page without a trace is refused, and so is any page when the judge cannot run. Don't add a bypass.
+- **Preview only.** `site_publish_home_page`, `generate-page` and `reset-site.mjs` refuse a site that is not local (`preview.mjs`). Never point them at the live site.
 - **The headline and summary line copy approved messages** (`message.autonomous-enterprise-headline`, `-supporting`); recipe 0.3.0 and the publish check enforce it.

@@ -20,7 +20,9 @@ CCR facts ─────┘        │          site MCP: page model
               localhost:3010   +   traceability map, gaps, run report
 ```
 
-One command, `cd demo-bridge && npm run generate-page -- home`, takes about 6 to 9 minutes. Facts
+One command, `cd demo-bridge && npm run generate-page -- home`, takes about 5 to 9 minutes. The same
+page can be generated from **Claude Desktop** with the `radiant-digital-home` prompt (section 8):
+both pass one gate in the site MCP. Facts
 change only through the CCR MCP (`node facts.mjs ...`, which calls `ccr_propose_fact_update` and
 `ccr_apply_fact_update`).
 
@@ -104,6 +106,8 @@ that, and it can be wrong in either direction. A person still reviews the page b
 
 ## 5. Decisions I made, which Lam should confirm
 
+(Section 8 adds the Claude Desktop path.)
+
 1. **The Drupal 11 CCR, not `radiant-ccr`.** The brief's `list_content` and `get_content` belong to
    the Drupal 10 test build, which has no home page facts.
 2. **The positioning's source is the 3 Dec transcript.** The deck and the positioning doc are not on
@@ -172,3 +176,37 @@ that, and it can be wrong in either direction. A person still reviews the page b
 - *Rules to add:* a short value restated in prose (an HQ city inside a definition), conflicts (two
   records giving different values for one fact), and reworded duplicates (semantic, as above). It
   never fixes anything: fixes go through `ccr_apply_fact_update` with a source.
+
+## 8. From Claude Desktop (added 7 Dec 2026)
+
+Claude Desktop already has the `ccr-d11` and `radiant-site` connectors. Since this change:
+
+- **One gate.** `site_check_home_page` and `site_publish_home_page` require the page's sentence
+  trace and run every check `generate-page` runs: the CCR checks, the trace, the spec's rules and
+  the fact judge (`demo-bridge/publish-checks.mjs`). A page without a trace is refused. If the
+  judge cannot run, the page is refused. `generate-page` now uses this gate as well, so there is
+  one implementation.
+- **The spec is served:** `site_get_page_spec` returns `specs/home.md` and the CCR records each
+  slot may cite. `site_get_home_page_model` describes the trace format.
+- **The prompt's instructions were updated through the MCP** (`skill.radiant-digital-home` 0.3.0,
+  revision 1026): read the spec, copy the approved messages, send the trace, check until
+  `would_publish`.
+- **The traceability map is written on every publish,** to `demo-bridge/generated/home/<time>/`,
+  whoever published.
+- **Fact changes from chat.** The two fact tools are visible in Desktop. The connector uses the
+  `fact-editor` client from `demo-bridge/.env`.
+- **Preview only.** `site_publish_home_page` refuses a site that is not local.
+
+Tested here: the five site tools, `rehearse.mjs` (the stand-in page passes the CCR checks and is
+refused at the trace stage; five tampered copies are refused), 52 unit tests, and a
+`generate-page` run through the new gate. It passed on the first attempt in 304 s, rendition 13
+(`docs/demo/proof-6-single-gate.log`). An earlier run that day failed after three attempts and
+published nothing; two of its refusals were checker errors, which are now fixed.
+
+**Not tested: a run in Claude Desktop itself.** Restart Claude Desktop first: it loads the
+connectors' code only at start. The judge runs Claude Code headless from the site connector's
+process. It was tested with a bare environment, but not under Desktop.
+
+**Paused:** the `radiant-digital-home-markets-first` prompt writes its own headline, which the
+assembly's approved headline now rules out. Update its recipe and skill the same way, or retire
+it: Lam to say whether the variant is still wanted.

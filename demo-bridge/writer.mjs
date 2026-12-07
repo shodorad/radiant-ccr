@@ -13,14 +13,21 @@
 const DEFAULT_MODEL = 'claude-opus-5-5';
 
 import { spawn } from 'node:child_process';
-import { tmpdir } from 'node:os';
+import { existsSync } from 'node:fs';
+import { homedir, tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { TRACE_FORMAT } from './trace-check.mjs';
+
+// Claude Desktop starts the site MCP with a short PATH, so look for the CLI
+// where its installer puts it before falling back to PATH.
+const CLAUDE_BIN = process.env.CLAUDE_BIN || [join(homedir(), '.local', 'bin', 'claude'), '/opt/homebrew/bin/claude', '/usr/local/bin/claude'].find((p) => existsSync(p)) || 'claude';
 
 export async function claude(system, prompt, { timeoutMs = 600000, model = process.env.GENERATE_MODEL || DEFAULT_MODEL } = {}) {
   const args = ['-p', '--output-format', 'json', '--tools', '', '--strict-mcp-config', '--no-session-persistence', '--system-prompt', system, '--model', model];
   const started = Date.now();
   const out = await new Promise((resolve, reject) => {
     // Run outside the repo so no project instructions are loaded.
-    const child = spawn(process.env.CLAUDE_BIN || 'claude', args, { cwd: tmpdir(), stdio: ['pipe', 'pipe', 'pipe'] });
+    const child = spawn(CLAUDE_BIN, args, { cwd: tmpdir(), stdio: ['pipe', 'pipe', 'pipe'] });
     let stdout = '';
     let stderr = '';
     const timer = setTimeout(() => {
@@ -106,10 +113,7 @@ One JSON object: { "page": <the page, in the structure the page model gives>, "t
 
 page: set ccr_key to the assembly key, ccr_revision to its revision_id, recipe to { ccr_key, ccr_revision } of the render recipe in the bundle, and section_order as the recipe says. Every generated field is { "text", "sources": [{ "ccr_key", "ccr_revision" }] }, where sources lists exactly the records its sentences cite. Revisions are the revision_id values in the bundle.
 
-trace: an object keyed by the path of every generated field: meta_title, meta_description, eyebrow, headline, summary_line, solutions.heading, solutions.text, enablers.line, markets.heading, markets.text, use_cases.heading, use_cases.text, leadership.heading, leadership.text, careers.heading, careers.text, closing, and each written item summary as solutions.items[i].summary, enablers.items[i].summary, use_cases.items[i].summary (i from 0). The value is a list with one entry per sentence, in order:
-  { "sentence": "<the sentence exactly as on the page>", "facts": [{ "ccr_key": "<record key>", "field": "<field name as in the record's fields or references, or title>" }], "non_factual": false }
-A sentence that states no fact: "facts": [], "non_factual": true.
-Cite the field that actually holds what the sentence says. For an item summary, cite the item's own record and field (for example definition or problem_statement).
+${TRACE_FORMAT}
 ${feedback?.length ? `
 # Your previous attempt was refused. Fix every problem below and return the whole object again.
 
@@ -131,7 +135,7 @@ export async function write(input) {
   return { ...answer, page: parsed.page, trace: parsed.trace };
 }
 
-const JUDGE_SYSTEM = `You check web copy against the facts it cites. You know nothing else. For each sentence you get the exact CCR values it cites. A sentence is supported when everything it asserts about Radiant Digital, its offerings, markets, people or results is stated in, or follows directly from, those values. Rewording, summarising and shortening are fine. Framing that restates an approved message the sentence cites is fine. Adding a capability, result, quality, audience, number or name that the values do not give is not supported. Return JSON only.`;
+const JUDGE_SYSTEM = `You check web copy against the facts it cites. You know nothing else. For each sentence you get the exact CCR values it cites. A sentence is supported when everything it asserts about Radiant Digital, its offerings, markets, people or results is stated in, or follows directly from, those values. Rewording, summarising and shortening are fine. Framing that restates an approved message the sentence cites is fine. Adding a capability, result, quality, audience, number or name that the values do not give is not supported. An invitation or call to action ("Join us", "Let's talk", "Tell us where you want to go") asserts nothing by itself and is supported; judge only what it states as fact ("Join us on cloud work" states that the work includes cloud). Return JSON only.`;
 
 /** Asks a second model whether each factual sentence is supported by the values it cites. */
 export async function judge(claims) {

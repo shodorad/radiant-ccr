@@ -23,6 +23,7 @@ test('slots and sentences', () => {
   assert.deepEqual(sentences('Radiant Digital acquired Beacon Systems, Inc. (BeaconGov). It serves U.S. K-12 schools.'), ['Radiant Digital acquired Beacon Systems, Inc. (BeaconGov).', 'It serves U.S. K-12 schools.']);
   assert.deepEqual(names('Cockpit.ai connects data for Federal agencies.'), ['Cockpit.ai', 'Federal']);
   assert.deepEqual(names('Problems our markets face'), []);
+  assert.deepEqual(names("Radiant Digital's solutions bring customers there."), ['Digital']);
   assert.deepEqual(names('Radiant Digital: The Autonomous Enterprise'), ['Digital', 'Autonomous', 'Enterprise']);
   assert.deepEqual(numbers('Four markets and 16 sub-markets, 50% faster.').map((n) => [n.text, n.count]), [['Four', true], ['16', true], ['50%', false]]);
   assert.deepEqual(numbers('Two executives, six senior leaders and five practice leaders.').map((n) => [n.text, n.noun]), [['Two', 'executive'], ['six', 'senior leader'], ['five', 'practice leader']]);
@@ -79,6 +80,10 @@ test('a claim marked non_factual is an unsourced claim', () => {
   assert.ok(r.errors.some((e) => /unsourced claim "We help 40 agencies\.": it states a number; it says what Radiant is or does/.test(e)));
   const ok = verify(pageWith('Start a conversation.', []), traceOf([{ sentence: 'Start a conversation.', facts: [], non_factual: true }]));
   assert.deepEqual(ok.errors, []);
+  const invite = verify(pageWith('Tell us where you want to take your organization.', []), traceOf([{ sentence: 'Tell us where you want to take your organization.', facts: [], non_factual: true }]));
+  assert.deepEqual(invite.errors, []);
+  const claim = verify(pageWith('Our teams build platforms.', []), traceOf([{ sentence: 'Our teams build platforms.', facts: [], non_factual: true }]));
+  assert.ok(claim.errors.some((e) => /it says what Radiant is or does/.test(e)));
 });
 
 test('the spec decides which records a slot may cite, its limit and its banned phrases', () => {

@@ -22,6 +22,13 @@
 import { citations, generatedFields } from './site-cms.mjs';
 import { slotOf } from './spec.mjs';
 
+/** How to write the trace: given to the writer, in Claude Desktop through site_get_home_page_model and in generate-page through its prompt. */
+export const TRACE_FORMAT = `trace: an object keyed by the path of every generated field: meta_title, meta_description, eyebrow, headline, summary_line, solutions.heading, solutions.text, enablers.line, markets.heading, markets.text, use_cases.heading, use_cases.text, leadership.heading, leadership.text, careers.heading, careers.text, closing, and each written item summary as solutions.items[i].summary, enablers.items[i].summary, use_cases.items[i].summary (i from 0). The value is a list with one entry per sentence, in order:
+  { "sentence": "<the sentence exactly as on the page>", "facts": [{ "ccr_key": "<record key>", "field": "<field name as in the record's fields or references, or title>" }], "non_factual": false }
+A sentence that states no fact: "facts": [], "non_factual": true. It may then only invite or direct the reader: no name, no number, nothing about what Radiant is or does.
+Cite the field that actually holds what the sentence says. For an item summary, cite the item's own record and field (for example definition or problem_statement). A field's sources list exactly the records its sentences cite (an item may also list the records its own record links to).
+Checked before publishing: every sentence is in the trace; every cited record is in the context bundle, has the field, and is one the page spec lets that slot draw on (site_get_page_spec); every name and number in a sentence appears in the values it cites; a count equals what the page lists; the spec's limits and banned phrases; then a second model reads each factual sentence beside the values it cites and refuses any it does not support.`;
+
 const ABBREVIATIONS = /\b(U\.S|Inc|e\.g|i\.e|Dr|St|Ltd|Co|No|vs)\./g;
 
 /** Sentences of a text. Headings and labels with no full stop are one sentence. */
@@ -35,7 +42,7 @@ const normal = (text) => String(text).toLowerCase().replace(/[’‘]/g, "'").re
 const NUMBER_WORDS = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty', 'hundred', 'thousand', 'million', 'billion'];
 const COUNTED = { market: 1, 'sub-market': 1, segment: 1, solution: 1, service: 1, enabler: 1, 'use case': 1, problem: 1, leader: 1, executive: 1, 'senior leader': 1, 'practice leader': 1, group: 1 };
 // A sentence that says what the company is or does is a claim, however it is phrased.
-const COMPANY_CLAIM = /\b(we|our|us|radiant|the company)\b[^.!?]*\b(are|is|was|have|has|deliver|delivers|serve|serves|help|helps|support|supports|provide|provides|offer|offers|build|builds|bring|brings|work|works|lead|leads|take|takes|enable|enables|partner|partners|power|powers|drive|drives)\b/i;
+const COMPANY_CLAIM = /\b(we|our|radiant|the company)\b[^.!?]*\b(are|is|was|have|has|deliver|delivers|serve|serves|help|helps|support|supports|provide|provides|offer|offers|build|builds|bring|brings|work|works|lead|leads|take|takes|enable|enables|partner|partners|power|powers|drive|drives)\b/i;
 
 /** The value a fact citation points at, as text, or null if the record or field is not there. */
 export function factValue(bundle, key, field) {
@@ -64,7 +71,8 @@ const revisionOf = (bundle, key) => (key === bundle.assembly?.key ? bundle.assem
 
 /** Names in a sentence: capitalised words, plus the first word when it is not ordinary English. */
 export function names(sentence) {
-  const words = sentence.match(/[A-Za-z][A-Za-z0-9&.'’-]*[A-Za-z0-9]|[A-Z]/g) || [];
+  // A possessive is the name it belongs to: "Radiant Digital's" is "Digital".
+  const words = (sentence.match(/[A-Za-z][A-Za-z0-9&.'’-]*[A-Za-z0-9]|[A-Z]/g) || []).map((w) => w.replace(/['’]s$/, ''));
   return words.filter((w, i) => {
     if (!/^[A-Z]/.test(w) && !/[A-Z]/.test(w.slice(1)) && !/\d/.test(w)) {
       return false;

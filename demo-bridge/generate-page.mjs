@@ -3,7 +3,6 @@
 //
 //   npm run generate-page -- home              # generate, check, publish to the preview site
 //   node generate-page.mjs home --no-publish   # generate and check only
-//   node generate-page.mjs home --no-judge     # skip the second-model fact check (not for the demo)
 //
 // Steps, each printed as it runs:
 //  1. Load the spec (specs/<page>.md).
@@ -12,13 +11,13 @@
 //     brand voice and the guardrails, filtered by governance), and the page
 //     model through the site MCP (site_get_home_page_model).
 //  3. Generate the page with a model that sees only those inputs (writer.mjs).
-//  4. Check it here (trace-check.mjs): every sentence traced to a CCR record
-//     and field, no unsourced claim, the spec's rules. Then a second model
-//     checks each factual sentence against the values it cites.
-//  5. site_check_home_page: the publish server's own checks against the CCR.
-//     Steps 3 to 5 repeat up to three times, the writer seeing the problems.
+//  4. site_check_home_page with the page and its trace: the same gate a page
+//     written in Claude Desktop passes (publish-checks.mjs): the CCR checks,
+//     every sentence traced to a CCR record and field, no unsourced claim,
+//     the spec's rules, then a second model judging each factual sentence.
+//     Steps 3 and 4 repeat up to three times, the writer seeing the problems.
 //     If any remain the run fails and nothing is published.
-//  6. Publish to the preview site only (site_publish_home_page), log the
+//  5. Publish to the preview site only (site_publish_home_page), log the
 //     rendition in the CCR (ccr_log_rendition), and write the page, the
 //     traceability map and the gaps to generated/<page>/<time>/.
 
@@ -30,14 +29,13 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
 import { HERE, loadEnv } from './local.mjs';
 import { isPreview, previewUrl } from './preview.mjs';
 import { allowedKeys, parseSpec } from './spec.mjs';
-import { coverage, verifyPage } from './trace-check.mjs';
-import { judge, write } from './writer.mjs';
+import { traceabilityMarkdown } from './trace-report.mjs';
+import { write } from './writer.mjs';
 
 loadEnv();
 const argv = process.argv.slice(2);
 const name = argv.find((a) => !a.startsWith('--')) || 'home';
 const publish = !argv.includes('--no-publish');
-const useJudge = !argv.includes('--no-judge');
 const attempts = Number((argv.find((a) => a.startsWith('--attempts=')) || '').split('=')[1] || 3);
 const started = Date.now();
 const stamp = new Date().toISOString().replace(/[:.]/g, '-');
@@ -60,7 +58,7 @@ function finish(result) {
   }
   if (run.final?.claims) {
     writeFileSync(join(outDir, 'traceability.json'), JSON.stringify({ page: name, generated_at: run.finished_at, model: run.final.model, coverage: run.final.coverage, claims: run.final.claims }, null, 2));
-    writeFileSync(join(outDir, 'traceability.md'), traceabilityMarkdown(run));
+    writeFileSync(join(outDir, 'traceability.md'), traceabilityMarkdown({ page: name, generated_at: run.finished_at, model: run.final.model, client: 'generate-page', inputs: { ...run.inputs, spec: `${run.spec.file} v${run.spec.version}` }, coverage: run.final.coverage, claims: run.final.claims, gaps: run.final.gaps, judge: run.final.judge }));
   }
   writeFileSync(join(outDir, 'report.md'), reportMarkdown(run));
 }
@@ -135,7 +133,7 @@ try {
   }
   plannedGaps.forEach((g) => say(`   gap: ${g.section}: ${g.reason}`));
 
-  // ------------------------------------------------- 3 to 5. write, check
+  // ------------------------------------------------- 3 and 4. write, check
   let feedback = [];
   let previous = null;
   let final = null;
@@ -153,28 +151,17 @@ try {
     w.page.generated_by = { model: w.model, client: 'generate-page' };
     say(`   written by ${w.model} in ${record.seconds}s.`);
 
-    const checked = verifyPage({ page: w.page, trace: w.trace, bundle, spec, allowed });
-    let problems = checked.errors;
-    say(`4. Trace and spec checks: ${checked.claims.filter((c) => c.kind === 'factual').length} factual sentences, ${problems.length} problems.`);
-    if (!problems.length && useJudge) {
-      const j = await judge(checked.claims);
-      record.judge = { model: j.model, cost_usd: j.cost_usd, verdicts: j.verdicts };
-      const unsupported = j.verdicts.filter((v) => !v.supported).map((v) => `${v.path}: "${v.sentence}" is not supported by the values it cites${v.unsupported ? ` ("${v.unsupported}")` : ''}. Say only what they state, or cite the record that states it.`);
-      const missed = (j.missing || []).map((m) => `${m.path}: "${m.sentence}" was not checked by the judge.`);
-      problems = [...unsupported, ...missed];
-      say(`   fact judge (${j.model}): ${j.verdicts.length - unsupported.length} of ${j.verdicts.length} factual sentences supported by the values they cite.`);
-    }
-    let siteCheck = null;
-    if (!problems.length) {
-      const { value } = await call(site, 'site_check_home_page', { page: w.page });
-      siteCheck = value;
-      record.site_check = { status: value.status, checks: value.checks?.map((c) => `${c.id}: ${c.status}`) };
-      problems = value.status === 'would_publish' ? [] : (value.errors || ['site_check_home_page refused the page.']);
-      say(`5. site_check_home_page: ${value.status}${problems.length ? `, ${problems.length} problems` : ` (${value.checks.filter((c) => c.status === 'passed').length} checks passed, ${value.checks.filter((c) => c.status !== 'passed').length} not applicable or for review)`}.`);
-    }
+    // One gate for every writer: the site MCP runs the CCR checks, the
+    // sentence trace, the spec's rules and the fact judge (publish-checks.mjs).
+    const { value: check } = await call(site, 'site_check_home_page', { page: w.page, trace: w.trace });
+    const problems = check.status === 'would_publish' ? [] : (check.errors?.length ? check.errors : [check.message || 'site_check_home_page refused the page.']);
+    const cov = check.traceability?.coverage;
+    record.site_check = { status: check.status, stage: check.stage, checks: check.checks?.map((c) => `${c.id}: ${c.status}`) };
+    record.judge = check.traceability?.judge;
+    say(`4. site_check_home_page: ${check.status}${problems.length ? ` at the ${check.stage} stage, ${problems.length} problems` : ''}. ${cov ? `${cov.factual_sentences} factual sentences traced; ` : ''}${(check.checks || []).filter((c) => c.status === 'passed').length} checks passed${check.traceability?.judge?.model ? `, fact judge ${check.traceability.judge.model}` : ''}.`);
     record.problems = problems;
     if (!problems.length) {
-      final = { page: w.page, trace: w.trace, claims: checked.claims, gaps: checked.gaps, coverage: coverage(checked.claims), model: w.model, site_check: siteCheck, judge: record.judge };
+      final = { page: w.page, trace: w.trace, claims: check.traceability.claims, gaps: check.traceability.gaps, coverage: cov, model: w.model, site_check: record.site_check, judge: record.judge };
       break;
     }
     problems.slice(0, 8).forEach((p) => say(`   - ${p}`));
@@ -191,18 +178,18 @@ try {
   const cov = final.coverage;
   say(`   traceability: ${cov.factual_traced} of ${cov.factual_sentences} factual sentences traced to CCR records, ${cov.copied_values} copied values, ${cov.non_factual_sentences} non-factual sentences, 0 unsourced claims.`);
 
-  // ------------------------------------------------------------ 6. publish
+  // ------------------------------------------------------------ 5. publish
   if (!publish) {
     finish({ status: 'checked', message: 'Generated and checked; not published (--no-publish).' });
     say(`Done. Not published. Output: ${outDir}`);
     process.exit(0);
   }
-  const { value: published, isError: refused } = await call(site, 'site_publish_home_page', { page: final.page });
+  const { value: published, isError: refused } = await call(site, 'site_publish_home_page', { page: final.page, trace: final.trace });
   if (refused || published.status !== 'published') {
     fail(`site_publish_home_page refused the page: ${(published.errors || [published.message]).join(' ')}`);
   }
   run.published = { page_url: published.page_url, review_url: published.review_url, cms_url: published.cms_url, action: published.action, nodes: published.nodes, guardrail_results: published.guardrail_results };
-  say(`6. Published to the preview site: ${published.page_url} (review notes: ${published.review_url}).`);
+  say(`5. Published to the preview site: ${published.page_url} (review notes: ${published.review_url}).`);
   const { value: rendition } = await call(ccr, 'ccr_log_rendition', {
     assembly_key: bundle.assembly.key,
     records_used: bundle.meta.records_used,
@@ -227,39 +214,6 @@ finally {
 }
 
 // ---------------------------------------------------------------- reports
-function traceabilityMarkdown(r) {
-  const f = r.final;
-  const cov = f.coverage;
-  const cell = (v) => String(v ?? '').replace(/\|/g, '\\|').replace(/\n/g, ' ');
-  const lines = [
-    `# Traceability map: ${r.page} page`,
-    '',
-    `Generated ${r.finished_at} by ${f.model}, from ${r.inputs.assembly.key} rev ${r.inputs.assembly.revision} and ${r.inputs.recipe.key} v${r.inputs.recipe.version}, spec ${r.spec.file} v${r.spec.version}.`,
-    '',
-    `**${cov.factual_traced} of ${cov.factual_sentences} factual sentences trace to a CCR record and field. ${cov.copied_values} copied values trace to their record. ${cov.non_factual_sentences} sentences state no fact. Unsourced claims: 0.** ${cov.records_cited} CCR records are cited.`,
-    '',
-    '## Written sentences',
-    '',
-    '| Field | Sentence | CCR record (revision) | Field | Value it states |',
-    '|---|---|---|---|---|',
-  ];
-  for (const c of f.claims.filter((x) => x.kind !== 'copied')) {
-    if (!c.sources.length) {
-      lines.push(`| ${c.path} | ${cell(c.sentence)} | (no fact: ${c.kind}) | | |`);
-    }
-    c.sources.forEach((s, i) => lines.push(`| ${i ? '' : c.path} | ${i ? '' : cell(c.sentence)} | ${s.ccr_key} (${s.ccr_revision}) | ${s.field} | ${cell(String(s.value).slice(0, 160))} |`));
-  }
-  lines.push('', '## Copied values', '', '| Field | Value | CCR record (revision) |', '|---|---|---|');
-  for (const c of f.claims.filter((x) => x.kind === 'copied')) {
-    lines.push(`| ${c.path} | ${cell(c.sentence)} | ${c.sources[0]?.ccr_key} (${c.sources[0]?.ccr_revision}) |`);
-  }
-  if (f.gaps.length) {
-    lines.push('', '## Gaps (sections the CCR cannot fill yet)', '');
-    f.gaps.forEach((g) => lines.push(`- **${g.slot}**: ${g.reason}`));
-  }
-  return lines.join('\n') + '\n';
-}
-
 function reportMarkdown(r) {
   const lines = [`# generate-page ${r.page}: ${r.status}`, '', r.message || '', ''];
   if (r.inputs) {

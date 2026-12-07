@@ -18,7 +18,8 @@ is no browser automation and no shared database.
 | File | What it does |
 |---|---|
 | `ccr.mjs` | Passes `tools`, `prompts` and `resources` calls through to the ccr-d11 MCP (`POST /mcp/post`). Signs in as the `rendering-service` client, and as the `fact-editor` client for the two fact tools only. Adds no tools and reads no content itself |
-| `site.mjs` | Four tools for the website CMS: `site_get_home_page_model`, `site_check_home_page`, `site_publish_home_page`, `site_get_home_page` |
+| `site.mjs` | Five tools for the website CMS: `site_get_page_spec`, `site_get_home_page_model`, `site_check_home_page`, `site_publish_home_page`, `site_get_home_page` |
+| `publish-checks.mjs`, `trace-report.mjs` | The one gate every page passes (Claude Desktop or `generate-page`), and the traceability map it writes on publish |
 | `site-cms.mjs` | The page shape, the character limits, the structural checks and the JSON:API calls |
 | `checks.mjs` | The checks that need the CCR: are the cited records real, are the figures approved, was the recipe followed |
 | `ccr-client.mjs`, `local.mjs` | Sign-in to the CCR; local settings, the call log and the run archive |
@@ -38,8 +39,9 @@ node generate-page.mjs home --no-publish
 It reads `specs/home.md`, pulls the facts through the CCR MCP and the page
 model through the site MCP, has `claude-opus-5-5` write the page (Claude Code
 headless, every tool and MCP server off, so the model sees only the spec, the
-model and the facts), and then checks it three ways before anything is
-published:
+model and the facts), and sends the page and its trace to
+`site_check_home_page`. That is the same gate a page from Claude Desktop
+passes (`publish-checks.mjs`), and it checks three ways:
 
 1. `trace-check.mjs`: every sentence traced to a CCR record and field that
    the spec lets that slot draw on; every name and number in the sentence
@@ -172,25 +174,34 @@ certificate.
 
 1. **Restart Claude Desktop.** New chat. Only the `ccr-d11` and
    `radiant-site` connectors on; web search off; nothing pasted into the chat.
-2. Click +, choose `ccr-d11`, pick the **`radiant-digital-home`** prompt, send.
-   Allow each tool request. Claude calls `ccr_get_context_bundle`,
-   `ccr_list_claims`, `ccr_get_generation_rules`, `site_get_home_page_model`,
-   writes the page, calls `site_publish_home_page` (again if it is refused)
-   and `ccr_log_rendition`.
+2. Click +, choose `ccr-d11`, pick the **`radiant-digital-home`** prompt
+   (skill 0.3.0), send. Allow each tool request. Claude calls
+   `ccr_get_context_bundle`, `ccr_list_claims`, `ccr_get_generation_rules`,
+   `site_get_home_page_model` and `site_get_page_spec`, writes the page and its
+   sentence trace, calls `site_check_home_page` until it answers
+   `would_publish`, then `site_publish_home_page` and `ccr_log_rendition`.
+   Since 7 Dec the site MCP holds a Desktop page to the same gate as
+   `generate-page`: CCR checks, every sentence traced, the spec's rules and the
+   fact judge (`publish-checks.mjs`). The judge runs `claude -p` from the site
+   MCP's process, on the signed-in Claude Code account.
 3. Refresh http://localhost:3010. Add `?notes=1` for who published it, what
-   was checked, what was left out and the records behind every line.
+   was checked, what was left out and the records behind every line. The
+   traceability map is in `generated/home/<time>/traceability.md`; the publish
+   answer gives the path.
 4. **Evidence that Claude did it:** `node evidence.mjs --minutes 15`. Expect
    the client `claude-ai` in the bridge's call log, the same calls in Claude
    Desktop's own logs, and a rendition that names a model.
 5. **Evidence it is generated:** run the prompt a second time in a new chat,
    then `node compare-runs.mjs`. The wording should differ and the copied
    facts should not.
-6. **A fact changes the page:** edit a fact in the CCR (or add a sub-market to
-   Federal and to the assembly), approve it, run again, and `node trace.mjs`
-   shows the new revision behind the line.
-7. **Not tied to the mockup:** in a new chat, run
-   **`radiant-digital-home-markets-first`**. Same facts, second recipe: the
-   markets and their problems lead, the headline starts from who is served.
+6. **A fact changes the page:** in the same chat, ask Claude to change a fact
+   (it calls `ccr_propose_fact_update`, then `ccr_apply_fact_update` with a
+   source), or use `node facts.mjs set ...`. Run the prompt again, and the
+   traceability map shows the new revision behind the line.
+7. *(Paused 7 Dec 2026.)* The **`radiant-digital-home-markets-first`** prompt
+   writes its own headline, and the assembly now requires the approved
+   positioning headline, so the publish server refuses it. Its recipe and
+   skill need the same update as the home one, if the variant is still wanted.
 8. After a good run, snapshot both databases:
    `ddev snapshot --name generated-YYYYMMDD` in `ccr-d11` and in `site-cms`.
 
@@ -210,19 +221,18 @@ with the name the MCP client gave (`claude-ai` for Claude Desktop,
 
 ```bash
 node rehearse.mjs                                                     # writes nothing
-node rehearse.mjs --recipe render_recipe.radiant-digital-home-markets-first
-node rehearse.mjs --publish                                           # see the warning below
 ```
 
 It makes the skill's calls, builds a stand-in page whose every generated
-line reads "Chain check: <field>", and confirms the checks pass it and
-refuse five tampered copies (an invented record, a stale revision, a changed
-name, a statistic in running text, a line of the preview).
+line reads "Chain check: <field>" (the headline and summary line are the
+approved messages, copied), and confirms that every CCR check passes it,
+that the gate then refuses it at the trace stage, and that five tampered
+copies are refused (an invented record, a stale revision, a changed name, a
+statistic in running text, a line of the preview).
 
-`--publish` also writes that stand-in page over the published home page and
-logs a rendition with the model "none (scripted chain check)". It is for
-testing the write path. **Never run it before a review**, and if its output
-is ever on screen, say so.
+`--publish` was removed on 7 Dec 2026: a stand-in page has no traced, judged
+sentences, so the publish server refuses it. Publish with `generate-page` or
+from Claude Desktop.
 
 ## Why a bridge, and what is still local
 

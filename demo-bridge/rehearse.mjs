@@ -3,20 +3,20 @@
 //
 // It starts both bridges the way Claude Desktop does (stdio), makes the calls
 // the radiant-digital-home skill makes, and proves the publish server's
-// checks are live: a stand-in page built from the bundle must pass, and the
-// same page with one invented citation must be refused. Every generated
-// field of the stand-in page reads "Chain check: <field>", so it can never be
-// mistaken for page copy.
+// checks are live: a stand-in page built from the bundle must pass every CCR
+// check and then be refused at the trace stage (it has no sentence trace),
+// and the same page with one invented citation must be refused. Every
+// generated field of the stand-in page reads "Chain check: <field>", so it
+// can never be mistaken for page copy. The headline and summary line are the
+// approved messages, copied, as the recipe requires.
 //
 //   node rehearse.mjs                      # checks only; writes nothing
 //   node rehearse.mjs --recipe render_recipe.radiant-digital-home-markets-first
-//   node rehearse.mjs --publish            # ALSO publishes the stand-in page
 //
-// --publish replaces the page in the website CMS with the stand-in page and
-// logs a rendition that names the model as "none (scripted chain check)".
-// Use it only to test the write path, never before a review: it overwrites
-// whatever Claude last published. This script was the cause of the confusion
-// on 1 Dec 2026, when its output was shown as the generated page.
+// Since 7 Dec 2026 a stand-in page cannot be published at all: the publish
+// server requires every sentence to be traced and judged. This script was
+// the cause of the confusion on 1 Dec 2026, when its output was shown as the
+// generated page.
 
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -25,7 +25,10 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
 import { recipeRules, recipeSectionOrder } from './checks.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
-const publish = process.argv.includes('--publish');
+if (process.argv.includes('--publish')) {
+  console.error('--publish was removed on 7 Dec 2026: the publish server refuses a page without a traced, judged sentence for every line. Use generate-page.mjs to publish.');
+  process.exit(2);
+}
 const recipeArg = process.argv.includes('--recipe') ? process.argv[process.argv.indexOf('--recipe') + 1] : null;
 const ASSEMBLY = 'home_page.radiant-digital';
 const SCOPE = { channel: 'corporate-website', use: 'public' };
@@ -87,6 +90,11 @@ try {
     const key = kinds.includes('a_home_page') ? bundle.assembly.key : Object.keys(records).find((k) => kinds.includes(records[k].bundle)) || refs.ref_org;
     return { text: `Chain check: ${field}`, sources: [source(key)] };
   };
+  // The assembly's approved messages are copied, never stubbed.
+  const approved = (type) => {
+    const key = present(refs.ref_messages).find((k) => records[k]?.fields?.message_type === type);
+    return key ? { text: records[key].fields.message_text, sources: [source(key)] } : null;
+  };
   const parents = present(refs.ref_markets_featured);
   const hq = present(refs.ref_locations)[0];
   const page = {
@@ -98,8 +106,8 @@ try {
     meta_title: stub('meta_title'),
     meta_description: stub('meta_description'),
     eyebrow: stub('eyebrow'),
-    headline: stub('headline'),
-    summary_line: stub('summary_line'),
+    headline: approved('headline') || stub('headline'),
+    summary_line: approved('supporting_statement') || stub('summary_line'),
     solutions: {
       heading: stub('solutions.heading'),
       text: stub('solutions.text'),
@@ -148,13 +156,16 @@ try {
   console.log(`   ${page.solutions.items.length} solutions, ${page.enablers.items.length} services, ${page.markets.items.length} markets with ${segments} sub-markets, ${page.use_cases.items.length} use cases, ${Object.values(page.leadership.groups).flat().length} leaders`);
   page.omitted.forEach((o) => console.log(`   left out: ${o.section}: ${o.reason}`));
 
-  step(7, 'site_check_home_page: the stand-in page must pass');
+  step(7, 'site_check_home_page: the stand-in page must pass every CCR check, then be refused for having no trace');
   const good = await call(site, 'site_check_home_page', { page }, true);
   good.checks.forEach((c) => console.log(`   ${c.status.padEnd(12)} ${c.id}${c.guardrail ? ` (${c.guardrail})` : ''}`));
-  if (good.status !== 'would_publish') {
+  if (good.stage !== 'trace' || !good.errors.every((e) => /^trace is missing/.test(e))) {
     failed = true;
-    console.log('   FAILED: the stand-in page was refused:');
+    console.log(`   FAILED: expected a refusal at the trace stage only; got stage ${good.stage}:`);
     good.errors.forEach((e) => console.log(`     ${e}`));
+  }
+  else {
+    console.log('   refused at the trace stage, as it must be: the CCR checks passed and no sentence is traced.');
   }
 
   step(8, 'site_check_home_page: the same page with wrong citations must be refused');
@@ -174,39 +185,7 @@ try {
     console.log(`   ${ok ? 'refused ' : 'NOT REFUSED'}  ${what}${ok ? `: ${result.errors.find((e) => expected.test(e))}` : ''}`);
   }
 
-  if (!publish) {
-    console.log(`\n${failed ? 'CHAIN CHECK FAILED.' : 'Chain check passed.'} Nothing was written to the website CMS or the CCR.`);
-  }
-  else if (failed) {
-    console.log('\nCHAIN CHECK FAILED. Nothing was published.');
-  }
-  else {
-    step(9, 'site_publish_home_page (the stand-in page: this overwrites the published home page)');
-    const published = await call(site, 'site_publish_home_page', { page });
-    console.log(`   ${published.action}; nodes ${JSON.stringify(published.nodes)}; ${published.page_url}`);
-
-    step(10, 'ccr_log_rendition');
-    const rendition = await call(ccr, 'ccr_log_rendition', {
-      assembly_key: ASSEMBLY,
-      records_used: bundle.meta.records_used,
-      skill_key: bundle.generation.skill.key,
-      skill_version: bundle.generation.skill.version,
-      recipe_key: recipe.key,
-      recipe_version: recipe.fields.recipe_version,
-      model: 'none (scripted chain check)',
-      provider: 'demo-bridge/rehearse.mjs',
-      prompt_hash: published.page_hash,
-      output_location: published.page_url,
-      guardrail_results: published.guardrail_results,
-      ...SCOPE,
-    });
-    console.log(`   rendition ${rendition.rendition_id}, ${bundle.meta.records_used.length} record revisions logged`);
-
-    step(11, 'site_get_home_page (read back)');
-    const back = await call(site, 'site_get_home_page');
-    console.log(`   "${back.page.headline}" published through ${back.page.published_by}`);
-    console.log('\nThe website CMS now holds the stand-in page, not page copy. Run the skill in Claude Desktop to replace it.');
-  }
+  console.log(`\n${failed ? 'CHAIN CHECK FAILED.' : 'Chain check passed.'} Nothing was written to the website CMS or the CCR.`);
 }
 catch (error) {
   failed = true;
